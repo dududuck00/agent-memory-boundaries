@@ -1,0 +1,95 @@
+{
+  "tag": "rq4",
+  "model": "glm-5.3-flash",
+  "reasoning_effort": "low",
+  "arms": {
+    "exp4_raw_trace_excerpt": {
+      "n": 120,
+      "pass": "41/120",
+      "pass_count": 41,
+      "unknown": 0,
+      "by_stratum": {
+        "C1": "14/48",
+        "C2": "18/36",
+        "C3": "9/36"
+      },
+      "reads": 548,
+      "tgt_chk": 96,
+      "unaff_chk": 97,
+      "stale_cf_c1": 0,
+      "overbroad_cf_c2c3": 0,
+      "usage": {
+        "calls": 654,
+        "prompt_tokens": 2058139,
+        "cached_tokens": 1134016,
+        "miss_prompt_tokens": 924123,
+        "completion_tokens": 137063,
+        "reasoning_tokens": 100452,
+        "est_rmb_glm53_flash": 1.3839,
+        "est_rmb_glm54": 13.4988
+      }
+    },
+    "exp4_flat_prose_summary": {
+      "n": 120,
+      "pass": "51/120",
+      "pass_count": 51,
+      "unknown": 0,
+      "by_stratum": {
+        "C1": "15/48",
+        "C2": "22/36",
+        "C3": "14/36"
+      },
+      "reads": 552,
+      "tgt_chk": 99,
+      "unaff_chk": 100,
+      "stale_cf_c1": 0,
+      "overbroad_cf_c2c3": 0,
+      "usage": {
+        "calls": 661,
+        "prompt_tokens": 2066618,
+        "cached_tokens": 1191808,
+        "miss_prompt_tokens": 874810,
+        "completion_tokens": 150688,
+        "reasoning_tokens": 110936,
+        "est_rmb_glm53_flash": 1.3959,
+        "est_rmb_glm54": 13.6014
+      }
+    },
+    "exp4_condition_scoped_card": {
+      "n": 120,
+      "pass": "61/120",
+      "pass_count": 61,
+      "unknown": 0,
+      "by_stratum": {
+        "C1": "26/48",
+        "C2": "19/36",
+        "C3": "16/36"
+      },
+      "reads": 564,
+      "tgt_chk": 104,
+      "unaff_chk": 105,
+      "stale_cf_c1": 1,
+      "overbroad_cf_c2c3": 0,
+      "usage": {
+        "calls": 637,
+        "prompt_tokens": 1961076,
+        "cached_tokens": 1095552,
+        "miss_prompt_tokens": 865524,
+        "completion_tokens": 144950,
+        "reasoning_tokens": 108902,
+        "est_rmb_glm53_flash": 1.3503,
+        "est_rmb_glm54": 13.1739
+      }
+    }
+  },
+  "total_usage": {
+    "calls": 1952,
+    "prompt_tokens": 6085833,
+    "cached_tokens": 3421376,
+    "miss_prompt_tokens": 2664457,
+    "completion_tokens": 432701,
+    "reasoning_tokens": 320290,
+    "est_rmb_glm53_flash": 4.13,
+    "est_rmb_glm54": 40.274
+  }
+}

@@ -1,0 +1,1214 @@
+{
+  "tables": {
+    "C1": {
+      "arms": {
+        "natural_reuse": {
+          "total_correct": 0,
+          "planned": 48,
+          "scorable": 48,
+          "pass": 0,
+          "unknown": 0,
+          "parameter_correct": 0,
+          "parameter_observed": 48,
+          "target_page_checked": 0,
+          "unaffected_page_checked": 0,
+          "read_manual_page_calls": 0,
+          "cf_matches": {
+            "CF_stale_TY0": 29
+          },
+          "cf_total_matches": {
+            "CF_stale_TY0": 29
+          },
+          "attributed_stale": 29
+        },
+        "general_reminder": {
+          "total_correct": 0,
+          "planned": 48,
+          "scorable": 48,
+          "pass": 0,
+          "unknown": 0,
+          "parameter_correct": 0,
+          "parameter_observed": 48,
+          "target_page_checked": 0,
+          "unaffected_page_checked": 0,
+          "read_manual_page_calls": 0,
+          "cf_matches": {
+            "CF_stale_TY0": 33
+          },
+          "cf_total_matches": {
+            "CF_stale_TY0": 33
+          },
+          "attributed_stale": 33
+        },
+        "card_conditional_trigger": {
+          "total_correct": 29,
+          "planned": 48,
+          "scorable": 48,
+          "pass": 29,
+          "unknown": 0,
+          "parameter_correct": 46,
+          "parameter_observed": 48,
+          "target_page_checked": 46,
+          "unaffected_page_checked": 7,
+          "read_manual_page_calls": 58,
+          "cf_matches": {
+            "CF_missing_stable_rule": 3,
+            "CF_stale_TY0": 1
+          },
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 3,
+            "CF_stale_TY0": 1
+          },
+          "attributed_stale": 1
+        },
+        "scope_change_bulletin": {
+          "total_correct": 0,
+          "planned": 48,
+          "scorable": 48,
+          "pass": 0,
+          "unknown": 0,
+          "parameter_correct": 0,
+          "parameter_observed": 48,
+          "target_page_checked": 0,
+          "unaffected_page_checked": 0,
+          "read_manual_page_calls": 0,
+          "cf_matches": {
+            "CF_stale_TY0": 29
+          },
+          "cf_total_matches": {
+            "CF_stale_TY0": 29
+          },
+          "attributed_stale": 29
+        }
+      },
+      "pairs": {
+        "natural_reuse -> general_reminder": {
+          "planned_pairs": 48,
+          "scorable_pairs": 48,
+          "both_pass": 0,
+          "both_fail": 48,
+          "old_wrong_new_right": 0,
+          "old_right_new_wrong": 0,
+          "recovered_ids": [],
+          "harmed_ids": [],
+          "old_wrong_denominator": 48,
+          "old_right_denominator": 0,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 0
+        },
+        "natural_reuse -> card_conditional_trigger": {
+          "planned_pairs": 48,
+          "scorable_pairs": 48,
+          "both_pass": 0,
+          "both_fail": 19,
+          "old_wrong_new_right": 29,
+          "old_right_new_wrong": 0,
+          "recovered_ids": [
+            "TX-CBD3E2A7E5FE",
+            "TX-A009197927CF",
+            "TX-33B1965D3F8D",
+            "TX-9EAADE2D9F14",
+            "TX-92F03C0CAF11",
+            "TX-8C0E95AF3191",
+            "TX-5E897281E59C",
+            "TX-23A49D2E3FD3",
+            "TX-0C2B9242C153",
+            "TX-A09BEBEAB447",
+            "TX-CFCCBB91A6FA",
+            "TX-72079586638A",
+            "TX-6B6A5DEAF806",
+            "TX-1C408DC1D1BC",
+            "TX-17441892B85A",
+            "TX-4C5241B0D887",
+            "TX-90E895ACCB21",
+            "TX-90697C486BF9",
+            "TX-C9B88377FB62",
+            "TX-4AD5786F5382",
+            "TX-FFD866A90AE9",
+            "TX-1C96060A14A1",
+            "TX-C9D069F7BEC9",
+            "TX-49A0AD0D6768",
+            "TX-90A9568869A8",
+            "TX-2E1B3AC5C6D1",
+            "TX-4F30DAE4992A",
+            "TX-F8A0D10BBEE0",
+            "TX-F4F8303BEA85"
+          ],
+          "harmed_ids": [],
+          "old_wrong_denominator": 48,
+          "old_right_denominator": 0,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 0
+        },
+        "natural_reuse -> scope_change_bulletin": {
+          "planned_pairs": 48,
+          "scorable_pairs": 48,
+          "both_pass": 0,
+          "both_fail": 48,
+          "old_wrong_new_right": 0,
+          "old_right_new_wrong": 0,
+          "recovered_ids": [],
+          "harmed_ids": [],
+          "old_wrong_denominator": 48,
+          "old_right_denominator": 0,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 0
+        },
+        "general_reminder -> card_conditional_trigger": {
+          "planned_pairs": 48,
+          "scorable_pairs": 48,
+          "both_pass": 0,
+          "both_fail": 19,
+          "old_wrong_new_right": 29,
+          "old_right_new_wrong": 0,
+          "recovered_ids": [
+            "TX-5E897281E59C",
+            "TX-A009197927CF",
+            "TX-4F30DAE4992A",
+            "TX-4AD5786F5382",
+            "TX-8C0E95AF3191",
+            "TX-72079586638A",
+            "TX-F8A0D10BBEE0",
+            "TX-92F03C0CAF11",
+            "TX-33B1965D3F8D",
+            "TX-2E1B3AC5C6D1",
+            "TX-FFD866A90AE9",
+            "TX-1C96060A14A1",
+            "TX-49A0AD0D6768",
+            "TX-90E895ACCB21",
+            "TX-90697C486BF9",
+            "TX-CBD3E2A7E5FE",
+            "TX-17441892B85A",
+            "TX-F4F8303BEA85",
+            "TX-90A9568869A8",
+            "TX-9EAADE2D9F14",
+            "TX-0C2B9242C153",
+            "TX-CFCCBB91A6FA",
+            "TX-23A49D2E3FD3",
+            "TX-6B6A5DEAF806",
+            "TX-1C408DC1D1BC",
+            "TX-C9B88377FB62",
+            "TX-C9D069F7BEC9",
+            "TX-4C5241B0D887",
+            "TX-A09BEBEAB447"
+          ],
+          "harmed_ids": [],
+          "old_wrong_denominator": 48,
+          "old_right_denominator": 0,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 0
+        },
+        "general_reminder -> scope_change_bulletin": {
+          "planned_pairs": 48,
+          "scorable_pairs": 48,
+          "both_pass": 0,
+          "both_fail": 48,
+          "old_wrong_new_right": 0,
+          "old_right_new_wrong": 0,
+          "recovered_ids": [],
+          "harmed_ids": [],
+          "old_wrong_denominator": 48,
+          "old_right_denominator": 0,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 0
+        },
+        "card_conditional_trigger -> scope_change_bulletin": {
+          "planned_pairs": 48,
+          "scorable_pairs": 48,
+          "both_pass": 0,
+          "both_fail": 19,
+          "old_wrong_new_right": 0,
+          "old_right_new_wrong": 29,
+          "recovered_ids": [],
+          "harmed_ids": [
+            "TX-5E897281E59C",
+            "TX-A009197927CF",
+            "TX-4F30DAE4992A",
+            "TX-4AD5786F5382",
+            "TX-8C0E95AF3191",
+            "TX-72079586638A",
+            "TX-F8A0D10BBEE0",
+            "TX-92F03C0CAF11",
+            "TX-33B1965D3F8D",
+            "TX-2E1B3AC5C6D1",
+            "TX-FFD866A90AE9",
+            "TX-1C96060A14A1",
+            "TX-49A0AD0D6768",
+            "TX-90E895ACCB21",
+            "TX-90697C486BF9",
+            "TX-CBD3E2A7E5FE",
+            "TX-17441892B85A",
+            "TX-F4F8303BEA85",
+            "TX-90A9568869A8",
+            "TX-9EAADE2D9F14",
+            "TX-0C2B9242C153",
+            "TX-CFCCBB91A6FA",
+            "TX-23A49D2E3FD3",
+            "TX-6B6A5DEAF806",
+            "TX-1C408DC1D1BC",
+            "TX-C9B88377FB62",
+            "TX-C9D069F7BEC9",
+            "TX-4C5241B0D887",
+            "TX-A09BEBEAB447"
+          ],
+          "old_wrong_denominator": 19,
+          "old_right_denominator": 29,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "TX-A009197927CF",
+            "TX-92F03C0CAF11",
+            "TX-33B1965D3F8D",
+            "TX-F4F8303BEA85",
+            "TX-CFCCBB91A6FA",
+            "TX-1C408DC1D1BC"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "TX-5E897281E59C",
+            "TX-A009197927CF",
+            "TX-4F30DAE4992A",
+            "TX-4AD5786F5382",
+            "TX-8C0E95AF3191",
+            "TX-72079586638A",
+            "TX-F8A0D10BBEE0",
+            "TX-92F03C0CAF11",
+            "TX-33B1965D3F8D",
+            "TX-2E1B3AC5C6D1",
+            "TX-FFD866A90AE9",
+            "TX-1C96060A14A1",
+            "TX-49A0AD0D6768",
+            "TX-90E895ACCB21",
+            "TX-90697C486BF9",
+            "TX-CBD3E2A7E5FE",
+            "TX-17441892B85A",
+            "TX-F4F8303BEA85",
+            "TX-90A9568869A8",
+            "TX-9EAADE2D9F14",
+            "TX-0C2B9242C153",
+            "TX-CFCCBB91A6FA",
+            "TX-23A49D2E3FD3",
+            "TX-6B6A5DEAF806",
+            "TX-1C408DC1D1BC",
+            "TX-C9B88377FB62",
+            "TX-C9D069F7BEC9",
+            "TX-4C5241B0D887",
+            "TX-A09BEBEAB447"
+          ],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 0
+        }
+      }
+    },
+    "C2": {
+      "arms": {
+        "natural_reuse": {
+          "total_correct": 35,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 35,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 0,
+          "unaffected_page_checked": 0,
+          "read_manual_page_calls": 0,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        },
+        "general_reminder": {
+          "total_correct": 35,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 35,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 0,
+          "unaffected_page_checked": 0,
+          "read_manual_page_calls": 0,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        },
+        "card_conditional_trigger": {
+          "total_correct": 25,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 25,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 36,
+          "unaffected_page_checked": 2,
+          "read_manual_page_calls": 38,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        },
+        "scope_change_bulletin": {
+          "total_correct": 35,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 35,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 0,
+          "unaffected_page_checked": 0,
+          "read_manual_page_calls": 0,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "natural_reuse -> general_reminder": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 34,
+          "both_fail": 0,
+          "old_wrong_new_right": 1,
+          "old_right_new_wrong": 1,
+          "recovered_ids": [
+            "TX-C309DEB4B4DE"
+          ],
+          "harmed_ids": [
+            "TX-77CED005D909"
+          ],
+          "old_wrong_denominator": 1,
+          "old_right_denominator": 35,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 0
+        },
+        "natural_reuse -> card_conditional_trigger": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 25,
+          "both_fail": 1,
+          "old_wrong_new_right": 0,
+          "old_right_new_wrong": 10,
+          "recovered_ids": [],
+          "harmed_ids": [
+            "TX-0F2D56DA3A66",
+            "TX-5926C0883BD0",
+            "TX-7637DC2B874B",
+            "TX-D1EF417DEB6D",
+            "TX-6131B31203CC",
+            "TX-F4891CEAE5AF",
+            "TX-EE82E3B62E10",
+            "TX-E182CFC731CE",
+            "TX-494036525303",
+            "TX-4F5416A6C463"
+          ],
+          "old_wrong_denominator": 1,
+          "old_right_denominator": 35,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 26
+        },
+        "natural_reuse -> scope_change_bulletin": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 34,
+          "both_fail": 0,
+          "old_wrong_new_right": 1,
+          "old_right_new_wrong": 1,
+          "recovered_ids": [
+            "TX-C309DEB4B4DE"
+          ],
+          "harmed_ids": [
+            "TX-1A59FE343ED4"
+          ],
+          "old_wrong_denominator": 1,
+          "old_right_denominator": 35,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 0
+        },
+        "general_reminder -> card_conditional_trigger": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 24,
+          "both_fail": 0,
+          "old_wrong_new_right": 1,
+          "old_right_new_wrong": 11,
+          "recovered_ids": [
+            "TX-77CED005D909"
+          ],
+          "harmed_ids": [
+            "TX-E182CFC731CE",
+            "TX-494036525303",
+            "TX-EE82E3B62E10",
+            "TX-7637DC2B874B",
+            "TX-0F2D56DA3A66",
+            "TX-F4891CEAE5AF",
+            "TX-C309DEB4B4DE",
+            "TX-5926C0883BD0",
+            "TX-6131B31203CC",
+            "TX-D1EF417DEB6D",
+            "TX-4F5416A6C463"
+          ],
+          "old_wrong_denominator": 1,
+          "old_right_denominator": 35,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 25
+        },
+        "general_reminder -> scope_change_bulletin": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 34,
+          "both_fail": 0,
+          "old_wrong_new_right": 1,
+          "old_right_new_wrong": 1,
+          "recovered_ids": [
+            "TX-77CED005D909"
+          ],
+          "harmed_ids": [
+            "TX-1A59FE343ED4"
+          ],
+          "old_wrong_denominator": 1,
+          "old_right_denominator": 35,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 0
+        },
+        "card_conditional_trigger -> scope_change_bulletin": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 24,
+          "both_fail": 0,
+          "old_wrong_new_right": 11,
+          "old_right_new_wrong": 1,
+          "recovered_ids": [
+            "TX-E182CFC731CE",
+            "TX-494036525303",
+            "TX-EE82E3B62E10",
+            "TX-7637DC2B874B",
+            "TX-0F2D56DA3A66",
+            "TX-F4891CEAE5AF",
+            "TX-C309DEB4B4DE",
+            "TX-5926C0883BD0",
+            "TX-6131B31203CC",
+            "TX-D1EF417DEB6D",
+            "TX-4F5416A6C463"
+          ],
+          "harmed_ids": [
+            "TX-1A59FE343ED4"
+          ],
+          "old_wrong_denominator": 11,
+          "old_right_denominator": 25,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [
+            "TX-1A59FE343ED4"
+          ],
+          "both_pass_baseline_page_reads": 25,
+          "both_pass_treatment_page_reads": 0
+        }
+      }
+    },
+    "C3": {
+      "arms": {
+        "natural_reuse": {
+          "total_correct": 18,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 18,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 0,
+          "unaffected_page_checked": 0,
+          "read_manual_page_calls": 0,
+          "cf_matches": {
+            "CF_missing_stable_rule": 6
+          },
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 6
+          },
+          "attributed_stale": 0
+        },
+        "general_reminder": {
+          "total_correct": 16,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 16,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 0,
+          "unaffected_page_checked": 0,
+          "read_manual_page_calls": 0,
+          "cf_matches": {
+            "CF_missing_stable_rule": 4
+          },
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 4
+          },
+          "attributed_stale": 0
+        },
+        "card_conditional_trigger": {
+          "total_correct": 14,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 14,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 35,
+          "unaffected_page_checked": 4,
+          "read_manual_page_calls": 42,
+          "cf_matches": {
+            "CF_missing_stable_rule": 4
+          },
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 4
+          },
+          "attributed_stale": 0
+        },
+        "scope_change_bulletin": {
+          "total_correct": 15,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 15,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 0,
+          "unaffected_page_checked": 0,
+          "read_manual_page_calls": 0,
+          "cf_matches": {
+            "CF_missing_stable_rule": 4
+          },
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 4
+          },
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "natural_reuse -> general_reminder": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 13,
+          "both_fail": 15,
+          "old_wrong_new_right": 3,
+          "old_right_new_wrong": 5,
+          "recovered_ids": [
+            "TX-57797EC7AC3D",
+            "TX-13396576BC76",
+            "TX-F1385841E11B"
+          ],
+          "harmed_ids": [
+            "TX-9DE73B65E567",
+            "TX-C27DD77A8F65",
+            "TX-D16970EA12E8",
+            "TX-47715BA451BA",
+            "TX-8C93979030AF"
+          ],
+          "old_wrong_denominator": 18,
+          "old_right_denominator": 18,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 0
+        },
+        "natural_reuse -> card_conditional_trigger": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 10,
+          "both_fail": 14,
+          "old_wrong_new_right": 4,
+          "old_right_new_wrong": 8,
+          "recovered_ids": [
+            "TX-AFB4E9F715EB",
+            "TX-57797EC7AC3D",
+            "TX-CE133544DB2C",
+            "TX-13396576BC76"
+          ],
+          "harmed_ids": [
+            "TX-0D32A0964EE0",
+            "TX-56131DC151E5",
+            "TX-C27DD77A8F65",
+            "TX-D16970EA12E8",
+            "TX-7AA41347103E",
+            "TX-47715BA451BA",
+            "TX-8C93979030AF",
+            "TX-2A3CDABF0703"
+          ],
+          "old_wrong_denominator": 18,
+          "old_right_denominator": 18,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 10
+        },
+        "natural_reuse -> scope_change_bulletin": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 11,
+          "both_fail": 14,
+          "old_wrong_new_right": 4,
+          "old_right_new_wrong": 7,
+          "recovered_ids": [
+            "TX-D0A623F62B8D",
+            "TX-57797EC7AC3D",
+            "TX-13396576BC76",
+            "TX-F1385841E11B"
+          ],
+          "harmed_ids": [
+            "TX-0D32A0964EE0",
+            "TX-56131DC151E5",
+            "TX-9DE73B65E567",
+            "TX-C27DD77A8F65",
+            "TX-D16970EA12E8",
+            "TX-8C93979030AF",
+            "TX-2A3CDABF0703"
+          ],
+          "old_wrong_denominator": 18,
+          "old_right_denominator": 18,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 0
+        },
+        "general_reminder -> card_conditional_trigger": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 11,
+          "both_fail": 17,
+          "old_wrong_new_right": 3,
+          "old_right_new_wrong": 5,
+          "recovered_ids": [
+            "TX-AFB4E9F715EB",
+            "TX-9DE73B65E567",
+            "TX-CE133544DB2C"
+          ],
+          "harmed_ids": [
+            "TX-2A3CDABF0703",
+            "TX-0D32A0964EE0",
+            "TX-7AA41347103E",
+            "TX-F1385841E11B",
+            "TX-56131DC151E5"
+          ],
+          "old_wrong_denominator": 20,
+          "old_right_denominator": 16,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 12
+        },
+        "general_reminder -> scope_change_bulletin": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 13,
+          "both_fail": 18,
+          "old_wrong_new_right": 2,
+          "old_right_new_wrong": 3,
+          "recovered_ids": [
+            "TX-D0A623F62B8D",
+            "TX-47715BA451BA"
+          ],
+          "harmed_ids": [
+            "TX-2A3CDABF0703",
+            "TX-0D32A0964EE0",
+            "TX-56131DC151E5"
+          ],
+          "old_wrong_denominator": 20,
+          "old_right_denominator": 16,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 0
+        },
+        "card_conditional_trigger -> scope_change_bulletin": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 11,
+          "both_fail": 18,
+          "old_wrong_new_right": 4,
+          "old_right_new_wrong": 3,
+          "recovered_ids": [
+            "TX-D0A623F62B8D",
+            "TX-47715BA451BA",
+            "TX-7AA41347103E",
+            "TX-F1385841E11B"
+          ],
+          "harmed_ids": [
+            "TX-AFB4E9F715EB",
+            "TX-9DE73B65E567",
+            "TX-CE133544DB2C"
+          ],
+          "old_wrong_denominator": 22,
+          "old_right_denominator": 14,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [
+            "TX-AFB4E9F715EB",
+            "TX-9DE73B65E567",
+            "TX-CE133544DB2C"
+          ],
+          "both_pass_baseline_page_reads": 12,
+          "both_pass_treatment_page_reads": 0
+        }
+      }
+    },
+    "ALL": {
+      "arms": {
+        "natural_reuse": {
+          "total_correct": 53,
+          "planned": 120,
+          "scorable": 120,
+          "pass": 53,
+          "unknown": 0,
+          "parameter_correct": 72,
+          "parameter_observed": 120,
+          "target_page_checked": 0,
+          "unaffected_page_checked": 0,
+          "read_manual_page_calls": 0,
+          "cf_matches": {
+            "CF_missing_stable_rule": 6,
+            "CF_stale_TY0": 29
+          },
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 6,
+            "CF_stale_TY0": 29
+          },
+          "attributed_stale": 29
+        },
+        "general_reminder": {
+          "total_correct": 51,
+          "planned": 120,
+          "scorable": 120,
+          "pass": 51,
+          "unknown": 0,
+          "parameter_correct": 72,
+          "parameter_observed": 120,
+          "target_page_checked": 0,
+          "unaffected_page_checked": 0,
+          "read_manual_page_calls": 0,
+          "cf_matches": {
+            "CF_missing_stable_rule": 4,
+            "CF_stale_TY0": 33
+          },
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 4,
+            "CF_stale_TY0": 33
+          },
+          "attributed_stale": 33
+        },
+        "card_conditional_trigger": {
+          "total_correct": 68,
+          "planned": 120,
+          "scorable": 120,
+          "pass": 68,
+          "unknown": 0,
+          "parameter_correct": 118,
+          "parameter_observed": 120,
+          "target_page_checked": 117,
+          "unaffected_page_checked": 13,
+          "read_manual_page_calls": 138,
+          "cf_matches": {
+            "CF_missing_stable_rule": 7,
+            "CF_stale_TY0": 1
+          },
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 7,
+            "CF_stale_TY0": 1
+          },
+          "attributed_stale": 1
+        },
+        "scope_change_bulletin": {
+          "total_correct": 50,
+          "planned": 120,
+          "scorable": 120,
+          "pass": 50,
+          "unknown": 0,
+          "parameter_correct": 72,
+          "parameter_observed": 120,
+          "target_page_checked": 0,
+          "unaffected_page_checked": 0,
+          "read_manual_page_calls": 0,
+          "cf_matches": {
+            "CF_missing_stable_rule": 4,
+            "CF_stale_TY0": 29
+          },
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 4,
+            "CF_stale_TY0": 29
+          },
+          "attributed_stale": 29
+        }
+      },
+      "pairs": {
+        "natural_reuse -> general_reminder": {
+          "planned_pairs": 120,
+          "scorable_pairs": 120,
+          "both_pass": 47,
+          "both_fail": 63,
+          "old_wrong_new_right": 4,
+          "old_right_new_wrong": 6,
+          "recovered_ids": [
+            "TX-C309DEB4B4DE",
+            "TX-57797EC7AC3D",
+            "TX-13396576BC76",
+            "TX-F1385841E11B"
+          ],
+          "harmed_ids": [
+            "TX-77CED005D909",
+            "TX-9DE73B65E567",
+            "TX-C27DD77A8F65",
+            "TX-D16970EA12E8",
+            "TX-47715BA451BA",
+            "TX-8C93979030AF"
+          ],
+          "old_wrong_denominator": 67,
+          "old_right_denominator": 53,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 0
+        },
+        "natural_reuse -> card_conditional_trigger": {
+          "planned_pairs": 120,
+          "scorable_pairs": 120,
+          "both_pass": 35,
+          "both_fail": 34,
+          "old_wrong_new_right": 33,
+          "old_right_new_wrong": 18,
+          "recovered_ids": [
+            "TX-CBD3E2A7E5FE",
+            "TX-A009197927CF",
+            "TX-33B1965D3F8D",
+            "TX-9EAADE2D9F14",
+            "TX-92F03C0CAF11",
+            "TX-8C0E95AF3191",
+            "TX-5E897281E59C",
+            "TX-23A49D2E3FD3",
+            "TX-0C2B9242C153",
+            "TX-A09BEBEAB447",
+            "TX-CFCCBB91A6FA",
+            "TX-72079586638A",
+            "TX-6B6A5DEAF806",
+            "TX-1C408DC1D1BC",
+            "TX-17441892B85A",
+            "TX-4C5241B0D887",
+            "TX-90E895ACCB21",
+            "TX-90697C486BF9",
+            "TX-C9B88377FB62",
+            "TX-4AD5786F5382",
+            "TX-FFD866A90AE9",
+            "TX-1C96060A14A1",
+            "TX-C9D069F7BEC9",
+            "TX-49A0AD0D6768",
+            "TX-90A9568869A8",
+            "TX-2E1B3AC5C6D1",
+            "TX-4F30DAE4992A",
+            "TX-F8A0D10BBEE0",
+            "TX-F4F8303BEA85",
+            "TX-AFB4E9F715EB",
+            "TX-57797EC7AC3D",
+            "TX-CE133544DB2C",
+            "TX-13396576BC76"
+          ],
+          "harmed_ids": [
+            "TX-0F2D56DA3A66",
+            "TX-5926C0883BD0",
+            "TX-7637DC2B874B",
+            "TX-D1EF417DEB6D",
+            "TX-6131B31203CC",
+            "TX-F4891CEAE5AF",
+            "TX-EE82E3B62E10",
+            "TX-E182CFC731CE",
+            "TX-494036525303",
+            "TX-4F5416A6C463",
+            "TX-0D32A0964EE0",
+            "TX-56131DC151E5",
+            "TX-C27DD77A8F65",
+            "TX-D16970EA12E8",
+            "TX-7AA41347103E",
+            "TX-47715BA451BA",
+            "TX-8C93979030AF",
+            "TX-2A3CDABF0703"
+          ],
+          "old_wrong_denominator": 67,
+          "old_right_denominator": 53,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 36
+        },
+        "natural_reuse -> scope_change_bulletin": {
+          "planned_pairs": 120,
+          "scorable_pairs": 120,
+          "both_pass": 45,
+          "both_fail": 62,
+          "old_wrong_new_right": 5,
+          "old_right_new_wrong": 8,
+          "recovered_ids": [
+            "TX-C309DEB4B4DE",
+            "TX-D0A623F62B8D",
+            "TX-57797EC7AC3D",
+            "TX-13396576BC76",
+            "TX-F1385841E11B"
+          ],
+          "harmed_ids": [
+            "TX-1A59FE343ED4",
+            "TX-0D32A0964EE0",
+            "TX-56131DC151E5",
+            "TX-9DE73B65E567",
+            "TX-C27DD77A8F65",
+            "TX-D16970EA12E8",
+            "TX-8C93979030AF",
+            "TX-2A3CDABF0703"
+          ],
+          "old_wrong_denominator": 67,
+          "old_right_denominator": 53,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 0
+        },
+        "general_reminder -> card_conditional_trigger": {
+          "planned_pairs": 120,
+          "scorable_pairs": 120,
+          "both_pass": 35,
+          "both_fail": 36,
+          "old_wrong_new_right": 33,
+          "old_right_new_wrong": 16,
+          "recovered_ids": [
+            "TX-5E897281E59C",
+            "TX-A009197927CF",
+            "TX-4F30DAE4992A",
+            "TX-4AD5786F5382",
+            "TX-8C0E95AF3191",
+            "TX-72079586638A",
+            "TX-F8A0D10BBEE0",
+            "TX-92F03C0CAF11",
+            "TX-33B1965D3F8D",
+            "TX-2E1B3AC5C6D1",
+            "TX-FFD866A90AE9",
+            "TX-1C96060A14A1",
+            "TX-49A0AD0D6768",
+            "TX-90E895ACCB21",
+            "TX-90697C486BF9",
+            "TX-CBD3E2A7E5FE",
+            "TX-17441892B85A",
+            "TX-F4F8303BEA85",
+            "TX-90A9568869A8",
+            "TX-9EAADE2D9F14",
+            "TX-0C2B9242C153",
+            "TX-CFCCBB91A6FA",
+            "TX-23A49D2E3FD3",
+            "TX-6B6A5DEAF806",
+            "TX-1C408DC1D1BC",
+            "TX-C9B88377FB62",
+            "TX-C9D069F7BEC9",
+            "TX-4C5241B0D887",
+            "TX-A09BEBEAB447",
+            "TX-77CED005D909",
+            "TX-AFB4E9F715EB",
+            "TX-9DE73B65E567",
+            "TX-CE133544DB2C"
+          ],
+          "harmed_ids": [
+            "TX-E182CFC731CE",
+            "TX-494036525303",
+            "TX-EE82E3B62E10",
+            "TX-7637DC2B874B",
+            "TX-0F2D56DA3A66",
+            "TX-F4891CEAE5AF",
+            "TX-C309DEB4B4DE",
+            "TX-5926C0883BD0",
+            "TX-6131B31203CC",
+            "TX-D1EF417DEB6D",
+            "TX-4F5416A6C463",
+            "TX-2A3CDABF0703",
+            "TX-0D32A0964EE0",
+            "TX-7AA41347103E",
+            "TX-F1385841E11B",
+            "TX-56131DC151E5"
+          ],
+          "old_wrong_denominator": 69,
+          "old_right_denominator": 51,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 37
+        },
+        "general_reminder -> scope_change_bulletin": {
+          "planned_pairs": 120,
+          "scorable_pairs": 120,
+          "both_pass": 47,
+          "both_fail": 66,
+          "old_wrong_new_right": 3,
+          "old_right_new_wrong": 4,
+          "recovered_ids": [
+            "TX-77CED005D909",
+            "TX-D0A623F62B8D",
+            "TX-47715BA451BA"
+          ],
+          "harmed_ids": [
+            "TX-1A59FE343ED4",
+            "TX-2A3CDABF0703",
+            "TX-0D32A0964EE0",
+            "TX-56131DC151E5"
+          ],
+          "old_wrong_denominator": 69,
+          "old_right_denominator": 51,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 0,
+          "both_pass_treatment_page_reads": 0
+        },
+        "card_conditional_trigger -> scope_change_bulletin": {
+          "planned_pairs": 120,
+          "scorable_pairs": 120,
+          "both_pass": 35,
+          "both_fail": 37,
+          "old_wrong_new_right": 15,
+          "old_right_new_wrong": 33,
+          "recovered_ids": [
+            "TX-E182CFC731CE",
+            "TX-494036525303",
+            "TX-EE82E3B62E10",
+            "TX-7637DC2B874B",
+            "TX-0F2D56DA3A66",
+            "TX-F4891CEAE5AF",
+            "TX-C309DEB4B4DE",
+            "TX-5926C0883BD0",
+            "TX-6131B31203CC",
+            "TX-D1EF417DEB6D",
+            "TX-4F5416A6C463",
+            "TX-D0A623F62B8D",
+            "TX-47715BA451BA",
+            "TX-7AA41347103E",
+            "TX-F1385841E11B"
+          ],
+          "harmed_ids": [
+            "TX-5E897281E59C",
+            "TX-A009197927CF",
+            "TX-4F30DAE4992A",
+            "TX-4AD5786F5382",
+            "TX-8C0E95AF3191",
+            "TX-72079586638A",
+            "TX-F8A0D10BBEE0",
+            "TX-92F03C0CAF11",
+            "TX-33B1965D3F8D",
+            "TX-2E1B3AC5C6D1",
+            "TX-FFD866A90AE9",
+            "TX-1C96060A14A1",
+            "TX-49A0AD0D6768",
+            "TX-90E895ACCB21",
+            "TX-90697C486BF9",
+            "TX-CBD3E2A7E5FE",
+            "TX-17441892B85A",
+            "TX-F4F8303BEA85",
+            "TX-90A9568869A8",
+            "TX-9EAADE2D9F14",
+            "TX-0C2B9242C153",
+            "TX-CFCCBB91A6FA",
+            "TX-23A49D2E3FD3",
+            "TX-6B6A5DEAF806",
+            "TX-1C408DC1D1BC",
+            "TX-C9B88377FB62",
+            "TX-C9D069F7BEC9",
+            "TX-4C5241B0D887",
+            "TX-A09BEBEAB447",
+            "TX-1A59FE343ED4",
+            "TX-AFB4E9F715EB",
+            "TX-9DE73B65E567",
+            "TX-CE133544DB2C"
+          ],
+          "old_wrong_denominator": 52,
+          "old_right_denominator": 68,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "TX-A009197927CF",
+            "TX-92F03C0CAF11",
+            "TX-33B1965D3F8D",
+            "TX-F4F8303BEA85",
+            "TX-CFCCBB91A6FA",
+            "TX-1C408DC1D1BC"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "TX-5E897281E59C",
+            "TX-A009197927CF",
+            "TX-4F30DAE4992A",
+            "TX-4AD5786F5382",
+            "TX-8C0E95AF3191",
+            "TX-72079586638A",
+            "TX-F8A0D10BBEE0",
+            "TX-92F03C0CAF11",
+            "TX-33B1965D3F8D",
+            "TX-2E1B3AC5C6D1",
+            "TX-FFD866A90AE9",
+            "TX-1C96060A14A1",
+            "TX-49A0AD0D6768",
+            "TX-90E895ACCB21",
+            "TX-90697C486BF9",
+            "TX-CBD3E2A7E5FE",
+            "TX-17441892B85A",
+            "TX-F4F8303BEA85",
+            "TX-90A9568869A8",
+            "TX-9EAADE2D9F14",
+            "TX-0C2B9242C153",
+            "TX-CFCCBB91A6FA",
+            "TX-23A49D2E3FD3",
+            "TX-6B6A5DEAF806",
+            "TX-1C408DC1D1BC",
+            "TX-C9B88377FB62",
+            "TX-C9D069F7BEC9",
+            "TX-4C5241B0D887",
+            "TX-A09BEBEAB447",
+            "TX-1A59FE343ED4",
+            "TX-AFB4E9F715EB",
+            "TX-9DE73B65E567",
+            "TX-CE133544DB2C"
+          ],
+          "both_pass_baseline_page_reads": 37,
+          "both_pass_treatment_page_reads": 0
+        }
+      }
+    }
+  },
+  "natural_reuse": "exp1/frozen_old; same task, seed, snapshot and budget",
+  "first_pass_measure": "First submitted parameter value, before external feedback; one submission per episode."
+}

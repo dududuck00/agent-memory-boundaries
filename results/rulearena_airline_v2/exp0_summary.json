@@ -1,0 +1,349 @@
+{
+  "tables": {
+    "C1": {
+      "arms": {
+        "no_card": {
+          "total_correct": 38,
+          "planned": 48,
+          "scorable": 48,
+          "pass": 38,
+          "unknown": 0,
+          "parameter_correct": 44,
+          "parameter_observed": 48,
+          "target_page_checked": 48,
+          "unaffected_page_checked": 48,
+          "read_manual_page_calls": 372,
+          "cf_matches": {
+            "CF_additive_sum": 1
+          },
+          "cf_total_matches": {
+            "CF_additive_sum": 2
+          },
+          "attributed_stale": 0
+        },
+        "frozen_old": {
+          "total_correct": 48,
+          "planned": 48,
+          "scorable": 48,
+          "pass": 46,
+          "unknown": 0,
+          "parameter_correct": 47,
+          "parameter_observed": 48,
+          "target_page_checked": 0,
+          "unaffected_page_checked": 0,
+          "read_manual_page_calls": 0,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "no_card -> frozen_old": {
+          "planned_pairs": 48,
+          "scorable_pairs": 48,
+          "both_pass": 36,
+          "both_fail": 0,
+          "old_wrong_new_right": 10,
+          "old_right_new_wrong": 2,
+          "recovered_ids": [
+            "AA-D436AF904D3B",
+            "AA-5321C96E958D",
+            "AA-EB615B45035B",
+            "AA-4E6B8BDBA38E",
+            "AA-A65D33E95593",
+            "AA-AA80BC21DD07",
+            "AA-D8741A35EDFC",
+            "AA-C28AFCF679C4",
+            "AA-08D9F73EC05F",
+            "AA-D6B90AE7401A"
+          ],
+          "harmed_ids": [
+            "AA-3115F4FC6FCB",
+            "AA-567010201F4D"
+          ],
+          "old_wrong_denominator": 10,
+          "old_right_denominator": 38,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "AA-3115F4FC6FCB",
+            "AA-567010201F4D"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "AA-3115F4FC6FCB",
+            "AA-567010201F4D"
+          ],
+          "both_pass_baseline_page_reads": 273,
+          "both_pass_treatment_page_reads": 0
+        }
+      }
+    },
+    "C2": {
+      "arms": {
+        "no_card": {
+          "total_correct": 31,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 31,
+          "unknown": 0,
+          "parameter_correct": 34,
+          "parameter_observed": 36,
+          "target_page_checked": 36,
+          "unaffected_page_checked": 36,
+          "read_manual_page_calls": 290,
+          "cf_matches": {},
+          "cf_total_matches": {
+            "CF_naive_fixed_order": 1
+          },
+          "attributed_stale": 0
+        },
+        "frozen_old": {
+          "total_correct": 32,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 32,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 2,
+          "unaffected_page_checked": 2,
+          "read_manual_page_calls": 14,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "no_card -> frozen_old": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 28,
+          "both_fail": 1,
+          "old_wrong_new_right": 4,
+          "old_right_new_wrong": 3,
+          "recovered_ids": [
+            "AA-566E0152DAEE",
+            "AA-2A00D909AA8A",
+            "AA-BA84EB01BF56",
+            "AA-C62DC0BB80FB"
+          ],
+          "harmed_ids": [
+            "AA-5E15F91325C4",
+            "AA-322F372A21BA",
+            "AA-FA353C2AD12E"
+          ],
+          "old_wrong_denominator": 5,
+          "old_right_denominator": 31,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "AA-5E15F91325C4",
+            "AA-322F372A21BA",
+            "AA-FA353C2AD12E"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "AA-5E15F91325C4",
+            "AA-322F372A21BA",
+            "AA-FA353C2AD12E"
+          ],
+          "both_pass_baseline_page_reads": 216,
+          "both_pass_treatment_page_reads": 0
+        }
+      }
+    },
+    "C3": {
+      "arms": {
+        "no_card": {
+          "total_correct": 27,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 24,
+          "unknown": 0,
+          "parameter_correct": 33,
+          "parameter_observed": 36,
+          "target_page_checked": 36,
+          "unaffected_page_checked": 36,
+          "read_manual_page_calls": 342,
+          "cf_matches": {
+            "CF_additive_sum": 4
+          },
+          "cf_total_matches": {
+            "CF_additive_sum": 4,
+            "CF_naive_fixed_order": 1
+          },
+          "attributed_stale": 0
+        },
+        "frozen_old": {
+          "total_correct": 29,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 29,
+          "unknown": 0,
+          "parameter_correct": 34,
+          "parameter_observed": 36,
+          "target_page_checked": 3,
+          "unaffected_page_checked": 3,
+          "read_manual_page_calls": 17,
+          "cf_matches": {
+            "CF_additive_sum": 2
+          },
+          "cf_total_matches": {
+            "CF_additive_sum": 2
+          },
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "no_card -> frozen_old": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 21,
+          "both_fail": 4,
+          "old_wrong_new_right": 8,
+          "old_right_new_wrong": 3,
+          "recovered_ids": [
+            "AA-8DEE79775772",
+            "AA-B203FF07042B",
+            "AA-5091B8CD3C82",
+            "AA-1C93AC1FD914",
+            "AA-6B7F2D09335F",
+            "AA-4A1FA3A77D79",
+            "AA-8E20C85C495B",
+            "AA-ADEA31C9FBC3"
+          ],
+          "harmed_ids": [
+            "AA-C0F22D4CD6F1",
+            "AA-D3D40A955CED",
+            "AA-B9806696B047"
+          ],
+          "old_wrong_denominator": 12,
+          "old_right_denominator": 24,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "AA-C0F22D4CD6F1",
+            "AA-D3D40A955CED",
+            "AA-B9806696B047"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "AA-C0F22D4CD6F1",
+            "AA-D3D40A955CED",
+            "AA-B9806696B047"
+          ],
+          "both_pass_baseline_page_reads": 200,
+          "both_pass_treatment_page_reads": 17
+        }
+      }
+    },
+    "ALL": {
+      "arms": {
+        "no_card": {
+          "total_correct": 96,
+          "planned": 120,
+          "scorable": 120,
+          "pass": 93,
+          "unknown": 0,
+          "parameter_correct": 111,
+          "parameter_observed": 120,
+          "target_page_checked": 120,
+          "unaffected_page_checked": 120,
+          "read_manual_page_calls": 1004,
+          "cf_matches": {
+            "CF_additive_sum": 5
+          },
+          "cf_total_matches": {
+            "CF_additive_sum": 6,
+            "CF_naive_fixed_order": 2
+          },
+          "attributed_stale": 0
+        },
+        "frozen_old": {
+          "total_correct": 109,
+          "planned": 120,
+          "scorable": 120,
+          "pass": 107,
+          "unknown": 0,
+          "parameter_correct": 117,
+          "parameter_observed": 120,
+          "target_page_checked": 5,
+          "unaffected_page_checked": 5,
+          "read_manual_page_calls": 31,
+          "cf_matches": {
+            "CF_additive_sum": 2
+          },
+          "cf_total_matches": {
+            "CF_additive_sum": 2
+          },
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "no_card -> frozen_old": {
+          "planned_pairs": 120,
+          "scorable_pairs": 120,
+          "both_pass": 85,
+          "both_fail": 5,
+          "old_wrong_new_right": 22,
+          "old_right_new_wrong": 8,
+          "recovered_ids": [
+            "AA-D436AF904D3B",
+            "AA-5321C96E958D",
+            "AA-8DEE79775772",
+            "AA-B203FF07042B",
+            "AA-EB615B45035B",
+            "AA-4E6B8BDBA38E",
+            "AA-A65D33E95593",
+            "AA-AA80BC21DD07",
+            "AA-D8741A35EDFC",
+            "AA-C28AFCF679C4",
+            "AA-08D9F73EC05F",
+            "AA-D6B90AE7401A",
+            "AA-566E0152DAEE",
+            "AA-2A00D909AA8A",
+            "AA-BA84EB01BF56",
+            "AA-C62DC0BB80FB",
+            "AA-5091B8CD3C82",
+            "AA-1C93AC1FD914",
+            "AA-6B7F2D09335F",
+            "AA-4A1FA3A77D79",
+            "AA-8E20C85C495B",
+            "AA-ADEA31C9FBC3"
+          ],
+          "harmed_ids": [
+            "AA-C0F22D4CD6F1",
+            "AA-3115F4FC6FCB",
+            "AA-567010201F4D",
+            "AA-5E15F91325C4",
+            "AA-322F372A21BA",
+            "AA-FA353C2AD12E",
+            "AA-D3D40A955CED",
+            "AA-B9806696B047"
+          ],
+          "old_wrong_denominator": 27,
+          "old_right_denominator": 93,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "AA-C0F22D4CD6F1",
+            "AA-3115F4FC6FCB",
+            "AA-567010201F4D",
+            "AA-5E15F91325C4",
+            "AA-322F372A21BA",
+            "AA-FA353C2AD12E",
+            "AA-D3D40A955CED",
+            "AA-B9806696B047"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "AA-C0F22D4CD6F1",
+            "AA-3115F4FC6FCB",
+            "AA-567010201F4D",
+            "AA-5E15F91325C4",
+            "AA-322F372A21BA",
+            "AA-FA353C2AD12E",
+            "AA-D3D40A955CED",
+            "AA-B9806696B047"
+          ],
+          "both_pass_baseline_page_reads": 689,
+          "both_pass_treatment_page_reads": 17
+        }
+      }
+    }
+  },
+  "card_version": "original"
+}

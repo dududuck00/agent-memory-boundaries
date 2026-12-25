@@ -1,0 +1,90 @@
+{
+  "tag": "e0-calibration",
+  "model": "glm-5.3-flash",
+  "reasoning_effort": "low",
+  "planned": 116,
+  "unknown": [],
+  "unknown_count": 0,
+  "by_slice": {
+    "all": {
+      "keep": {
+        "n": 58,
+        "PASS": 50,
+        "FAIL": 8,
+        "UNKNOWN": 0,
+        "queries_total": 163
+      },
+      "none": {
+        "n": 58,
+        "PASS": 49,
+        "FAIL": 9,
+        "UNKNOWN": 0,
+        "queries_total": 369
+      }
+    },
+    "day": {
+      "keep": {
+        "n": 12,
+        "PASS": 9,
+        "FAIL": 3,
+        "UNKNOWN": 0,
+        "queries_total": 48
+      },
+      "none": {
+        "n": 12,
+        "PASS": 8,
+        "FAIL": 4,
+        "UNKNOWN": 0,
+        "queries_total": 130
+      }
+    },
+    "full": {
+      "keep": {
+        "n": 36,
+        "PASS": 31,
+        "FAIL": 5,
+        "UNKNOWN": 0,
+        "queries_total": 82
+      },
+      "none": {
+        "n": 36,
+        "PASS": 33,
+        "FAIL": 3,
+        "UNKNOWN": 0,
+        "queries_total": 158
+      }
+    },
+    "stable": {
+      "keep": {
+        "n": 10,
+        "PASS": 10,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "queries_total": 33
+      },
+      "none": {
+        "n": 10,
+        "PASS": 8,
+        "FAIL": 2,
+        "UNKNOWN": 0,
+        "queries_total": 81
+      }
+    }
+  },
+  "shared_pass_none_vs_keep": {
+    "pairs": 44,
+    "queries_none": 272,
+    "queries_keep": 120,
+    "saved": 152
+  },
+  "usage": {
+    "completed_calls": 648,
+    "prompt_tokens": 668171,
+    "cached_tokens": 102464,
+    "miss_prompt_tokens": 565707,
+    "completion_tokens": 39235,
+    "reasoning_tokens": 22488,
+    "est_rmb_glm53_flash": 0.586,
+    "est_rmb_glm54": 5.8292
+  }
+}

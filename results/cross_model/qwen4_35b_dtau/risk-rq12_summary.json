@@ -1,0 +1,51 @@
+{
+  "planned": 84,
+  "counts": {
+    "explicit/natural": {
+      "FAIL": 11,
+      "first_arg_ok": 12,
+      "clearance_ok": 11,
+      "priority_ok": 11,
+      "downstream_ok": 4,
+      "PASS": 3
+    },
+    "explicit/general": {
+      "FAIL": 9,
+      "first_arg_ok": 11,
+      "PASS": 5,
+      "clearance_ok": 10,
+      "downstream_ok": 6,
+      "priority_ok": 10
+    },
+    "explicit/version-evidence": {
+      "FAIL": 10,
+      "first_arg_ok": 12,
+      "clearance_ok": 12,
+      "priority_ok": 12,
+      "PASS": 4,
+      "downstream_ok": 5
+    },
+    "omitted/natural": {
+      "FAIL": 14,
+      "clearance_ok": 5,
+      "priority_ok": 12,
+      "downstream_ok": 7,
+      "first_arg_ok": 10
+    },
+    "omitted/general": {
+      "FAIL": 14,
+      "clearance_ok": 5,
+      "downstream_ok": 9,
+      "priority_ok": 13,
+      "first_arg_ok": 9
+    },
+    "omitted/version-evidence": {
+      "FAIL": 14,
+      "first_arg_ok": 12,
+      "clearance_ok": 4,
+      "downstream_ok": 4,
+      "priority_ok": 11
+    }
+  },
+  "unknown": []
+}

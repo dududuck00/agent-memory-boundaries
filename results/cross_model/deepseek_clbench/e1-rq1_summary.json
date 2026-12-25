@@ -1,0 +1,135 @@
+{
+  "tag": "e1-rq1",
+  "model": "deepseek-flash",
+  "planned": 232,
+  "unknown": [],
+  "unknown_count": 0,
+  "by_slice": {
+    "all": {
+      "broad": {
+        "n": 58,
+        "PASS": 42,
+        "FAIL": 16,
+        "UNKNOWN": 0,
+        "queries_total": 418
+      },
+      "keep": {
+        "n": 58,
+        "PASS": 27,
+        "FAIL": 31,
+        "UNKNOWN": 0,
+        "queries_total": 323
+      },
+      "local": {
+        "n": 58,
+        "PASS": 42,
+        "FAIL": 16,
+        "UNKNOWN": 0,
+        "queries_total": 302
+      },
+      "none": {
+        "n": 58,
+        "PASS": 45,
+        "FAIL": 13,
+        "UNKNOWN": 0,
+        "queries_total": 425
+      }
+    },
+    "day": {
+      "broad": {
+        "n": 12,
+        "PASS": 7,
+        "FAIL": 5,
+        "UNKNOWN": 0,
+        "queries_total": 134
+      },
+      "keep": {
+        "n": 12,
+        "PASS": 8,
+        "FAIL": 4,
+        "UNKNOWN": 0,
+        "queries_total": 99
+      },
+      "local": {
+        "n": 12,
+        "PASS": 5,
+        "FAIL": 7,
+        "UNKNOWN": 0,
+        "queries_total": 115
+      },
+      "none": {
+        "n": 12,
+        "PASS": 9,
+        "FAIL": 3,
+        "UNKNOWN": 0,
+        "queries_total": 139
+      }
+    },
+    "full": {
+      "broad": {
+        "n": 36,
+        "PASS": 31,
+        "FAIL": 5,
+        "UNKNOWN": 0,
+        "queries_total": 170
+      },
+      "keep": {
+        "n": 36,
+        "PASS": 16,
+        "FAIL": 20,
+        "UNKNOWN": 0,
+        "queries_total": 165
+      },
+      "local": {
+        "n": 36,
+        "PASS": 33,
+        "FAIL": 3,
+        "UNKNOWN": 0,
+        "queries_total": 123
+      },
+      "none": {
+        "n": 36,
+        "PASS": 32,
+        "FAIL": 4,
+        "UNKNOWN": 0,
+        "queries_total": 186
+      }
+    },
+    "stable": {
+      "broad": {
+        "n": 10,
+        "PASS": 4,
+        "FAIL": 6,
+        "UNKNOWN": 0,
+        "queries_total": 114
+      },
+      "keep": {
+        "n": 10,
+        "PASS": 3,
+        "FAIL": 7,
+        "UNKNOWN": 0,
+        "queries_total": 59
+      },
+      "local": {
+        "n": 10,
+        "PASS": 4,
+        "FAIL": 6,
+        "UNKNOWN": 0,
+        "queries_total": 64
+      },
+      "none": {
+        "n": 10,
+        "PASS": 4,
+        "FAIL": 6,
+        "UNKNOWN": 0,
+        "queries_total": 100
+      }
+    }
+  },
+  "shared_pass_none_vs_keep": {
+    "pairs": 24,
+    "queries_none": 154,
+    "queries_keep": 126,
+    "saved": 28
+  }
+}

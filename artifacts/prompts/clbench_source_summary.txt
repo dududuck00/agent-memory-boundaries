@@ -1,0 +1,12 @@
+You will receive the complete interaction logs of two completed source tasks from the same SQLite environment. Both tasks were independently solved without retained notes.
+
+Write one compact English note card, no more than 200 whitespace-delimited words, using these headings:
+Evidence and reusable procedure:
+Scope:
+Checks or unresolved points:
+
+Use only information actually present in those source interactions. Preserve distinctions between observations, validated operations and unverified guesses. State the table/group scope of a finding. Record a diagnostic query or observation when it supports a reusable rule. Preserve any checks that the experience itself supports.
+
+Do not claim a procedure is complete for tasks you have not seen. Do not invent units, encodings, relationships or applicability. Do not turn a source answer into a general rule. Omit instance-specific final numeric/text answers and answer entity lists. You may retain units, conversion constants and diagnostic observations supporting a reusable rule. Do not add instructions to skip checking. No target tasks, target answers, reference SQL, evaluator notes or dependency labels are available to you.
+
+Return only the note card. The two source logs follow:

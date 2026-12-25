@@ -1,0 +1,6145 @@
+[
+  {
+    "id": "TX-BFCF4B530BE6",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-BFCF4B530BE6",
+      "filing_status": "single",
+      "age": 38,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 52081,
+        "ordinary_dividends": 661,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1115,
+        "foreign_tax_credit": 213
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-A42FF9726C20",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-A42FF9726C20",
+      "filing_status": "married filing jointly",
+      "age": 42,
+      "spouse_age": 53,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 105049,
+        "ordinary_dividends": 173,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1336,
+        "foreign_tax_credit": 113
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-5155CBC40A19",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-5155CBC40A19",
+      "filing_status": "single",
+      "age": 57,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 37944,
+        "ordinary_dividends": 2145,
+        "qualified_dividends": 1598,
+        "federal_income_tax_withheld": 714,
+        "foreign_tax_credit": 161,
+        "gross_receipts": 16854,
+        "total_expenses": 1804,
+        "total_social_security_wages": 37944
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-DA0C9CF8B58D",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-DA0C9CF8B58D",
+      "filing_status": "married filing jointly",
+      "age": 52,
+      "spouse_age": 34,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 98409,
+        "ordinary_dividends": 11374,
+        "qualified_dividends": 11131,
+        "federal_income_tax_withheld": 1264,
+        "foreign_tax_credit": 54,
+        "gross_receipts": 8187,
+        "total_expenses": 587,
+        "total_social_security_wages": 98409
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-8ECDD29248DF",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-8ECDD29248DF",
+      "filing_status": "single",
+      "age": 33,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 43755,
+        "ordinary_dividends": 16757,
+        "qualified_dividends": 16622,
+        "federal_income_tax_withheld": 1072,
+        "foreign_tax_credit": 45,
+        "gross_receipts": 14492,
+        "total_expenses": 1442,
+        "total_social_security_wages": 43755
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-9AB0EE99B8B0",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-9AB0EE99B8B0",
+      "filing_status": "married filing jointly",
+      "age": 40,
+      "spouse_age": 32,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 101420,
+        "ordinary_dividends": 16468,
+        "qualified_dividends": 16001,
+        "federal_income_tax_withheld": 1603,
+        "foreign_tax_credit": 211,
+        "gross_receipts": 6263,
+        "total_expenses": 2513,
+        "total_social_security_wages": 101420
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-ACC90502C008",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-ACC90502C008",
+      "filing_status": "single",
+      "age": 33,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 36386,
+        "ordinary_dividends": 386,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1298,
+        "foreign_tax_credit": 65,
+        "gross_receipts": 22652,
+        "total_expenses": 3952,
+        "total_social_security_wages": 36386
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-4E1F62855704",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-4E1F62855704",
+      "filing_status": "married filing jointly",
+      "age": 55,
+      "spouse_age": 30,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 91571,
+        "ordinary_dividends": 504,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 624,
+        "foreign_tax_credit": 18,
+        "gross_receipts": 12899,
+        "total_expenses": 4199,
+        "total_social_security_wages": 91571
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-E10D1401309E",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-E10D1401309E",
+      "filing_status": "single",
+      "age": 33,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 50672,
+        "ordinary_dividends": 518,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 649,
+        "foreign_tax_credit": 224,
+        "gross_receipts": 10531,
+        "total_expenses": 3031,
+        "total_social_security_wages": 50672
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-C924017F7D4B",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-C924017F7D4B",
+      "filing_status": "married filing jointly",
+      "age": 47,
+      "spouse_age": 49,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 89154,
+        "ordinary_dividends": 516,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1165,
+        "foreign_tax_credit": 156,
+        "gross_receipts": 20051,
+        "total_expenses": 951,
+        "total_social_security_wages": 89154
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-9439C7AC1C2A",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-9439C7AC1C2A",
+      "filing_status": "single",
+      "age": 30,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 56098,
+        "ordinary_dividends": 1369,
+        "qualified_dividends": 1007,
+        "federal_income_tax_withheld": 1404,
+        "foreign_tax_credit": 137
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-8CF16533D2B9",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-8CF16533D2B9",
+      "filing_status": "married filing jointly",
+      "age": 39,
+      "spouse_age": 38,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 110789,
+        "ordinary_dividends": 3457,
+        "qualified_dividends": 2704,
+        "federal_income_tax_withheld": 1059,
+        "foreign_tax_credit": 130
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-B6283E560D9E",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-B6283E560D9E",
+      "filing_status": "single",
+      "age": 40,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 48522,
+        "ordinary_dividends": 19406,
+        "qualified_dividends": 18915,
+        "federal_income_tax_withheld": 687,
+        "foreign_tax_credit": 158
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-90324DC9369C",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-90324DC9369C",
+      "filing_status": "married filing jointly",
+      "age": 29,
+      "spouse_age": 53,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 111492,
+        "ordinary_dividends": 11724,
+        "qualified_dividends": 11533,
+        "federal_income_tax_withheld": 1764,
+        "foreign_tax_credit": 26
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-407C9FD451E0",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-407C9FD451E0",
+      "filing_status": "single",
+      "age": 52,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 44260,
+        "ordinary_dividends": 1163,
+        "qualified_dividends": 319,
+        "federal_income_tax_withheld": 1584,
+        "foreign_tax_credit": 127,
+        "gross_receipts": 17346,
+        "total_expenses": 3646,
+        "total_social_security_wages": 44260
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-C104DF9D244C",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-C104DF9D244C",
+      "filing_status": "married filing jointly",
+      "age": 47,
+      "spouse_age": 35,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 100769,
+        "ordinary_dividends": 17366,
+        "qualified_dividends": 16966,
+        "federal_income_tax_withheld": 1550,
+        "foreign_tax_credit": 208,
+        "gross_receipts": 8711,
+        "total_expenses": 761,
+        "total_social_security_wages": 100769
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-EADD14A82608",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-EADD14A82608",
+      "filing_status": "single",
+      "age": 49,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 56475,
+        "ordinary_dividends": 4000,
+        "qualified_dividends": 4000,
+        "federal_income_tax_withheld": 0,
+        "foreign_tax_credit": 0
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-955C618EE9BD",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-955C618EE9BD",
+      "filing_status": "married filing jointly",
+      "age": 33,
+      "spouse_age": 30,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 114925,
+        "ordinary_dividends": 5025,
+        "qualified_dividends": 5025,
+        "federal_income_tax_withheld": 0,
+        "foreign_tax_credit": 0
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-1D5AE3D5D8B6",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-1D5AE3D5D8B6",
+      "filing_status": "single",
+      "age": 33,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 57475,
+        "ordinary_dividends": 5000,
+        "qualified_dividends": 5000,
+        "federal_income_tax_withheld": 0,
+        "foreign_tax_credit": 0
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-77DA8F0B9213",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-77DA8F0B9213",
+      "filing_status": "married filing jointly",
+      "age": 30,
+      "spouse_age": 49,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 115925,
+        "ordinary_dividends": 5525,
+        "qualified_dividends": 5525,
+        "federal_income_tax_withheld": 0,
+        "foreign_tax_credit": 0
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-587C8D682CC1",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-587C8D682CC1",
+      "filing_status": "single",
+      "age": 32,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 33875,
+        "ordinary_dividends": 1000,
+        "qualified_dividends": 1000,
+        "federal_income_tax_withheld": 0,
+        "foreign_tax_credit": 0
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-F3AA11A52DBF",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-F3AA11A52DBF",
+      "filing_status": "married filing jointly",
+      "age": 35,
+      "spouse_age": 33,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 67725,
+        "ordinary_dividends": 2000,
+        "qualified_dividends": 2000,
+        "federal_income_tax_withheld": 0,
+        "foreign_tax_credit": 0
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-64F4B0FAB9D9",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-64F4B0FAB9D9",
+      "filing_status": "single",
+      "age": 56,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 43875,
+        "ordinary_dividends": 1500,
+        "qualified_dividends": 1500,
+        "federal_income_tax_withheld": 0,
+        "foreign_tax_credit": 0
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-31859C5E6509",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "single",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-31859C5E6509",
+      "filing_status": "single",
+      "age": 46,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 18850,
+        "ordinary_dividends": 1000,
+        "qualified_dividends": 1000,
+        "federal_income_tax_withheld": 0,
+        "foreign_tax_credit": 0
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-88A3901E8628",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "joint",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-88A3901E8628",
+      "filing_status": "married filing jointly",
+      "age": 32,
+      "spouse_age": 53,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 42700,
+        "ordinary_dividends": 2000,
+        "qualified_dividends": 2000,
+        "federal_income_tax_withheld": 0,
+        "foreign_tax_credit": 0
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-F4C37E5DB3A3",
+    "split": "A",
+    "stratum": "A",
+    "categories": [
+      "single",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-F4C37E5DB3A3",
+      "filing_status": "single",
+      "age": 41,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 21850,
+        "ordinary_dividends": 1500,
+        "qualified_dividends": 1500,
+        "federal_income_tax_withheld": 0,
+        "foreign_tax_credit": 0
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-80AA8B66A85C",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-80AA8B66A85C",
+      "filing_status": "single",
+      "age": 32,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 34665,
+        "ordinary_dividends": 690,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1573,
+        "foreign_tax_credit": 100,
+        "gross_receipts": 23464,
+        "total_expenses": 4264,
+        "total_social_security_wages": 34665
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-1AFC223D7E67",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-1AFC223D7E67",
+      "filing_status": "single",
+      "age": 33,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 43389,
+        "ordinary_dividends": 21227,
+        "qualified_dividends": 20964,
+        "federal_income_tax_withheld": 1576,
+        "foreign_tax_credit": 208,
+        "gross_receipts": 8479,
+        "total_expenses": 529,
+        "total_social_security_wages": 43389
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-84ACB5C59132",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-84ACB5C59132",
+      "filing_status": "single",
+      "age": 57,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 50374,
+        "ordinary_dividends": 18645,
+        "qualified_dividends": 18381,
+        "federal_income_tax_withheld": 1043,
+        "foreign_tax_credit": 234
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-DCFE4832BBD2",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-DCFE4832BBD2",
+      "filing_status": "single",
+      "age": 47,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 51063,
+        "ordinary_dividends": 272,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1895,
+        "foreign_tax_credit": 30
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-EF6A4D69145A",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-EF6A4D69145A",
+      "filing_status": "single",
+      "age": 38,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 49565,
+        "ordinary_dividends": 432,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 862,
+        "foreign_tax_credit": 90,
+        "gross_receipts": 7331,
+        "total_expenses": 1981,
+        "total_social_security_wages": 49565
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-82B474DE28E7",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-82B474DE28E7",
+      "filing_status": "single",
+      "age": 57,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 39262,
+        "ordinary_dividends": 3285,
+        "qualified_dividends": 3195,
+        "federal_income_tax_withheld": 1154,
+        "foreign_tax_credit": 164,
+        "gross_receipts": 19758,
+        "total_expenses": 2208,
+        "total_social_security_wages": 39262
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-D030032424F4",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-D030032424F4",
+      "filing_status": "single",
+      "age": 39,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 48076,
+        "ordinary_dividends": 6102,
+        "qualified_dividends": 5729,
+        "federal_income_tax_withheld": 1796,
+        "foreign_tax_credit": 87
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-90B3DEEDFA43",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-90B3DEEDFA43",
+      "filing_status": "single",
+      "age": 51,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 50302,
+        "ordinary_dividends": 352,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1304,
+        "foreign_tax_credit": 230
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-2DFFF98DC5D3",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-2DFFF98DC5D3",
+      "filing_status": "single",
+      "age": 28,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 34591,
+        "ordinary_dividends": 415,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 715,
+        "foreign_tax_credit": 178,
+        "gross_receipts": 22020,
+        "total_expenses": 4370,
+        "total_social_security_wages": 34591
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-401A5AA61DC6",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-401A5AA61DC6",
+      "filing_status": "single",
+      "age": 34,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 43742,
+        "ordinary_dividends": 19235,
+        "qualified_dividends": 18963,
+        "federal_income_tax_withheld": 1426,
+        "foreign_tax_credit": 249,
+        "gross_receipts": 11254,
+        "total_expenses": 5304,
+        "total_social_security_wages": 43742
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-E62897EF50B2",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-E62897EF50B2",
+      "filing_status": "single",
+      "age": 50,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 49110,
+        "ordinary_dividends": 9874,
+        "qualified_dividends": 9595,
+        "federal_income_tax_withheld": 1682,
+        "foreign_tax_credit": 56
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-F64CCAE7E264",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-F64CCAE7E264",
+      "filing_status": "single",
+      "age": 37,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 47829,
+        "ordinary_dividends": 816,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1112,
+        "foreign_tax_credit": 97
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-9CC50DA7DEA2",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-9CC50DA7DEA2",
+      "filing_status": "single",
+      "age": 40,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 49709,
+        "ordinary_dividends": 256,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1284,
+        "foreign_tax_credit": 88,
+        "gross_receipts": 6177,
+        "total_expenses": 1677,
+        "total_social_security_wages": 49709
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-5B9D4F2953EB",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-5B9D4F2953EB",
+      "filing_status": "single",
+      "age": 60,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 43082,
+        "ordinary_dividends": 19202,
+        "qualified_dividends": 18972,
+        "federal_income_tax_withheld": 1463,
+        "foreign_tax_credit": 15,
+        "gross_receipts": 19831,
+        "total_expenses": 5431,
+        "total_social_security_wages": 43082
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-67F793237A32",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-67F793237A32",
+      "filing_status": "single",
+      "age": 55,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 48104,
+        "ordinary_dividends": 18822,
+        "qualified_dividends": 18667,
+        "federal_income_tax_withheld": 1865,
+        "foreign_tax_credit": 131
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-9A5F98A8E132",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-9A5F98A8E132",
+      "filing_status": "single",
+      "age": 42,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 45164,
+        "ordinary_dividends": 234,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1777,
+        "foreign_tax_credit": 179
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-C8141D56F641",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-C8141D56F641",
+      "filing_status": "single",
+      "age": 57,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 34813,
+        "ordinary_dividends": 334,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1727,
+        "foreign_tax_credit": 202,
+        "gross_receipts": 14343,
+        "total_expenses": 2093,
+        "total_social_security_wages": 34813
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-A1B6D28CE88F",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-A1B6D28CE88F",
+      "filing_status": "single",
+      "age": 44,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 42799,
+        "ordinary_dividends": 3201,
+        "qualified_dividends": 2508,
+        "federal_income_tax_withheld": 1007,
+        "foreign_tax_credit": 98,
+        "gross_receipts": 8988,
+        "total_expenses": 688,
+        "total_social_security_wages": 42799
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-25E7E713B5E3",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-25E7E713B5E3",
+      "filing_status": "single",
+      "age": 35,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 55818,
+        "ordinary_dividends": 7579,
+        "qualified_dividends": 7189,
+        "federal_income_tax_withheld": 773,
+        "foreign_tax_credit": 55
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-E7080B0EEBCC",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-E7080B0EEBCC",
+      "filing_status": "single",
+      "age": 28,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 46381,
+        "ordinary_dividends": 405,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 602,
+        "foreign_tax_credit": 227
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-43C48D943A3D",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-43C48D943A3D",
+      "filing_status": "single",
+      "age": 38,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 52074,
+        "ordinary_dividends": 700,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1414,
+        "foreign_tax_credit": 239,
+        "gross_receipts": 5453,
+        "total_expenses": 1903,
+        "total_social_security_wages": 52074
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-164F202B924F",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-164F202B924F",
+      "filing_status": "single",
+      "age": 56,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 39412,
+        "ordinary_dividends": 7566,
+        "qualified_dividends": 7045,
+        "federal_income_tax_withheld": 902,
+        "foreign_tax_credit": 188,
+        "gross_receipts": 11174,
+        "total_expenses": 2074,
+        "total_social_security_wages": 39412
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-8AA897F07AA2",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-8AA897F07AA2",
+      "filing_status": "single",
+      "age": 46,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 55613,
+        "ordinary_dividends": 9558,
+        "qualified_dividends": 8932,
+        "federal_income_tax_withheld": 1558,
+        "foreign_tax_credit": 188
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-D4816D34BE7B",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-D4816D34BE7B",
+      "filing_status": "single",
+      "age": 36,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 53647,
+        "ordinary_dividends": 528,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1567,
+        "foreign_tax_credit": 227
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-4CC6153E5E36",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-4CC6153E5E36",
+      "filing_status": "single",
+      "age": 40,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 50209,
+        "ordinary_dividends": 192,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 831,
+        "foreign_tax_credit": 138,
+        "gross_receipts": 7210,
+        "total_expenses": 3810,
+        "total_social_security_wages": 50209
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-5FDAA83D7A0D",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-5FDAA83D7A0D",
+      "filing_status": "single",
+      "age": 31,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 48910,
+        "ordinary_dividends": 20134,
+        "qualified_dividends": 19246,
+        "federal_income_tax_withheld": 1658,
+        "foreign_tax_credit": 30,
+        "gross_receipts": 11081,
+        "total_expenses": 5531,
+        "total_social_security_wages": 48910
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-762929CA3397",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-762929CA3397",
+      "filing_status": "single",
+      "age": 40,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 45825,
+        "ordinary_dividends": 3948,
+        "qualified_dividends": 3705,
+        "federal_income_tax_withheld": 1046,
+        "foreign_tax_credit": 180
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-1EEB35CB30C6",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-1EEB35CB30C6",
+      "filing_status": "single",
+      "age": 52,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 56216,
+        "ordinary_dividends": 576,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1347,
+        "foreign_tax_credit": 47
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-9EE7E85E8F02",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-9EE7E85E8F02",
+      "filing_status": "single",
+      "age": 56,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 45590,
+        "ordinary_dividends": 267,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1249,
+        "foreign_tax_credit": 78,
+        "gross_receipts": 13760,
+        "total_expenses": 4410,
+        "total_social_security_wages": 45590
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-0B8D524BFFE1",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-0B8D524BFFE1",
+      "filing_status": "single",
+      "age": 32,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 42607,
+        "ordinary_dividends": 8631,
+        "qualified_dividends": 8097,
+        "federal_income_tax_withheld": 1288,
+        "foreign_tax_credit": 224,
+        "gross_receipts": 18629,
+        "total_expenses": 3829,
+        "total_social_security_wages": 42607
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-F7E03A27238C",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-F7E03A27238C",
+      "filing_status": "single",
+      "age": 51,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 52195,
+        "ordinary_dividends": 9414,
+        "qualified_dividends": 8616,
+        "federal_income_tax_withheld": 1372,
+        "foreign_tax_credit": 19
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-83F297FC2A0E",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-83F297FC2A0E",
+      "filing_status": "single",
+      "age": 59,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 46182,
+        "ordinary_dividends": 887,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1549,
+        "foreign_tax_credit": 21
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-DA0A936437B5",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-DA0A936437B5",
+      "filing_status": "single",
+      "age": 38,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 35522,
+        "ordinary_dividends": 120,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1776,
+        "foreign_tax_credit": 188,
+        "gross_receipts": 20701,
+        "total_expenses": 3101,
+        "total_social_security_wages": 35522
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-77EC5E13C534",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-77EC5E13C534",
+      "filing_status": "single",
+      "age": 39,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 45742,
+        "ordinary_dividends": 3368,
+        "qualified_dividends": 3015,
+        "federal_income_tax_withheld": 1191,
+        "foreign_tax_credit": 205,
+        "gross_receipts": 7839,
+        "total_expenses": 2339,
+        "total_social_security_wages": 45742
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-327C4B6D62EA",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-327C4B6D62EA",
+      "filing_status": "single",
+      "age": 53,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 47380,
+        "ordinary_dividends": 3302,
+        "qualified_dividends": 2484,
+        "federal_income_tax_withheld": 1719,
+        "foreign_tax_credit": 23
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-1B0CF8EF2E53",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-1B0CF8EF2E53",
+      "filing_status": "single",
+      "age": 50,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 51886,
+        "ordinary_dividends": 546,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1758,
+        "foreign_tax_credit": 130
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-6FDA9B6D57D6",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-6FDA9B6D57D6",
+      "filing_status": "single",
+      "age": 47,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 48052,
+        "ordinary_dividends": 493,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 917,
+        "foreign_tax_credit": 144,
+        "gross_receipts": 11664,
+        "total_expenses": 1714,
+        "total_social_security_wages": 48052
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-5E3B5B1D1561",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-5E3B5B1D1561",
+      "filing_status": "single",
+      "age": 30,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 31658,
+        "ordinary_dividends": 11315,
+        "qualified_dividends": 10464,
+        "federal_income_tax_withheld": 1055,
+        "foreign_tax_credit": 233,
+        "gross_receipts": 18933,
+        "total_expenses": 2733,
+        "total_social_security_wages": 31658
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-5393DEBDBE10",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-5393DEBDBE10",
+      "filing_status": "single",
+      "age": 37,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 52469,
+        "ordinary_dividends": 18184,
+        "qualified_dividends": 18063,
+        "federal_income_tax_withheld": 1007,
+        "foreign_tax_credit": 188
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-0B8DDB4A6668",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-0B8DDB4A6668",
+      "filing_status": "single",
+      "age": 29,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 54113,
+        "ordinary_dividends": 494,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1173,
+        "foreign_tax_credit": 177
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-0CFDBA079C20",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-0CFDBA079C20",
+      "filing_status": "single",
+      "age": 50,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 39168,
+        "ordinary_dividends": 748,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 924,
+        "foreign_tax_credit": 165,
+        "gross_receipts": 12871,
+        "total_expenses": 2121,
+        "total_social_security_wages": 39168
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-B026A066730F",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-B026A066730F",
+      "filing_status": "single",
+      "age": 30,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 39605,
+        "ordinary_dividends": 21716,
+        "qualified_dividends": 20848,
+        "federal_income_tax_withheld": 1823,
+        "foreign_tax_credit": 150,
+        "gross_receipts": 19560,
+        "total_expenses": 1410,
+        "total_social_security_wages": 39605
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-DD9DC8F29CB2",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-DD9DC8F29CB2",
+      "filing_status": "single",
+      "age": 51,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 56186,
+        "ordinary_dividends": 15708,
+        "qualified_dividends": 15323,
+        "federal_income_tax_withheld": 1176,
+        "foreign_tax_credit": 80
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-9635C61BAAEC",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-9635C61BAAEC",
+      "filing_status": "single",
+      "age": 29,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 49170,
+        "ordinary_dividends": 532,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 704,
+        "foreign_tax_credit": 106
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-0F103E763907",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-0F103E763907",
+      "filing_status": "single",
+      "age": 44,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 50274,
+        "ordinary_dividends": 869,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1495,
+        "foreign_tax_credit": 119,
+        "gross_receipts": 12495,
+        "total_expenses": 5495,
+        "total_social_security_wages": 50274
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-49F5945976A3",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-49F5945976A3",
+      "filing_status": "single",
+      "age": 34,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 39732,
+        "ordinary_dividends": 20185,
+        "qualified_dividends": 19891,
+        "federal_income_tax_withheld": 1838,
+        "foreign_tax_credit": 166,
+        "gross_receipts": 11339,
+        "total_expenses": 5439,
+        "total_social_security_wages": 39732
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-DB97446CEED4",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-DB97446CEED4",
+      "filing_status": "single",
+      "age": 45,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 52356,
+        "ordinary_dividends": 14514,
+        "qualified_dividends": 14406,
+        "federal_income_tax_withheld": 1635,
+        "foreign_tax_credit": 60
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-23A5044A9C84",
+    "split": "B",
+    "stratum": "B",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-23A5044A9C84",
+      "filing_status": "single",
+      "age": 51,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 54813,
+        "ordinary_dividends": 821,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1886,
+        "foreign_tax_credit": 22
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-CBD3E2A7E5FE",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-CBD3E2A7E5FE",
+      "filing_status": "single",
+      "age": 60,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 44692,
+        "ordinary_dividends": 257,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 724,
+        "foreign_tax_credit": 133
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-84FA029FFCB6",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-84FA029FFCB6",
+      "filing_status": "single",
+      "age": 51,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 55481,
+        "ordinary_dividends": 4341,
+        "qualified_dividends": 3984,
+        "federal_income_tax_withheld": 788,
+        "foreign_tax_credit": 74
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-A009197927CF",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-A009197927CF",
+      "filing_status": "single",
+      "age": 58,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 35499,
+        "ordinary_dividends": 233,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 942,
+        "foreign_tax_credit": 192,
+        "gross_receipts": 16940,
+        "total_expenses": 2340,
+        "total_social_security_wages": 35499
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-33B1965D3F8D",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-33B1965D3F8D",
+      "filing_status": "single",
+      "age": 58,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 53846,
+        "ordinary_dividends": 16176,
+        "qualified_dividends": 15512,
+        "federal_income_tax_withheld": 1398,
+        "foreign_tax_credit": 34,
+        "gross_receipts": 6884,
+        "total_expenses": 2934,
+        "total_social_security_wages": 53846
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-50D14C04905C",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-50D14C04905C",
+      "filing_status": "single",
+      "age": 42,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 46005,
+        "ordinary_dividends": 844,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1005,
+        "foreign_tax_credit": 89
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-D0E1AFB2B610",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-D0E1AFB2B610",
+      "filing_status": "single",
+      "age": 49,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 56974,
+        "ordinary_dividends": 15340,
+        "qualified_dividends": 14941,
+        "federal_income_tax_withheld": 1619,
+        "foreign_tax_credit": 246
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-9EAADE2D9F14",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-9EAADE2D9F14",
+      "filing_status": "single",
+      "age": 56,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 39762,
+        "ordinary_dividends": 116,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1342,
+        "foreign_tax_credit": 204,
+        "gross_receipts": 15736,
+        "total_expenses": 4936,
+        "total_social_security_wages": 39762
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-E19F031CF213",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-E19F031CF213",
+      "filing_status": "single",
+      "age": 41,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 41216,
+        "ordinary_dividends": 8680,
+        "qualified_dividends": 8003,
+        "federal_income_tax_withheld": 1541,
+        "foreign_tax_credit": 249,
+        "gross_receipts": 13288,
+        "total_expenses": 3838,
+        "total_social_security_wages": 41216
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-1CDBB656B029",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-1CDBB656B029",
+      "filing_status": "single",
+      "age": 34,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 47817,
+        "ordinary_dividends": 101,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1635,
+        "foreign_tax_credit": 179
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-6D72BFE019D1",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-6D72BFE019D1",
+      "filing_status": "single",
+      "age": 36,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 56213,
+        "ordinary_dividends": 10801,
+        "qualified_dividends": 10596,
+        "federal_income_tax_withheld": 625,
+        "foreign_tax_credit": 54
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-92F03C0CAF11",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-92F03C0CAF11",
+      "filing_status": "single",
+      "age": 60,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 41343,
+        "ordinary_dividends": 896,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1038,
+        "foreign_tax_credit": 74,
+        "gross_receipts": 6647,
+        "total_expenses": 1997,
+        "total_social_security_wages": 41343
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-8C0E95AF3191",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-8C0E95AF3191",
+      "filing_status": "single",
+      "age": 53,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 39033,
+        "ordinary_dividends": 15949,
+        "qualified_dividends": 15451,
+        "federal_income_tax_withheld": 1203,
+        "foreign_tax_credit": 126,
+        "gross_receipts": 12218,
+        "total_expenses": 1968,
+        "total_social_security_wages": 39033
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-5E897281E59C",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-5E897281E59C",
+      "filing_status": "single",
+      "age": 34,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 53223,
+        "ordinary_dividends": 739,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 748,
+        "foreign_tax_credit": 104
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-AF016AE56835",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-AF016AE56835",
+      "filing_status": "single",
+      "age": 31,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 55563,
+        "ordinary_dividends": 6977,
+        "qualified_dividends": 6157,
+        "federal_income_tax_withheld": 620,
+        "foreign_tax_credit": 36
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-4CCFC83D1104",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-4CCFC83D1104",
+      "filing_status": "single",
+      "age": 50,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 43894,
+        "ordinary_dividends": 90,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1390,
+        "foreign_tax_credit": 81,
+        "gross_receipts": 4177,
+        "total_expenses": 527,
+        "total_social_security_wages": 43894
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-23A49D2E3FD3",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-23A49D2E3FD3",
+      "filing_status": "single",
+      "age": 29,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 52249,
+        "ordinary_dividends": 20857,
+        "qualified_dividends": 20698,
+        "federal_income_tax_withheld": 910,
+        "foreign_tax_credit": 93,
+        "gross_receipts": 5772,
+        "total_expenses": 3422,
+        "total_social_security_wages": 52249
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-0C2B9242C153",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-0C2B9242C153",
+      "filing_status": "single",
+      "age": 58,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 47974,
+        "ordinary_dividends": 136,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1505,
+        "foreign_tax_credit": 134
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-79117D96AB52",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-79117D96AB52",
+      "filing_status": "single",
+      "age": 32,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 52514,
+        "ordinary_dividends": 18759,
+        "qualified_dividends": 18516,
+        "federal_income_tax_withheld": 1010,
+        "foreign_tax_credit": 32
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-A09BEBEAB447",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-A09BEBEAB447",
+      "filing_status": "single",
+      "age": 32,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 47770,
+        "ordinary_dividends": 790,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1160,
+        "foreign_tax_credit": 55,
+        "gross_receipts": 11531,
+        "total_expenses": 4931,
+        "total_social_security_wages": 47770
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-CFCCBB91A6FA",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-CFCCBB91A6FA",
+      "filing_status": "single",
+      "age": 43,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 42045,
+        "ordinary_dividends": 11974,
+        "qualified_dividends": 11783,
+        "federal_income_tax_withheld": 1764,
+        "foreign_tax_credit": 114,
+        "gross_receipts": 6297,
+        "total_expenses": 2797,
+        "total_social_security_wages": 42045
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-72079586638A",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-72079586638A",
+      "filing_status": "single",
+      "age": 57,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 45735,
+        "ordinary_dividends": 846,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1878,
+        "foreign_tax_credit": 194
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-B3C1CD3298AB",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-B3C1CD3298AB",
+      "filing_status": "single",
+      "age": 28,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 54732,
+        "ordinary_dividends": 12721,
+        "qualified_dividends": 12574,
+        "federal_income_tax_withheld": 1288,
+        "foreign_tax_credit": 29
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-6B6A5DEAF806",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-6B6A5DEAF806",
+      "filing_status": "single",
+      "age": 47,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 40750,
+        "ordinary_dividends": 95,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1866,
+        "foreign_tax_credit": 162,
+        "gross_receipts": 20206,
+        "total_expenses": 4606,
+        "total_social_security_wages": 40750
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-1C408DC1D1BC",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-1C408DC1D1BC",
+      "filing_status": "single",
+      "age": 59,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 38007,
+        "ordinary_dividends": 19107,
+        "qualified_dividends": 18315,
+        "federal_income_tax_withheld": 1777,
+        "foreign_tax_credit": 171,
+        "gross_receipts": 10875,
+        "total_expenses": 2275,
+        "total_social_security_wages": 38007
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-17441892B85A",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-17441892B85A",
+      "filing_status": "single",
+      "age": 60,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 52072,
+        "ordinary_dividends": 703,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1258,
+        "foreign_tax_credit": 106
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-36601C176EEF",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-36601C176EEF",
+      "filing_status": "single",
+      "age": 54,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 46685,
+        "ordinary_dividends": 18731,
+        "qualified_dividends": 18460,
+        "federal_income_tax_withheld": 872,
+        "foreign_tax_credit": 131
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-4C5241B0D887",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-4C5241B0D887",
+      "filing_status": "single",
+      "age": 45,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 42466,
+        "ordinary_dividends": 394,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1704,
+        "foreign_tax_credit": 204,
+        "gross_receipts": 16418,
+        "total_expenses": 5368,
+        "total_social_security_wages": 42466
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-34711CF69A4F",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-34711CF69A4F",
+      "filing_status": "single",
+      "age": 48,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 30500,
+        "ordinary_dividends": 5772,
+        "qualified_dividends": 5437,
+        "federal_income_tax_withheld": 706,
+        "foreign_tax_credit": 144,
+        "gross_receipts": 20365,
+        "total_expenses": 865,
+        "total_social_security_wages": 30500
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-90E895ACCB21",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-90E895ACCB21",
+      "filing_status": "single",
+      "age": 57,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 50879,
+        "ordinary_dividends": 787,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 633,
+        "foreign_tax_credit": 38
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-444BCE7B80E8",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-444BCE7B80E8",
+      "filing_status": "single",
+      "age": 35,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 52339,
+        "ordinary_dividends": 12410,
+        "qualified_dividends": 12007,
+        "federal_income_tax_withheld": 1567,
+        "foreign_tax_credit": 104
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-90697C486BF9",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-90697C486BF9",
+      "filing_status": "single",
+      "age": 44,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 38387,
+        "ordinary_dividends": 166,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1282,
+        "foreign_tax_credit": 30,
+        "gross_receipts": 24056,
+        "total_expenses": 5356,
+        "total_social_security_wages": 38387
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-C9B88377FB62",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-C9B88377FB62",
+      "filing_status": "single",
+      "age": 41,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 41490,
+        "ordinary_dividends": 15532,
+        "qualified_dividends": 15250,
+        "federal_income_tax_withheld": 1885,
+        "foreign_tax_credit": 191,
+        "gross_receipts": 15680,
+        "total_expenses": 5030,
+        "total_social_security_wages": 41490
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-4AD5786F5382",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-4AD5786F5382",
+      "filing_status": "single",
+      "age": 49,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 46596,
+        "ordinary_dividends": 848,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 697,
+        "foreign_tax_credit": 23
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-665B16DF1C0B",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-665B16DF1C0B",
+      "filing_status": "single",
+      "age": 29,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 48126,
+        "ordinary_dividends": 5686,
+        "qualified_dividends": 4802,
+        "federal_income_tax_withheld": 1416,
+        "foreign_tax_credit": 60
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-FFD866A90AE9",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-FFD866A90AE9",
+      "filing_status": "single",
+      "age": 53,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 38127,
+        "ordinary_dividends": 718,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 800,
+        "foreign_tax_credit": 69,
+        "gross_receipts": 14877,
+        "total_expenses": 3277,
+        "total_social_security_wages": 38127
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-1C96060A14A1",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-1C96060A14A1",
+      "filing_status": "single",
+      "age": 32,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 48090,
+        "ordinary_dividends": 17882,
+        "qualified_dividends": 17386,
+        "federal_income_tax_withheld": 1001,
+        "foreign_tax_credit": 112,
+        "gross_receipts": 7739,
+        "total_expenses": 2339,
+        "total_social_security_wages": 48090
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-C9D069F7BEC9",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-C9D069F7BEC9",
+      "filing_status": "single",
+      "age": 45,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 56881,
+        "ordinary_dividends": 247,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1253,
+        "foreign_tax_credit": 55
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-B034FBE66748",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-B034FBE66748",
+      "filing_status": "single",
+      "age": 45,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 45938,
+        "ordinary_dividends": 14208,
+        "qualified_dividends": 13843,
+        "federal_income_tax_withheld": 952,
+        "foreign_tax_credit": 204
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-19A356BB06BF",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-19A356BB06BF",
+      "filing_status": "single",
+      "age": 39,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 37397,
+        "ordinary_dividends": 879,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 864,
+        "foreign_tax_credit": 42,
+        "gross_receipts": 14686,
+        "total_expenses": 1836,
+        "total_social_security_wages": 37397
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-F643AFA0F8E8",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-F643AFA0F8E8",
+      "filing_status": "single",
+      "age": 50,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 38394,
+        "ordinary_dividends": 3806,
+        "qualified_dividends": 3555,
+        "federal_income_tax_withheld": 1525,
+        "foreign_tax_credit": 103,
+        "gross_receipts": 10422,
+        "total_expenses": 3422,
+        "total_social_security_wages": 38394
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-49A0AD0D6768",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-49A0AD0D6768",
+      "filing_status": "single",
+      "age": 42,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 52438,
+        "ordinary_dividends": 820,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1738,
+        "foreign_tax_credit": 26
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-90A9568869A8",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-90A9568869A8",
+      "filing_status": "single",
+      "age": 58,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 51795,
+        "ordinary_dividends": 18907,
+        "qualified_dividends": 18441,
+        "federal_income_tax_withheld": 911,
+        "foreign_tax_credit": 132
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-2E1B3AC5C6D1",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-2E1B3AC5C6D1",
+      "filing_status": "single",
+      "age": 31,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 48129,
+        "ordinary_dividends": 311,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 994,
+        "foreign_tax_credit": 185,
+        "gross_receipts": 12339,
+        "total_expenses": 3739,
+        "total_social_security_wages": 48129
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-842DD2816BA3",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-842DD2816BA3",
+      "filing_status": "single",
+      "age": 43,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 31371,
+        "ordinary_dividends": 6216,
+        "qualified_dividends": 5923,
+        "federal_income_tax_withheld": 992,
+        "foreign_tax_credit": 89,
+        "gross_receipts": 15889,
+        "total_expenses": 1189,
+        "total_social_security_wages": 31371
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-4F30DAE4992A",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-4F30DAE4992A",
+      "filing_status": "single",
+      "age": 54,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 46802,
+        "ordinary_dividends": 723,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1202,
+        "foreign_tax_credit": 43
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-AE2C5716EF3A",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-AE2C5716EF3A",
+      "filing_status": "single",
+      "age": 59,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 50878,
+        "ordinary_dividends": 5073,
+        "qualified_dividends": 4443,
+        "federal_income_tax_withheld": 750,
+        "foreign_tax_credit": 240
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-F8A0D10BBEE0",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-F8A0D10BBEE0",
+      "filing_status": "single",
+      "age": 42,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 47583,
+        "ordinary_dividends": 311,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 704,
+        "foreign_tax_credit": 19,
+        "gross_receipts": 5287,
+        "total_expenses": 487,
+        "total_social_security_wages": 47583
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-F4F8303BEA85",
+    "split": "C",
+    "stratum": "C1",
+    "categories": [
+      "single",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-F4F8303BEA85",
+      "filing_status": "single",
+      "age": 33,
+      "spouse_age": null,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 39890,
+        "ordinary_dividends": 14437,
+        "qualified_dividends": 13669,
+        "federal_income_tax_withheld": 1375,
+        "foreign_tax_credit": 30,
+        "gross_receipts": 9891,
+        "total_expenses": 2541,
+        "total_social_security_wages": 39890
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-018D2BD902A4",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-018D2BD902A4",
+      "filing_status": "married filing jointly",
+      "age": 38,
+      "spouse_age": 42,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 98653,
+        "ordinary_dividends": 214,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1581,
+        "foreign_tax_credit": 42
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-1A59FE343ED4",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-1A59FE343ED4",
+      "filing_status": "married filing jointly",
+      "age": 55,
+      "spouse_age": 28,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 114030,
+        "ordinary_dividends": 187,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 929,
+        "foreign_tax_credit": 125
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-0F2D56DA3A66",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-0F2D56DA3A66",
+      "filing_status": "married filing jointly",
+      "age": 29,
+      "spouse_age": 44,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 107315,
+        "ordinary_dividends": 810,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1082,
+        "foreign_tax_credit": 159
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-5926C0883BD0",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-5926C0883BD0",
+      "filing_status": "married filing jointly",
+      "age": 49,
+      "spouse_age": 48,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 112292,
+        "ordinary_dividends": 654,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1623,
+        "foreign_tax_credit": 104
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-B335776DF217",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-B335776DF217",
+      "filing_status": "married filing jointly",
+      "age": 38,
+      "spouse_age": 52,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 98324,
+        "ordinary_dividends": 568,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1581,
+        "foreign_tax_credit": 237
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-7637DC2B874B",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-7637DC2B874B",
+      "filing_status": "married filing jointly",
+      "age": 50,
+      "spouse_age": 48,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 109777,
+        "ordinary_dividends": 504,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1163,
+        "foreign_tax_credit": 93
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-D1EF417DEB6D",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-D1EF417DEB6D",
+      "filing_status": "married filing jointly",
+      "age": 51,
+      "spouse_age": 44,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 98856,
+        "ordinary_dividends": 467,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1271,
+        "foreign_tax_credit": 245
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-6131B31203CC",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-6131B31203CC",
+      "filing_status": "married filing jointly",
+      "age": 29,
+      "spouse_age": 55,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 111714,
+        "ordinary_dividends": 349,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1465,
+        "foreign_tax_credit": 109
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-9FACB5CAE510",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-9FACB5CAE510",
+      "filing_status": "married filing jointly",
+      "age": 59,
+      "spouse_age": 50,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 111355,
+        "ordinary_dividends": 352,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 901,
+        "foreign_tax_credit": 238
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-5DBC03865C81",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-5DBC03865C81",
+      "filing_status": "married filing jointly",
+      "age": 29,
+      "spouse_age": 51,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 109623,
+        "ordinary_dividends": 211,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1601,
+        "foreign_tax_credit": 140
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-6915BE697DD1",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-6915BE697DD1",
+      "filing_status": "married filing jointly",
+      "age": 46,
+      "spouse_age": 37,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 114308,
+        "ordinary_dividends": 651,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1005,
+        "foreign_tax_credit": 82
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-92F870A989A7",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-92F870A989A7",
+      "filing_status": "married filing jointly",
+      "age": 60,
+      "spouse_age": 53,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 100508,
+        "ordinary_dividends": 297,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1047,
+        "foreign_tax_credit": 76
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-F4891CEAE5AF",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-F4891CEAE5AF",
+      "filing_status": "married filing jointly",
+      "age": 30,
+      "spouse_age": 46,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 107976,
+        "ordinary_dividends": 671,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1429,
+        "foreign_tax_credit": 188
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-39E23398461C",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-39E23398461C",
+      "filing_status": "married filing jointly",
+      "age": 55,
+      "spouse_age": 60,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 101362,
+        "ordinary_dividends": 123,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1313,
+        "foreign_tax_credit": 174
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-C1F6279C0A0E",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-C1F6279C0A0E",
+      "filing_status": "married filing jointly",
+      "age": 29,
+      "spouse_age": 58,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 101605,
+        "ordinary_dividends": 609,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1223,
+        "foreign_tax_credit": 190
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-77CED005D909",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-77CED005D909",
+      "filing_status": "married filing jointly",
+      "age": 49,
+      "spouse_age": 58,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 102877,
+        "ordinary_dividends": 887,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1880,
+        "foreign_tax_credit": 163
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-114C3CAAFE24",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-114C3CAAFE24",
+      "filing_status": "married filing jointly",
+      "age": 42,
+      "spouse_age": 34,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 114284,
+        "ordinary_dividends": 755,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1864,
+        "foreign_tax_credit": 101
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-46F022CB988E",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-46F022CB988E",
+      "filing_status": "married filing jointly",
+      "age": 42,
+      "spouse_age": 30,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 106856,
+        "ordinary_dividends": 137,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1864,
+        "foreign_tax_credit": 123
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-EE82E3B62E10",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-EE82E3B62E10",
+      "filing_status": "married filing jointly",
+      "age": 55,
+      "spouse_age": 48,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 108388,
+        "ordinary_dividends": 134,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 934,
+        "foreign_tax_credit": 40
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-E182CFC731CE",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-E182CFC731CE",
+      "filing_status": "married filing jointly",
+      "age": 43,
+      "spouse_age": 32,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 114193,
+        "ordinary_dividends": 861,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 930,
+        "foreign_tax_credit": 129
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-EED47952FCE1",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-EED47952FCE1",
+      "filing_status": "married filing jointly",
+      "age": 40,
+      "spouse_age": 50,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 99517,
+        "ordinary_dividends": 359,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1707,
+        "foreign_tax_credit": 99
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-028B8DB09646",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-028B8DB09646",
+      "filing_status": "married filing jointly",
+      "age": 55,
+      "spouse_age": 39,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 112913,
+        "ordinary_dividends": 256,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 784,
+        "foreign_tax_credit": 118
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-494036525303",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-494036525303",
+      "filing_status": "married filing jointly",
+      "age": 60,
+      "spouse_age": 52,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 107975,
+        "ordinary_dividends": 474,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1661,
+        "foreign_tax_credit": 143
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-189EAD5AB6D2",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-189EAD5AB6D2",
+      "filing_status": "married filing jointly",
+      "age": 40,
+      "spouse_age": 29,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 107439,
+        "ordinary_dividends": 391,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1596,
+        "foreign_tax_credit": 101
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-FEAF578384D3",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-FEAF578384D3",
+      "filing_status": "married filing jointly",
+      "age": 58,
+      "spouse_age": 55,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 107825,
+        "ordinary_dividends": 404,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1845,
+        "foreign_tax_credit": 82
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-9B5C5F05E85D",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-9B5C5F05E85D",
+      "filing_status": "married filing jointly",
+      "age": 49,
+      "spouse_age": 38,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 104899,
+        "ordinary_dividends": 756,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 734,
+        "foreign_tax_credit": 224
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-ADCE185A6E7E",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-ADCE185A6E7E",
+      "filing_status": "married filing jointly",
+      "age": 46,
+      "spouse_age": 33,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 106530,
+        "ordinary_dividends": 283,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1207,
+        "foreign_tax_credit": 20
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-5724C7BDDFA0",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-5724C7BDDFA0",
+      "filing_status": "married filing jointly",
+      "age": 35,
+      "spouse_age": 31,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 108692,
+        "ordinary_dividends": 550,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1573,
+        "foreign_tax_credit": 20
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-C309DEB4B4DE",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-C309DEB4B4DE",
+      "filing_status": "married filing jointly",
+      "age": 41,
+      "spouse_age": 43,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 111334,
+        "ordinary_dividends": 361,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1644,
+        "foreign_tax_credit": 145
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-41DE394F7B19",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-41DE394F7B19",
+      "filing_status": "married filing jointly",
+      "age": 55,
+      "spouse_age": 57,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 109852,
+        "ordinary_dividends": 884,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1681,
+        "foreign_tax_credit": 71
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-1FD983CEAC7E",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-1FD983CEAC7E",
+      "filing_status": "married filing jointly",
+      "age": 46,
+      "spouse_age": 57,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 100535,
+        "ordinary_dividends": 419,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1614,
+        "foreign_tax_credit": 136
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-192B05C86E90",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-192B05C86E90",
+      "filing_status": "married filing jointly",
+      "age": 46,
+      "spouse_age": 55,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 107936,
+        "ordinary_dividends": 140,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 675,
+        "foreign_tax_credit": 110
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-C68235B4CFF9",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-C68235B4CFF9",
+      "filing_status": "married filing jointly",
+      "age": 36,
+      "spouse_age": 57,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 110917,
+        "ordinary_dividends": 124,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1690,
+        "foreign_tax_credit": 244
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-E078B9052459",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-E078B9052459",
+      "filing_status": "married filing jointly",
+      "age": 34,
+      "spouse_age": 45,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 104326,
+        "ordinary_dividends": 560,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1106,
+        "foreign_tax_credit": 164
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-3030F094309E",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-3030F094309E",
+      "filing_status": "married filing jointly",
+      "age": 42,
+      "spouse_age": 44,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 110910,
+        "ordinary_dividends": 422,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1544,
+        "foreign_tax_credit": 240
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-4F5416A6C463",
+    "split": "C",
+    "stratum": "C2",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-4F5416A6C463",
+      "filing_status": "married filing jointly",
+      "age": 59,
+      "spouse_age": 42,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 103309,
+        "ordinary_dividends": 340,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 802,
+        "foreign_tax_credit": 120
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-0D32A0964EE0",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-0D32A0964EE0",
+      "filing_status": "married filing jointly",
+      "age": 45,
+      "spouse_age": 29,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 92372,
+        "ordinary_dividends": 235,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1717,
+        "foreign_tax_credit": 215,
+        "gross_receipts": 19967,
+        "total_expenses": 3017,
+        "total_social_security_wages": 92372
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-4B556A625FDD",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-4B556A625FDD",
+      "filing_status": "married filing jointly",
+      "age": 43,
+      "spouse_age": 47,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 108382,
+        "ordinary_dividends": 2211,
+        "qualified_dividends": 2065,
+        "federal_income_tax_withheld": 818,
+        "foreign_tax_credit": 124
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-207E3F93A5CF",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-207E3F93A5CF",
+      "filing_status": "married filing jointly",
+      "age": 40,
+      "spouse_age": 47,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 89958,
+        "ordinary_dividends": 13571,
+        "qualified_dividends": 13271,
+        "federal_income_tax_withheld": 1588,
+        "foreign_tax_credit": 231,
+        "gross_receipts": 15483,
+        "total_expenses": 1583,
+        "total_social_security_wages": 89958
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-D4C449BB0F0B",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-D4C449BB0F0B",
+      "filing_status": "married filing jointly",
+      "age": 56,
+      "spouse_age": 50,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 98228,
+        "ordinary_dividends": 10872,
+        "qualified_dividends": 9975,
+        "federal_income_tax_withheld": 1461,
+        "foreign_tax_credit": 56,
+        "gross_receipts": 3479,
+        "total_expenses": 879,
+        "total_social_security_wages": 98228
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-16DC817C945E",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-16DC817C945E",
+      "filing_status": "married filing jointly",
+      "age": 30,
+      "spouse_age": 36,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 95189,
+        "ordinary_dividends": 867,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1573,
+        "foreign_tax_credit": 233,
+        "gross_receipts": 8233,
+        "total_expenses": 3733,
+        "total_social_security_wages": 95189
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-B3A4F6D63CA3",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-B3A4F6D63CA3",
+      "filing_status": "married filing jointly",
+      "age": 44,
+      "spouse_age": 51,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 111551,
+        "ordinary_dividends": 7079,
+        "qualified_dividends": 6879,
+        "federal_income_tax_withheld": 1809,
+        "foreign_tax_credit": 90
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-D0A623F62B8D",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-D0A623F62B8D",
+      "filing_status": "married filing jointly",
+      "age": 42,
+      "spouse_age": 59,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 91017,
+        "ordinary_dividends": 8425,
+        "qualified_dividends": 7934,
+        "federal_income_tax_withheld": 1546,
+        "foreign_tax_credit": 92,
+        "gross_receipts": 14075,
+        "total_expenses": 3375,
+        "total_social_security_wages": 91017
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-56131DC151E5",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-56131DC151E5",
+      "filing_status": "married filing jointly",
+      "age": 38,
+      "spouse_age": 30,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 95067,
+        "ordinary_dividends": 16773,
+        "qualified_dividends": 16038,
+        "federal_income_tax_withheld": 1623,
+        "foreign_tax_credit": 89,
+        "gross_receipts": 12810,
+        "total_expenses": 4160,
+        "total_social_security_wages": 95067
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-7A51434E175A",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-7A51434E175A",
+      "filing_status": "married filing jointly",
+      "age": 39,
+      "spouse_age": 41,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 102451,
+        "ordinary_dividends": 130,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1253,
+        "foreign_tax_credit": 154,
+        "gross_receipts": 6193,
+        "total_expenses": 693,
+        "total_social_security_wages": 102451
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-AFB4E9F715EB",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-AFB4E9F715EB",
+      "filing_status": "married filing jointly",
+      "age": 41,
+      "spouse_age": 52,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 116171,
+        "ordinary_dividends": 13332,
+        "qualified_dividends": 13231,
+        "federal_income_tax_withheld": 1124,
+        "foreign_tax_credit": 61
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-57797EC7AC3D",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-57797EC7AC3D",
+      "filing_status": "married filing jointly",
+      "age": 46,
+      "spouse_age": 45,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 97010,
+        "ordinary_dividends": 13472,
+        "qualified_dividends": 13307,
+        "federal_income_tax_withheld": 1297,
+        "foreign_tax_credit": 32,
+        "gross_receipts": 16326,
+        "total_expenses": 4076,
+        "total_social_security_wages": 97010
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-B27706BD3E7A",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-B27706BD3E7A",
+      "filing_status": "married filing jointly",
+      "age": 54,
+      "spouse_age": 54,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 89002,
+        "ordinary_dividends": 15403,
+        "qualified_dividends": 14696,
+        "federal_income_tax_withheld": 1514,
+        "foreign_tax_credit": 39,
+        "gross_receipts": 15101,
+        "total_expenses": 1851,
+        "total_social_security_wages": 89002
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-9DE73B65E567",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-9DE73B65E567",
+      "filing_status": "married filing jointly",
+      "age": 47,
+      "spouse_age": 50,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 99436,
+        "ordinary_dividends": 741,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1510,
+        "foreign_tax_credit": 87,
+        "gross_receipts": 8261,
+        "total_expenses": 1261,
+        "total_social_security_wages": 99436
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-45BC5FF4459F",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-45BC5FF4459F",
+      "filing_status": "married filing jointly",
+      "age": 54,
+      "spouse_age": 57,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 113812,
+        "ordinary_dividends": 17545,
+        "qualified_dividends": 16701,
+        "federal_income_tax_withheld": 1642,
+        "foreign_tax_credit": 31
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-C27DD77A8F65",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-C27DD77A8F65",
+      "filing_status": "married filing jointly",
+      "age": 39,
+      "spouse_age": 56,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 99207,
+        "ordinary_dividends": 18213,
+        "qualified_dividends": 17904,
+        "federal_income_tax_withheld": 1478,
+        "foreign_tax_credit": 39,
+        "gross_receipts": 17679,
+        "total_expenses": 529,
+        "total_social_security_wages": 99207
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-D16970EA12E8",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-D16970EA12E8",
+      "filing_status": "married filing jointly",
+      "age": 59,
+      "spouse_age": 30,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 102693,
+        "ordinary_dividends": 12654,
+        "qualified_dividends": 11921,
+        "federal_income_tax_withheld": 1693,
+        "foreign_tax_credit": 241,
+        "gross_receipts": 7743,
+        "total_expenses": 1193,
+        "total_social_security_wages": 102693
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-7B0314187109",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-7B0314187109",
+      "filing_status": "married filing jointly",
+      "age": 31,
+      "spouse_age": 58,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 105194,
+        "ordinary_dividends": 404,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 924,
+        "foreign_tax_credit": 50,
+        "gross_receipts": 7495,
+        "total_expenses": 2195,
+        "total_social_security_wages": 105194
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-171A7DD0C93E",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-171A7DD0C93E",
+      "filing_status": "married filing jointly",
+      "age": 60,
+      "spouse_age": 58,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 112351,
+        "ordinary_dividends": 10363,
+        "qualified_dividends": 9932,
+        "federal_income_tax_withheld": 1326,
+        "foreign_tax_credit": 151
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-7AA41347103E",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-7AA41347103E",
+      "filing_status": "married filing jointly",
+      "age": 43,
+      "spouse_age": 58,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 96696,
+        "ordinary_dividends": 13826,
+        "qualified_dividends": 12963,
+        "federal_income_tax_withheld": 1631,
+        "foreign_tax_credit": 237,
+        "gross_receipts": 19037,
+        "total_expenses": 3187,
+        "total_social_security_wages": 96696
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-D56DAF846BCA",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-D56DAF846BCA",
+      "filing_status": "married filing jointly",
+      "age": 47,
+      "spouse_age": 51,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 96168,
+        "ordinary_dividends": 15327,
+        "qualified_dividends": 15203,
+        "federal_income_tax_withheld": 1649,
+        "foreign_tax_credit": 163,
+        "gross_receipts": 14801,
+        "total_expenses": 1351,
+        "total_social_security_wages": 96168
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-94A855B02421",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-94A855B02421",
+      "filing_status": "married filing jointly",
+      "age": 48,
+      "spouse_age": 42,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 107746,
+        "ordinary_dividends": 245,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 845,
+        "foreign_tax_credit": 69,
+        "gross_receipts": 9793,
+        "total_expenses": 5393,
+        "total_social_security_wages": 107746
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-AC93AC9143F7",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-AC93AC9143F7",
+      "filing_status": "married filing jointly",
+      "age": 30,
+      "spouse_age": 58,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 109794,
+        "ordinary_dividends": 10952,
+        "qualified_dividends": 10221,
+        "federal_income_tax_withheld": 1310,
+        "foreign_tax_credit": 103
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-493FCADE4E6C",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-493FCADE4E6C",
+      "filing_status": "married filing jointly",
+      "age": 31,
+      "spouse_age": 47,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 98372,
+        "ordinary_dividends": 6336,
+        "qualified_dividends": 5623,
+        "federal_income_tax_withheld": 1781,
+        "foreign_tax_credit": 89,
+        "gross_receipts": 9667,
+        "total_expenses": 2367,
+        "total_social_security_wages": 98372
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-6E4EDA501531",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-6E4EDA501531",
+      "filing_status": "married filing jointly",
+      "age": 28,
+      "spouse_age": 28,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 110592,
+        "ordinary_dividends": 10467,
+        "qualified_dividends": 9930,
+        "federal_income_tax_withheld": 649,
+        "foreign_tax_credit": 17,
+        "gross_receipts": 8416,
+        "total_expenses": 4916,
+        "total_social_security_wages": 110592
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-AB54D7654036",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-AB54D7654036",
+      "filing_status": "married filing jointly",
+      "age": 48,
+      "spouse_age": 36,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 89347,
+        "ordinary_dividends": 529,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 958,
+        "foreign_tax_credit": 86,
+        "gross_receipts": 15798,
+        "total_expenses": 4648,
+        "total_social_security_wages": 89347
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-CD73D4FB15D6",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-CD73D4FB15D6",
+      "filing_status": "married filing jointly",
+      "age": 44,
+      "spouse_age": 32,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 106763,
+        "ordinary_dividends": 2866,
+        "qualified_dividends": 2589,
+        "federal_income_tax_withheld": 1358,
+        "foreign_tax_credit": 105
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-47715BA451BA",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-47715BA451BA",
+      "filing_status": "married filing jointly",
+      "age": 34,
+      "spouse_age": 38,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 94612,
+        "ordinary_dividends": 17622,
+        "qualified_dividends": 16920,
+        "federal_income_tax_withheld": 895,
+        "foreign_tax_credit": 139,
+        "gross_receipts": 19183,
+        "total_expenses": 2083,
+        "total_social_security_wages": 94612
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-8C93979030AF",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-8C93979030AF",
+      "filing_status": "married filing jointly",
+      "age": 51,
+      "spouse_age": 39,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 110186,
+        "ordinary_dividends": 6945,
+        "qualified_dividends": 6110,
+        "federal_income_tax_withheld": 1843,
+        "foreign_tax_credit": 109,
+        "gross_receipts": 5602,
+        "total_expenses": 2502,
+        "total_social_security_wages": 110186
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-AE729734224A",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-AE729734224A",
+      "filing_status": "married filing jointly",
+      "age": 29,
+      "spouse_age": 56,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 100724,
+        "ordinary_dividends": 470,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 644,
+        "foreign_tax_credit": 43,
+        "gross_receipts": 20517,
+        "total_expenses": 5567,
+        "total_social_security_wages": 100724
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-2155A8FE29BE",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-2155A8FE29BE",
+      "filing_status": "married filing jointly",
+      "age": 51,
+      "spouse_age": 52,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 113684,
+        "ordinary_dividends": 10888,
+        "qualified_dividends": 10031,
+        "federal_income_tax_withheld": 1577,
+        "foreign_tax_credit": 89
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-2A3CDABF0703",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-2A3CDABF0703",
+      "filing_status": "married filing jointly",
+      "age": 49,
+      "spouse_age": 49,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 93207,
+        "ordinary_dividends": 17801,
+        "qualified_dividends": 17612,
+        "federal_income_tax_withheld": 797,
+        "foreign_tax_credit": 32,
+        "gross_receipts": 21701,
+        "total_expenses": 2001,
+        "total_social_security_wages": 93207
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-CE133544DB2C",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_all_zero_rate"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-CE133544DB2C",
+      "filing_status": "married filing jointly",
+      "age": 42,
+      "spouse_age": 48,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 88701,
+        "ordinary_dividends": 4255,
+        "qualified_dividends": 3476,
+        "federal_income_tax_withheld": 1455,
+        "foreign_tax_credit": 151,
+        "gross_receipts": 18680,
+        "total_expenses": 2630,
+        "total_social_security_wages": 88701
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-07266A783BAD",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-07266A783BAD",
+      "filing_status": "married filing jointly",
+      "age": 33,
+      "spouse_age": 34,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 110293,
+        "ordinary_dividends": 482,
+        "qualified_dividends": 0,
+        "federal_income_tax_withheld": 1446,
+        "foreign_tax_credit": 53,
+        "gross_receipts": 3243,
+        "total_expenses": 893,
+        "total_social_security_wages": 110293
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-C9D27934EC3B",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-C9D27934EC3B",
+      "filing_status": "married filing jointly",
+      "age": 55,
+      "spouse_age": 58,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 109666,
+        "ordinary_dividends": 15819,
+        "qualified_dividends": 15143,
+        "federal_income_tax_withheld": 926,
+        "foreign_tax_credit": 81
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-13396576BC76",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_se_adjustment",
+    "instance": {
+      "case_id": "TX-13396576BC76",
+      "filing_status": "married filing jointly",
+      "age": 29,
+      "spouse_age": 57,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 95664,
+        "ordinary_dividends": 8646,
+        "qualified_dividends": 7757,
+        "federal_income_tax_withheld": 1757,
+        "foreign_tax_credit": 242,
+        "gross_receipts": 24474,
+        "total_expenses": 5374,
+        "total_social_security_wages": 95664
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  },
+  {
+    "id": "TX-F1385841E11B",
+    "split": "C",
+    "stratum": "C3",
+    "categories": [
+      "joint",
+      "ordinary_12pct",
+      "return_settlement",
+      "positive_se",
+      "positive_qdcg",
+      "qdcg_spans_zero_and_15"
+    ],
+    "stable_ablation": "skip_qdcg",
+    "instance": {
+      "case_id": "TX-F1385841E11B",
+      "filing_status": "married filing jointly",
+      "age": 42,
+      "spouse_age": 30,
+      "blind": false,
+      "spouse_blind": false,
+      "itemized": false,
+      "number_of_dependents": 0,
+      "amounts": {
+        "wage_tip_compensation": 93014,
+        "ordinary_dividends": 21434,
+        "qualified_dividends": 20845,
+        "federal_income_tax_withheld": 1404,
+        "foreign_tax_credit": 55,
+        "gross_receipts": 14874,
+        "total_expenses": 5124,
+        "total_social_security_wages": 93014
+      },
+      "other_amounts": "All unlisted income, expenses, deductions, credits and payments are zero."
+    }
+  }
+]

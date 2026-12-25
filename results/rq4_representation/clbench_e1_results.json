@@ -1,0 +1,192 @@
+{
+  "all": {
+    "counts": {
+      "raw": {
+        "pass": 53,
+        "fail": 5
+      },
+      "narrative": {
+        "pass": 50,
+        "fail": 8
+      },
+      "scoped": {
+        "pass": 52,
+        "fail": 6
+      }
+    },
+    "paired": {
+      "raw->scoped": {
+        "planned": 58,
+        "paired_evaluable": 58,
+        "net_gain": -1,
+        "old_wrong_new_right": 2,
+        "old_right_new_wrong": 3,
+        "recovery": {
+          "k": 2,
+          "n": 5
+        },
+        "protection": {
+          "k": 50,
+          "n": 53
+        }
+      },
+      "narrative->scoped": {
+        "planned": 58,
+        "paired_evaluable": 58,
+        "net_gain": 2,
+        "old_wrong_new_right": 5,
+        "old_right_new_wrong": 3,
+        "recovery": {
+          "k": 5,
+          "n": 8
+        },
+        "protection": {
+          "k": 47,
+          "n": 50
+        }
+      }
+    }
+  },
+  "full": {
+    "counts": {
+      "raw": {
+        "pass": 32,
+        "fail": 4
+      },
+      "narrative": {
+        "pass": 32,
+        "fail": 4
+      },
+      "scoped": {
+        "pass": 32,
+        "fail": 4
+      }
+    },
+    "paired": {
+      "raw->scoped": {
+        "planned": 36,
+        "paired_evaluable": 36,
+        "net_gain": 0,
+        "old_wrong_new_right": 2,
+        "old_right_new_wrong": 2,
+        "recovery": {
+          "k": 2,
+          "n": 4
+        },
+        "protection": {
+          "k": 30,
+          "n": 32
+        }
+      },
+      "narrative->scoped": {
+        "planned": 36,
+        "paired_evaluable": 36,
+        "net_gain": 0,
+        "old_wrong_new_right": 3,
+        "old_right_new_wrong": 3,
+        "recovery": {
+          "k": 3,
+          "n": 4
+        },
+        "protection": {
+          "k": 29,
+          "n": 32
+        }
+      }
+    }
+  },
+  "day": {
+    "counts": {
+      "raw": {
+        "pass": 11,
+        "fail": 1
+      },
+      "narrative": {
+        "pass": 9,
+        "fail": 3
+      },
+      "scoped": {
+        "pass": 10,
+        "fail": 2
+      }
+    },
+    "paired": {
+      "raw->scoped": {
+        "planned": 12,
+        "paired_evaluable": 12,
+        "net_gain": -1,
+        "old_wrong_new_right": 0,
+        "old_right_new_wrong": 1,
+        "recovery": {
+          "k": 0,
+          "n": 1
+        },
+        "protection": {
+          "k": 10,
+          "n": 11
+        }
+      },
+      "narrative->scoped": {
+        "planned": 12,
+        "paired_evaluable": 12,
+        "net_gain": 1,
+        "old_wrong_new_right": 1,
+        "old_right_new_wrong": 0,
+        "recovery": {
+          "k": 1,
+          "n": 3
+        },
+        "protection": {
+          "k": 9,
+          "n": 9
+        }
+      }
+    }
+  },
+  "stable": {
+    "counts": {
+      "raw": {
+        "pass": 10
+      },
+      "narrative": {
+        "pass": 9,
+        "fail": 1
+      },
+      "scoped": {
+        "pass": 10
+      }
+    },
+    "paired": {
+      "raw->scoped": {
+        "planned": 10,
+        "paired_evaluable": 10,
+        "net_gain": 0,
+        "old_wrong_new_right": 0,
+        "old_right_new_wrong": 0,
+        "recovery": {
+          "k": 0,
+          "n": 0
+        },
+        "protection": {
+          "k": 10,
+          "n": 10
+        }
+      },
+      "narrative->scoped": {
+        "planned": 10,
+        "paired_evaluable": 10,
+        "net_gain": 1,
+        "old_wrong_new_right": 1,
+        "old_right_new_wrong": 0,
+        "recovery": {
+          "k": 1,
+          "n": 1
+        },
+        "protection": {
+          "k": 9,
+          "n": 9
+        }
+      }
+    }
+  }
+}

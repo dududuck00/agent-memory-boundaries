@@ -1,0 +1,5 @@
+Retained notes from earlier tasks in this database:
+{memory_text}
+
+Current task:
+{original_question_prompt}

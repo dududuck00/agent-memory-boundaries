@@ -1,0 +1,48 @@
+{
+  "planned": 228,
+  "counts": {
+    "explicit/raw": {
+      "PASS": 30,
+      "first_correct": 28,
+      "final_query_correct": 31,
+      "report": 36,
+      "FAIL": 8
+    },
+    "explicit/narrative": {
+      "PASS": 32,
+      "first_correct": 33,
+      "final_query_correct": 33,
+      "report": 37,
+      "FAIL": 6
+    },
+    "explicit/scoped": {
+      "PASS": 35,
+      "first_correct": 35,
+      "final_query_correct": 35,
+      "report": 37,
+      "FAIL": 3
+    },
+    "omitted/raw": {
+      "PASS": 33,
+      "first_correct": 31,
+      "final_query_correct": 33,
+      "report": 38,
+      "FAIL": 5
+    },
+    "omitted/narrative": {
+      "PASS": 33,
+      "first_correct": 32,
+      "final_query_correct": 34,
+      "report": 36,
+      "FAIL": 5
+    },
+    "omitted/scoped": {
+      "FAIL": 11,
+      "report": 37,
+      "PASS": 27,
+      "first_correct": 18,
+      "final_query_correct": 27
+    }
+  },
+  "unknown": []
+}

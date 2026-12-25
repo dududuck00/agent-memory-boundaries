@@ -1,0 +1,102 @@
+{
+  "tag": "e1-rq4",
+  "model": "deepseek-flash",
+  "planned": 174,
+  "unknown": [],
+  "unknown_count": 0,
+  "by_slice": {
+    "all": {
+      "narrative": {
+        "n": 58,
+        "PASS": 49,
+        "FAIL": 9,
+        "UNKNOWN": 0,
+        "queries_total": 328
+      },
+      "raw": {
+        "n": 58,
+        "PASS": 43,
+        "FAIL": 15,
+        "UNKNOWN": 0,
+        "queries_total": 379
+      },
+      "scoped": {
+        "n": 58,
+        "PASS": 47,
+        "FAIL": 11,
+        "UNKNOWN": 0,
+        "queries_total": 351
+      }
+    },
+    "day": {
+      "narrative": {
+        "n": 12,
+        "PASS": 11,
+        "FAIL": 1,
+        "UNKNOWN": 0,
+        "queries_total": 52
+      },
+      "raw": {
+        "n": 12,
+        "PASS": 9,
+        "FAIL": 3,
+        "UNKNOWN": 0,
+        "queries_total": 52
+      },
+      "scoped": {
+        "n": 12,
+        "PASS": 11,
+        "FAIL": 1,
+        "UNKNOWN": 0,
+        "queries_total": 42
+      }
+    },
+    "full": {
+      "narrative": {
+        "n": 36,
+        "PASS": 32,
+        "FAIL": 4,
+        "UNKNOWN": 0,
+        "queries_total": 178
+      },
+      "raw": {
+        "n": 36,
+        "PASS": 31,
+        "FAIL": 5,
+        "UNKNOWN": 0,
+        "queries_total": 207
+      },
+      "scoped": {
+        "n": 36,
+        "PASS": 31,
+        "FAIL": 5,
+        "UNKNOWN": 0,
+        "queries_total": 212
+      }
+    },
+    "stable": {
+      "narrative": {
+        "n": 10,
+        "PASS": 6,
+        "FAIL": 4,
+        "UNKNOWN": 0,
+        "queries_total": 98
+      },
+      "raw": {
+        "n": 10,
+        "PASS": 3,
+        "FAIL": 7,
+        "UNKNOWN": 0,
+        "queries_total": 120
+      },
+      "scoped": {
+        "n": 10,
+        "PASS": 5,
+        "FAIL": 5,
+        "UNKNOWN": 0,
+        "queries_total": 97
+      }
+    }
+  },
+  "shared_pass_none_vs_keep": null
+}

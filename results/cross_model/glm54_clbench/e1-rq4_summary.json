@@ -1,0 +1,113 @@
+{
+  "tag": "e1-rq4",
+  "model": "glm-5.4",
+  "reasoning_effort": "low",
+  "planned": 174,
+  "unknown": [],
+  "unknown_count": 0,
+  "by_slice": {
+    "all": {
+      "narrative": {
+        "n": 58,
+        "PASS": 35,
+        "FAIL": 23,
+        "UNKNOWN": 0,
+        "queries_total": 132
+      },
+      "raw": {
+        "n": 58,
+        "PASS": 55,
+        "FAIL": 3,
+        "UNKNOWN": 0,
+        "queries_total": 123
+      },
+      "scoped": {
+        "n": 58,
+        "PASS": 57,
+        "FAIL": 1,
+        "UNKNOWN": 0,
+        "queries_total": 140
+      }
+    },
+    "day": {
+      "narrative": {
+        "n": 12,
+        "PASS": 12,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "queries_total": 25
+      },
+      "raw": {
+        "n": 12,
+        "PASS": 10,
+        "FAIL": 2,
+        "UNKNOWN": 0,
+        "queries_total": 24
+      },
+      "scoped": {
+        "n": 12,
+        "PASS": 11,
+        "FAIL": 1,
+        "UNKNOWN": 0,
+        "queries_total": 29
+      }
+    },
+    "full": {
+      "narrative": {
+        "n": 36,
+        "PASS": 17,
+        "FAIL": 19,
+        "UNKNOWN": 0,
+        "queries_total": 80
+      },
+      "raw": {
+        "n": 36,
+        "PASS": 35,
+        "FAIL": 1,
+        "UNKNOWN": 0,
+        "queries_total": 76
+      },
+      "scoped": {
+        "n": 36,
+        "PASS": 36,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "queries_total": 83
+      }
+    },
+    "stable": {
+      "narrative": {
+        "n": 10,
+        "PASS": 6,
+        "FAIL": 4,
+        "UNKNOWN": 0,
+        "queries_total": 27
+      },
+      "raw": {
+        "n": 10,
+        "PASS": 10,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "queries_total": 23
+      },
+      "scoped": {
+        "n": 10,
+        "PASS": 10,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "queries_total": 28
+      }
+    }
+  },
+  "shared_pass_none_vs_keep": null,
+  "usage": {
+    "completed_calls": 578,
+    "prompt_tokens": 478090,
+    "cached_tokens": 170880,
+    "miss_prompt_tokens": 307210,
+    "completion_tokens": 37236,
+    "reasoning_tokens": 11276,
+    "est_rmb_glm53_flash": 0.3893,
+    "est_rmb_glm54": 3.842
+  }
+}

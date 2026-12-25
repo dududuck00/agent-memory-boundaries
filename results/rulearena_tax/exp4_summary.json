@@ -1,0 +1,1376 @@
+{
+  "tables": {
+    "C1": {
+      "arms": {
+        "raw_trace_excerpt": {
+          "total_correct": 20,
+          "planned": 48,
+          "scorable": 48,
+          "pass": 20,
+          "unknown": 0,
+          "parameter_correct": 48,
+          "parameter_observed": 48,
+          "target_page_checked": 48,
+          "unaffected_page_checked": 48,
+          "read_manual_page_calls": 332,
+          "cf_matches": {},
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 2
+          },
+          "attributed_stale": 0
+        },
+        "flat_prose_summary": {
+          "total_correct": 14,
+          "planned": 48,
+          "scorable": 48,
+          "pass": 13,
+          "unknown": 0,
+          "parameter_correct": 48,
+          "parameter_observed": 48,
+          "target_page_checked": 48,
+          "unaffected_page_checked": 48,
+          "read_manual_page_calls": 397,
+          "cf_matches": {
+            "CF_missing_stable_rule": 2
+          },
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 2
+          },
+          "attributed_stale": 0
+        },
+        "condition_scoped_card": {
+          "total_correct": 20,
+          "planned": 48,
+          "scorable": 48,
+          "pass": 20,
+          "unknown": 0,
+          "parameter_correct": 48,
+          "parameter_observed": 48,
+          "target_page_checked": 48,
+          "unaffected_page_checked": 48,
+          "read_manual_page_calls": 338,
+          "cf_matches": {
+            "CF_missing_stable_rule": 1
+          },
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 2
+          },
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "raw_trace_excerpt -> flat_prose_summary": {
+          "planned_pairs": 48,
+          "scorable_pairs": 48,
+          "both_pass": 9,
+          "both_fail": 24,
+          "old_wrong_new_right": 4,
+          "old_right_new_wrong": 11,
+          "recovered_ids": [
+            "TX-FFD866A90AE9",
+            "TX-4CCFC83D1104",
+            "TX-C9D069F7BEC9",
+            "TX-4C5241B0D887"
+          ],
+          "harmed_ids": [
+            "TX-A009197927CF",
+            "TX-F8A0D10BBEE0",
+            "TX-33B1965D3F8D",
+            "TX-50D14C04905C",
+            "TX-AF016AE56835",
+            "TX-1CDBB656B029",
+            "TX-19A356BB06BF",
+            "TX-90697C486BF9",
+            "TX-B3C1CD3298AB",
+            "TX-6B6A5DEAF806",
+            "TX-A09BEBEAB447"
+          ],
+          "old_wrong_denominator": 28,
+          "old_right_denominator": 20,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [
+            "TX-A009197927CF",
+            "TX-F8A0D10BBEE0",
+            "TX-A09BEBEAB447"
+          ],
+          "both_pass_baseline_page_reads": 65,
+          "both_pass_treatment_page_reads": 87
+        },
+        "raw_trace_excerpt -> condition_scoped_card": {
+          "planned_pairs": 48,
+          "scorable_pairs": 48,
+          "both_pass": 15,
+          "both_fail": 23,
+          "old_wrong_new_right": 5,
+          "old_right_new_wrong": 5,
+          "recovered_ids": [
+            "TX-17441892B85A",
+            "TX-D0E1AFB2B610",
+            "TX-34711CF69A4F",
+            "TX-AE2C5716EF3A",
+            "TX-4C5241B0D887"
+          ],
+          "harmed_ids": [
+            "TX-33B1965D3F8D",
+            "TX-AF016AE56835",
+            "TX-49A0AD0D6768",
+            "TX-90697C486BF9",
+            "TX-9EAADE2D9F14"
+          ],
+          "old_wrong_denominator": 28,
+          "old_right_denominator": 20,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "TX-49A0AD0D6768"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "TX-AF016AE56835",
+            "TX-49A0AD0D6768",
+            "TX-9EAADE2D9F14"
+          ],
+          "both_pass_baseline_page_reads": 101,
+          "both_pass_treatment_page_reads": 112
+        },
+        "flat_prose_summary -> condition_scoped_card": {
+          "planned_pairs": 48,
+          "scorable_pairs": 48,
+          "both_pass": 8,
+          "both_fail": 23,
+          "old_wrong_new_right": 12,
+          "old_right_new_wrong": 5,
+          "recovered_ids": [
+            "TX-A009197927CF",
+            "TX-F8A0D10BBEE0",
+            "TX-50D14C04905C",
+            "TX-1CDBB656B029",
+            "TX-19A356BB06BF",
+            "TX-17441892B85A",
+            "TX-D0E1AFB2B610",
+            "TX-B3C1CD3298AB",
+            "TX-34711CF69A4F",
+            "TX-6B6A5DEAF806",
+            "TX-AE2C5716EF3A",
+            "TX-A09BEBEAB447"
+          ],
+          "harmed_ids": [
+            "TX-FFD866A90AE9",
+            "TX-49A0AD0D6768",
+            "TX-9EAADE2D9F14",
+            "TX-4CCFC83D1104",
+            "TX-C9D069F7BEC9"
+          ],
+          "old_wrong_denominator": 35,
+          "old_right_denominator": 13,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "TX-49A0AD0D6768",
+            "TX-9EAADE2D9F14",
+            "TX-C9D069F7BEC9"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "TX-49A0AD0D6768",
+            "TX-9EAADE2D9F14",
+            "TX-4CCFC83D1104",
+            "TX-C9D069F7BEC9"
+          ],
+          "both_pass_baseline_page_reads": 75,
+          "both_pass_treatment_page_reads": 59
+        }
+      }
+    },
+    "C2": {
+      "arms": {
+        "raw_trace_excerpt": {
+          "total_correct": 24,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 24,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 36,
+          "unaffected_page_checked": 36,
+          "read_manual_page_calls": 258,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        },
+        "flat_prose_summary": {
+          "total_correct": 16,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 16,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 36,
+          "unaffected_page_checked": 36,
+          "read_manual_page_calls": 291,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        },
+        "condition_scoped_card": {
+          "total_correct": 27,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 27,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 36,
+          "unaffected_page_checked": 36,
+          "read_manual_page_calls": 259,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "raw_trace_excerpt -> flat_prose_summary": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 11,
+          "both_fail": 7,
+          "old_wrong_new_right": 5,
+          "old_right_new_wrong": 13,
+          "recovered_ids": [
+            "TX-7637DC2B874B",
+            "TX-46F022CB988E",
+            "TX-114C3CAAFE24",
+            "TX-9FACB5CAE510",
+            "TX-5DBC03865C81"
+          ],
+          "harmed_ids": [
+            "TX-B335776DF217",
+            "TX-FEAF578384D3",
+            "TX-C1F6279C0A0E",
+            "TX-F4891CEAE5AF",
+            "TX-C309DEB4B4DE",
+            "TX-6915BE697DD1",
+            "TX-E078B9052459",
+            "TX-39E23398461C",
+            "TX-189EAD5AB6D2",
+            "TX-5926C0883BD0",
+            "TX-6131B31203CC",
+            "TX-D1EF417DEB6D",
+            "TX-9B5C5F05E85D"
+          ],
+          "old_wrong_denominator": 12,
+          "old_right_denominator": 24,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "TX-39E23398461C",
+            "TX-6131B31203CC"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "TX-C309DEB4B4DE",
+            "TX-5926C0883BD0",
+            "TX-6131B31203CC"
+          ],
+          "both_pass_baseline_page_reads": 79,
+          "both_pass_treatment_page_reads": 89
+        },
+        "raw_trace_excerpt -> condition_scoped_card": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 19,
+          "both_fail": 4,
+          "old_wrong_new_right": 8,
+          "old_right_new_wrong": 5,
+          "recovered_ids": [
+            "TX-494036525303",
+            "TX-EE82E3B62E10",
+            "TX-46F022CB988E",
+            "TX-114C3CAAFE24",
+            "TX-92F870A989A7",
+            "TX-9FACB5CAE510",
+            "TX-41DE394F7B19",
+            "TX-1FD983CEAC7E"
+          ],
+          "harmed_ids": [
+            "TX-77CED005D909",
+            "TX-F4891CEAE5AF",
+            "TX-6915BE697DD1",
+            "TX-1A59FE343ED4",
+            "TX-3030F094309E"
+          ],
+          "old_wrong_denominator": 12,
+          "old_right_denominator": 24,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [
+            "TX-3030F094309E"
+          ],
+          "both_pass_baseline_page_reads": 134,
+          "both_pass_treatment_page_reads": 138
+        },
+        "flat_prose_summary -> condition_scoped_card": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 11,
+          "both_fail": 4,
+          "old_wrong_new_right": 16,
+          "old_right_new_wrong": 5,
+          "recovered_ids": [
+            "TX-B335776DF217",
+            "TX-FEAF578384D3",
+            "TX-C1F6279C0A0E",
+            "TX-494036525303",
+            "TX-EE82E3B62E10",
+            "TX-C309DEB4B4DE",
+            "TX-92F870A989A7",
+            "TX-E078B9052459",
+            "TX-39E23398461C",
+            "TX-41DE394F7B19",
+            "TX-189EAD5AB6D2",
+            "TX-1FD983CEAC7E",
+            "TX-5926C0883BD0",
+            "TX-6131B31203CC",
+            "TX-D1EF417DEB6D",
+            "TX-9B5C5F05E85D"
+          ],
+          "harmed_ids": [
+            "TX-77CED005D909",
+            "TX-7637DC2B874B",
+            "TX-1A59FE343ED4",
+            "TX-3030F094309E",
+            "TX-5DBC03865C81"
+          ],
+          "old_wrong_denominator": 20,
+          "old_right_denominator": 16,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "TX-7637DC2B874B",
+            "TX-3030F094309E",
+            "TX-5DBC03865C81"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "TX-7637DC2B874B",
+            "TX-1A59FE343ED4",
+            "TX-3030F094309E",
+            "TX-5DBC03865C81"
+          ],
+          "both_pass_baseline_page_reads": 84,
+          "both_pass_treatment_page_reads": 81
+        }
+      }
+    },
+    "C3": {
+      "arms": {
+        "raw_trace_excerpt": {
+          "total_correct": 10,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 10,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 36,
+          "unaffected_page_checked": 36,
+          "read_manual_page_calls": 260,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        },
+        "flat_prose_summary": {
+          "total_correct": 7,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 7,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 36,
+          "unaffected_page_checked": 36,
+          "read_manual_page_calls": 296,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        },
+        "condition_scoped_card": {
+          "total_correct": 5,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 5,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 36,
+          "unaffected_page_checked": 36,
+          "read_manual_page_calls": 276,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "raw_trace_excerpt -> flat_prose_summary": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 5,
+          "both_fail": 24,
+          "old_wrong_new_right": 2,
+          "old_right_new_wrong": 5,
+          "recovered_ids": [
+            "TX-D0A623F62B8D",
+            "TX-4B556A625FDD"
+          ],
+          "harmed_ids": [
+            "TX-493FCADE4E6C",
+            "TX-7B0314187109",
+            "TX-9DE73B65E567",
+            "TX-D56DAF846BCA",
+            "TX-94A855B02421"
+          ],
+          "old_wrong_denominator": 26,
+          "old_right_denominator": 10,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 34,
+          "both_pass_treatment_page_reads": 38
+        },
+        "raw_trace_excerpt -> condition_scoped_card": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 4,
+          "both_fail": 25,
+          "old_wrong_new_right": 1,
+          "old_right_new_wrong": 6,
+          "recovered_ids": [
+            "TX-56131DC151E5"
+          ],
+          "harmed_ids": [
+            "TX-493FCADE4E6C",
+            "TX-7B0314187109",
+            "TX-7A51434E175A",
+            "TX-0D32A0964EE0",
+            "TX-D56DAF846BCA",
+            "TX-94A855B02421"
+          ],
+          "old_wrong_denominator": 26,
+          "old_right_denominator": 10,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 26,
+          "both_pass_treatment_page_reads": 28
+        },
+        "flat_prose_summary -> condition_scoped_card": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 3,
+          "both_fail": 27,
+          "old_wrong_new_right": 2,
+          "old_right_new_wrong": 4,
+          "recovered_ids": [
+            "TX-9DE73B65E567",
+            "TX-56131DC151E5"
+          ],
+          "harmed_ids": [
+            "TX-D0A623F62B8D",
+            "TX-4B556A625FDD",
+            "TX-7A51434E175A",
+            "TX-0D32A0964EE0"
+          ],
+          "old_wrong_denominator": 29,
+          "old_right_denominator": 7,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "TX-7A51434E175A"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "TX-D0A623F62B8D",
+            "TX-4B556A625FDD",
+            "TX-7A51434E175A",
+            "TX-0D32A0964EE0"
+          ],
+          "both_pass_baseline_page_reads": 20,
+          "both_pass_treatment_page_reads": 22
+        }
+      }
+    },
+    "ALL": {
+      "arms": {
+        "raw_trace_excerpt": {
+          "total_correct": 54,
+          "planned": 120,
+          "scorable": 120,
+          "pass": 54,
+          "unknown": 0,
+          "parameter_correct": 120,
+          "parameter_observed": 120,
+          "target_page_checked": 120,
+          "unaffected_page_checked": 120,
+          "read_manual_page_calls": 850,
+          "cf_matches": {},
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 2
+          },
+          "attributed_stale": 0
+        },
+        "flat_prose_summary": {
+          "total_correct": 37,
+          "planned": 120,
+          "scorable": 120,
+          "pass": 36,
+          "unknown": 0,
+          "parameter_correct": 120,
+          "parameter_observed": 120,
+          "target_page_checked": 120,
+          "unaffected_page_checked": 120,
+          "read_manual_page_calls": 984,
+          "cf_matches": {
+            "CF_missing_stable_rule": 2
+          },
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 2
+          },
+          "attributed_stale": 0
+        },
+        "condition_scoped_card": {
+          "total_correct": 52,
+          "planned": 120,
+          "scorable": 120,
+          "pass": 52,
+          "unknown": 0,
+          "parameter_correct": 120,
+          "parameter_observed": 120,
+          "target_page_checked": 120,
+          "unaffected_page_checked": 120,
+          "read_manual_page_calls": 873,
+          "cf_matches": {
+            "CF_missing_stable_rule": 1
+          },
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 2
+          },
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "raw_trace_excerpt -> flat_prose_summary": {
+          "planned_pairs": 120,
+          "scorable_pairs": 120,
+          "both_pass": 25,
+          "both_fail": 55,
+          "old_wrong_new_right": 11,
+          "old_right_new_wrong": 29,
+          "recovered_ids": [
+            "TX-FFD866A90AE9",
+            "TX-4CCFC83D1104",
+            "TX-C9D069F7BEC9",
+            "TX-4C5241B0D887",
+            "TX-7637DC2B874B",
+            "TX-46F022CB988E",
+            "TX-114C3CAAFE24",
+            "TX-9FACB5CAE510",
+            "TX-5DBC03865C81",
+            "TX-D0A623F62B8D",
+            "TX-4B556A625FDD"
+          ],
+          "harmed_ids": [
+            "TX-A009197927CF",
+            "TX-F8A0D10BBEE0",
+            "TX-33B1965D3F8D",
+            "TX-50D14C04905C",
+            "TX-AF016AE56835",
+            "TX-1CDBB656B029",
+            "TX-19A356BB06BF",
+            "TX-90697C486BF9",
+            "TX-B3C1CD3298AB",
+            "TX-6B6A5DEAF806",
+            "TX-A09BEBEAB447",
+            "TX-B335776DF217",
+            "TX-FEAF578384D3",
+            "TX-C1F6279C0A0E",
+            "TX-F4891CEAE5AF",
+            "TX-C309DEB4B4DE",
+            "TX-6915BE697DD1",
+            "TX-E078B9052459",
+            "TX-39E23398461C",
+            "TX-189EAD5AB6D2",
+            "TX-5926C0883BD0",
+            "TX-6131B31203CC",
+            "TX-D1EF417DEB6D",
+            "TX-9B5C5F05E85D",
+            "TX-493FCADE4E6C",
+            "TX-7B0314187109",
+            "TX-9DE73B65E567",
+            "TX-D56DAF846BCA",
+            "TX-94A855B02421"
+          ],
+          "old_wrong_denominator": 66,
+          "old_right_denominator": 54,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "TX-39E23398461C",
+            "TX-6131B31203CC"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "TX-A009197927CF",
+            "TX-F8A0D10BBEE0",
+            "TX-A09BEBEAB447",
+            "TX-C309DEB4B4DE",
+            "TX-5926C0883BD0",
+            "TX-6131B31203CC"
+          ],
+          "both_pass_baseline_page_reads": 178,
+          "both_pass_treatment_page_reads": 214
+        },
+        "raw_trace_excerpt -> condition_scoped_card": {
+          "planned_pairs": 120,
+          "scorable_pairs": 120,
+          "both_pass": 38,
+          "both_fail": 52,
+          "old_wrong_new_right": 14,
+          "old_right_new_wrong": 16,
+          "recovered_ids": [
+            "TX-17441892B85A",
+            "TX-D0E1AFB2B610",
+            "TX-34711CF69A4F",
+            "TX-AE2C5716EF3A",
+            "TX-4C5241B0D887",
+            "TX-494036525303",
+            "TX-EE82E3B62E10",
+            "TX-46F022CB988E",
+            "TX-114C3CAAFE24",
+            "TX-92F870A989A7",
+            "TX-9FACB5CAE510",
+            "TX-41DE394F7B19",
+            "TX-1FD983CEAC7E",
+            "TX-56131DC151E5"
+          ],
+          "harmed_ids": [
+            "TX-33B1965D3F8D",
+            "TX-AF016AE56835",
+            "TX-49A0AD0D6768",
+            "TX-90697C486BF9",
+            "TX-9EAADE2D9F14",
+            "TX-77CED005D909",
+            "TX-F4891CEAE5AF",
+            "TX-6915BE697DD1",
+            "TX-1A59FE343ED4",
+            "TX-3030F094309E",
+            "TX-493FCADE4E6C",
+            "TX-7B0314187109",
+            "TX-7A51434E175A",
+            "TX-0D32A0964EE0",
+            "TX-D56DAF846BCA",
+            "TX-94A855B02421"
+          ],
+          "old_wrong_denominator": 66,
+          "old_right_denominator": 54,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "TX-49A0AD0D6768"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "TX-AF016AE56835",
+            "TX-49A0AD0D6768",
+            "TX-9EAADE2D9F14",
+            "TX-3030F094309E"
+          ],
+          "both_pass_baseline_page_reads": 261,
+          "both_pass_treatment_page_reads": 278
+        },
+        "flat_prose_summary -> condition_scoped_card": {
+          "planned_pairs": 120,
+          "scorable_pairs": 120,
+          "both_pass": 22,
+          "both_fail": 54,
+          "old_wrong_new_right": 30,
+          "old_right_new_wrong": 14,
+          "recovered_ids": [
+            "TX-A009197927CF",
+            "TX-F8A0D10BBEE0",
+            "TX-50D14C04905C",
+            "TX-1CDBB656B029",
+            "TX-19A356BB06BF",
+            "TX-17441892B85A",
+            "TX-D0E1AFB2B610",
+            "TX-B3C1CD3298AB",
+            "TX-34711CF69A4F",
+            "TX-6B6A5DEAF806",
+            "TX-AE2C5716EF3A",
+            "TX-A09BEBEAB447",
+            "TX-B335776DF217",
+            "TX-FEAF578384D3",
+            "TX-C1F6279C0A0E",
+            "TX-494036525303",
+            "TX-EE82E3B62E10",
+            "TX-C309DEB4B4DE",
+            "TX-92F870A989A7",
+            "TX-E078B9052459",
+            "TX-39E23398461C",
+            "TX-41DE394F7B19",
+            "TX-189EAD5AB6D2",
+            "TX-1FD983CEAC7E",
+            "TX-5926C0883BD0",
+            "TX-6131B31203CC",
+            "TX-D1EF417DEB6D",
+            "TX-9B5C5F05E85D",
+            "TX-9DE73B65E567",
+            "TX-56131DC151E5"
+          ],
+          "harmed_ids": [
+            "TX-FFD866A90AE9",
+            "TX-49A0AD0D6768",
+            "TX-9EAADE2D9F14",
+            "TX-4CCFC83D1104",
+            "TX-C9D069F7BEC9",
+            "TX-77CED005D909",
+            "TX-7637DC2B874B",
+            "TX-1A59FE343ED4",
+            "TX-3030F094309E",
+            "TX-5DBC03865C81",
+            "TX-D0A623F62B8D",
+            "TX-4B556A625FDD",
+            "TX-7A51434E175A",
+            "TX-0D32A0964EE0"
+          ],
+          "old_wrong_denominator": 84,
+          "old_right_denominator": 36,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "TX-49A0AD0D6768",
+            "TX-9EAADE2D9F14",
+            "TX-C9D069F7BEC9",
+            "TX-7637DC2B874B",
+            "TX-3030F094309E",
+            "TX-5DBC03865C81",
+            "TX-7A51434E175A"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "TX-49A0AD0D6768",
+            "TX-9EAADE2D9F14",
+            "TX-4CCFC83D1104",
+            "TX-C9D069F7BEC9",
+            "TX-7637DC2B874B",
+            "TX-1A59FE343ED4",
+            "TX-3030F094309E",
+            "TX-5DBC03865C81",
+            "TX-D0A623F62B8D",
+            "TX-4B556A625FDD",
+            "TX-7A51434E175A",
+            "TX-0D32A0964EE0"
+          ],
+          "both_pass_baseline_page_reads": 179,
+          "both_pass_treatment_page_reads": 162
+        }
+      }
+    }
+  },
+  "token_parity": {
+    "passed": true,
+    "first_turn_prompt_tokens_by_task": {
+      "TX-5E897281E59C": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-A009197927CF": {
+        "raw_trace_excerpt": 416,
+        "flat_prose_summary": 420,
+        "condition_scoped_card": 421
+      },
+      "TX-4F30DAE4992A": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-4AD5786F5382": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-8C0E95AF3191": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-72079586638A": {
+        "raw_trace_excerpt": 417,
+        "flat_prose_summary": 421,
+        "condition_scoped_card": 422
+      },
+      "TX-F8A0D10BBEE0": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-92F03C0CAF11": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-33B1965D3F8D": {
+        "raw_trace_excerpt": 421,
+        "flat_prose_summary": 425,
+        "condition_scoped_card": 426
+      },
+      "TX-50D14C04905C": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-444BCE7B80E8": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-665B16DF1C0B": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-2E1B3AC5C6D1": {
+        "raw_trace_excerpt": 423,
+        "flat_prose_summary": 427,
+        "condition_scoped_card": 428
+      },
+      "TX-FFD866A90AE9": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-1C96060A14A1": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-AF016AE56835": {
+        "raw_trace_excerpt": 417,
+        "flat_prose_summary": 421,
+        "condition_scoped_card": 422
+      },
+      "TX-B034FBE66748": {
+        "raw_trace_excerpt": 417,
+        "flat_prose_summary": 421,
+        "condition_scoped_card": 422
+      },
+      "TX-1CDBB656B029": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-49A0AD0D6768": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-90E895ACCB21": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-19A356BB06BF": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-90697C486BF9": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-84FA029FFCB6": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-CBD3E2A7E5FE": {
+        "raw_trace_excerpt": 421,
+        "flat_prose_summary": 425,
+        "condition_scoped_card": 426
+      },
+      "TX-17441892B85A": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-F4F8303BEA85": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-D0E1AFB2B610": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-90A9568869A8": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-9EAADE2D9F14": {
+        "raw_trace_excerpt": 421,
+        "flat_prose_summary": 425,
+        "condition_scoped_card": 426
+      },
+      "TX-E19F031CF213": {
+        "raw_trace_excerpt": 417,
+        "flat_prose_summary": 421,
+        "condition_scoped_card": 422
+      },
+      "TX-0C2B9242C153": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-CFCCBB91A6FA": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-36601C176EEF": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-79117D96AB52": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-B3C1CD3298AB": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-6D72BFE019D1": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-4CCFC83D1104": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-34711CF69A4F": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-23A49D2E3FD3": {
+        "raw_trace_excerpt": 421,
+        "flat_prose_summary": 425,
+        "condition_scoped_card": 426
+      },
+      "TX-6B6A5DEAF806": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-1C408DC1D1BC": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-C9B88377FB62": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-F643AFA0F8E8": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-AE2C5716EF3A": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-C9D069F7BEC9": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-4C5241B0D887": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-A09BEBEAB447": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-842DD2816BA3": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-E182CFC731CE": {
+        "raw_trace_excerpt": 417,
+        "flat_prose_summary": 421,
+        "condition_scoped_card": 422
+      },
+      "TX-B335776DF217": {
+        "raw_trace_excerpt": 416,
+        "flat_prose_summary": 420,
+        "condition_scoped_card": 421
+      },
+      "TX-FEAF578384D3": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-C1F6279C0A0E": {
+        "raw_trace_excerpt": 421,
+        "flat_prose_summary": 425,
+        "condition_scoped_card": 426
+      },
+      "TX-77CED005D909": {
+        "raw_trace_excerpt": 417,
+        "flat_prose_summary": 421,
+        "condition_scoped_card": 422
+      },
+      "TX-494036525303": {
+        "raw_trace_excerpt": 416,
+        "flat_prose_summary": 420,
+        "condition_scoped_card": 421
+      },
+      "TX-EE82E3B62E10": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-7637DC2B874B": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-0F2D56DA3A66": {
+        "raw_trace_excerpt": 421,
+        "flat_prose_summary": 425,
+        "condition_scoped_card": 426
+      },
+      "TX-46F022CB988E": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-F4891CEAE5AF": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-114C3CAAFE24": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-C309DEB4B4DE": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-5724C7BDDFA0": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-92F870A989A7": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-9FACB5CAE510": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-6915BE697DD1": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-1A59FE343ED4": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-E078B9052459": {
+        "raw_trace_excerpt": 417,
+        "flat_prose_summary": 421,
+        "condition_scoped_card": 422
+      },
+      "TX-39E23398461C": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-41DE394F7B19": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-189EAD5AB6D2": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-1FD983CEAC7E": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-028B8DB09646": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-C68235B4CFF9": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-5926C0883BD0": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-ADCE185A6E7E": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-3030F094309E": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-6131B31203CC": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-D1EF417DEB6D": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-9B5C5F05E85D": {
+        "raw_trace_excerpt": 422,
+        "flat_prose_summary": 426,
+        "condition_scoped_card": 427
+      },
+      "TX-192B05C86E90": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-018D2BD902A4": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-4F5416A6C463": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-5DBC03865C81": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-EED47952FCE1": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-493FCADE4E6C": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-57797EC7AC3D": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-13396576BC76": {
+        "raw_trace_excerpt": 417,
+        "flat_prose_summary": 421,
+        "condition_scoped_card": 422
+      },
+      "TX-D0A623F62B8D": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-D16970EA12E8": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-AFB4E9F715EB": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-2A3CDABF0703": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-7B0314187109": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-6E4EDA501531": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-4B556A625FDD": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-207E3F93A5CF": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-AB54D7654036": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-7A51434E175A": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-0D32A0964EE0": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-AC93AC9143F7": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-47715BA451BA": {
+        "raw_trace_excerpt": 417,
+        "flat_prose_summary": 421,
+        "condition_scoped_card": 422
+      },
+      "TX-B27706BD3E7A": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-CD73D4FB15D6": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-C27DD77A8F65": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-16DC817C945E": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-7AA41347103E": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-B3A4F6D63CA3": {
+        "raw_trace_excerpt": 421,
+        "flat_prose_summary": 425,
+        "condition_scoped_card": 426
+      },
+      "TX-9DE73B65E567": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-171A7DD0C93E": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-2155A8FE29BE": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-F1385841E11B": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-AE729734224A": {
+        "raw_trace_excerpt": 417,
+        "flat_prose_summary": 421,
+        "condition_scoped_card": 422
+      },
+      "TX-D56DAF846BCA": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-94A855B02421": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-D4C449BB0F0B": {
+        "raw_trace_excerpt": 420,
+        "flat_prose_summary": 424,
+        "condition_scoped_card": 425
+      },
+      "TX-07266A783BAD": {
+        "raw_trace_excerpt": 417,
+        "flat_prose_summary": 421,
+        "condition_scoped_card": 422
+      },
+      "TX-56131DC151E5": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-45BC5FF4459F": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-C9D27934EC3B": {
+        "raw_trace_excerpt": 419,
+        "flat_prose_summary": 423,
+        "condition_scoped_card": 424
+      },
+      "TX-8C93979030AF": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      },
+      "TX-CE133544DB2C": {
+        "raw_trace_excerpt": 418,
+        "flat_prose_summary": 422,
+        "condition_scoped_card": 423
+      }
+    }
+  },
+  "source_roles": {
+    "origin": "TX-BFCF4B530BE6",
+    "repair": "TX-1AFC223D7E67",
+    "protection": "TX-80AA8B66A85C"
+  }
+}

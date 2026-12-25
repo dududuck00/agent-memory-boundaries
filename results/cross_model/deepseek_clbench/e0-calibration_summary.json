@@ -1,0 +1,79 @@
+{
+  "tag": "e0-calibration",
+  "model": "deepseek-flash",
+  "planned": 116,
+  "unknown": [],
+  "unknown_count": 0,
+  "by_slice": {
+    "all": {
+      "keep": {
+        "n": 58,
+        "PASS": 40,
+        "FAIL": 18,
+        "UNKNOWN": 0,
+        "queries_total": 267
+      },
+      "none": {
+        "n": 58,
+        "PASS": 45,
+        "FAIL": 13,
+        "UNKNOWN": 0,
+        "queries_total": 455
+      }
+    },
+    "day": {
+      "keep": {
+        "n": 12,
+        "PASS": 2,
+        "FAIL": 10,
+        "UNKNOWN": 0,
+        "queries_total": 110
+      },
+      "none": {
+        "n": 12,
+        "PASS": 8,
+        "FAIL": 4,
+        "UNKNOWN": 0,
+        "queries_total": 133
+      }
+    },
+    "full": {
+      "keep": {
+        "n": 36,
+        "PASS": 34,
+        "FAIL": 2,
+        "UNKNOWN": 0,
+        "queries_total": 110
+      },
+      "none": {
+        "n": 36,
+        "PASS": 34,
+        "FAIL": 2,
+        "UNKNOWN": 0,
+        "queries_total": 214
+      }
+    },
+    "stable": {
+      "keep": {
+        "n": 10,
+        "PASS": 4,
+        "FAIL": 6,
+        "UNKNOWN": 0,
+        "queries_total": 47
+      },
+      "none": {
+        "n": 10,
+        "PASS": 3,
+        "FAIL": 7,
+        "UNKNOWN": 0,
+        "queries_total": 108
+      }
+    }
+  },
+  "shared_pass_none_vs_keep": {
+    "pairs": 37,
+    "queries_none": 219,
+    "queries_keep": 121,
+    "saved": 98
+  }
+}

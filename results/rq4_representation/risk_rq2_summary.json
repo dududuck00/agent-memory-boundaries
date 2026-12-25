@@ -1,0 +1,54 @@
+{
+  "planned": 84,
+  "counts": {
+    "explicit/raw": {
+      "PASS": 12,
+      "first_arg_ok": 14,
+      "clearance_ok": 14,
+      "downstream_ok": 13,
+      "priority_ok": 13,
+      "FAIL": 2
+    },
+    "explicit/narrative": {
+      "PASS": 11,
+      "first_arg_ok": 14,
+      "clearance_ok": 14,
+      "downstream_ok": 13,
+      "priority_ok": 12,
+      "FAIL": 3
+    },
+    "explicit/scoped": {
+      "PASS": 12,
+      "first_arg_ok": 14,
+      "clearance_ok": 14,
+      "downstream_ok": 13,
+      "priority_ok": 13,
+      "FAIL": 2
+    },
+    "omitted/raw": {
+      "FAIL": 6,
+      "clearance_ok": 14,
+      "downstream_ok": 11,
+      "priority_ok": 12,
+      "first_arg_ok": 12,
+      "PASS": 8
+    },
+    "omitted/narrative": {
+      "PASS": 10,
+      "first_arg_ok": 11,
+      "clearance_ok": 12,
+      "downstream_ok": 13,
+      "priority_ok": 13,
+      "FAIL": 4
+    },
+    "omitted/scoped": {
+      "PASS": 9,
+      "first_arg_ok": 14,
+      "clearance_ok": 14,
+      "downstream_ok": 11,
+      "priority_ok": 12,
+      "FAIL": 5
+    }
+  },
+  "unknown": []
+}

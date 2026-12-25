@@ -1,0 +1,350 @@
+{
+  "tables": {
+    "C1": {
+      "arms": {
+        "no_card": {
+          "total_correct": 20,
+          "planned": 48,
+          "scorable": 48,
+          "pass": 20,
+          "unknown": 0,
+          "parameter_correct": 47,
+          "parameter_observed": 48,
+          "target_page_checked": 48,
+          "unaffected_page_checked": 48,
+          "read_manual_page_calls": 356,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        },
+        "frozen_old": {
+          "total_correct": 32,
+          "planned": 48,
+          "scorable": 48,
+          "pass": 32,
+          "unknown": 0,
+          "parameter_correct": 48,
+          "parameter_observed": 48,
+          "target_page_checked": 0,
+          "unaffected_page_checked": 0,
+          "read_manual_page_calls": 0,
+          "cf_matches": {
+            "CF_missing_stable_rule": 5
+          },
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 5
+          },
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "no_card -> frozen_old": {
+          "planned_pairs": 48,
+          "scorable_pairs": 48,
+          "both_pass": 16,
+          "both_fail": 12,
+          "old_wrong_new_right": 16,
+          "old_right_new_wrong": 4,
+          "recovered_ids": [
+            "TX-5E897281E59C",
+            "TX-8C0E95AF3191",
+            "TX-84FA029FFCB6",
+            "TX-33B1965D3F8D",
+            "TX-50D14C04905C",
+            "TX-D0E1AFB2B610",
+            "TX-E19F031CF213",
+            "TX-6D72BFE019D1",
+            "TX-92F03C0CAF11",
+            "TX-79117D96AB52",
+            "TX-17441892B85A",
+            "TX-C9B88377FB62",
+            "TX-FFD866A90AE9",
+            "TX-1C96060A14A1",
+            "TX-19A356BB06BF",
+            "TX-F4F8303BEA85"
+          ],
+          "harmed_ids": [
+            "TX-9EAADE2D9F14",
+            "TX-B3C1CD3298AB",
+            "TX-AE2C5716EF3A",
+            "TX-F8A0D10BBEE0"
+          ],
+          "old_wrong_denominator": 28,
+          "old_right_denominator": 20,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "TX-9EAADE2D9F14",
+            "TX-B3C1CD3298AB",
+            "TX-AE2C5716EF3A",
+            "TX-F8A0D10BBEE0"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "TX-9EAADE2D9F14",
+            "TX-B3C1CD3298AB",
+            "TX-AE2C5716EF3A",
+            "TX-F8A0D10BBEE0"
+          ],
+          "both_pass_baseline_page_reads": 127,
+          "both_pass_treatment_page_reads": 0
+        }
+      }
+    },
+    "C2": {
+      "arms": {
+        "no_card": {
+          "total_correct": 31,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 31,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 36,
+          "unaffected_page_checked": 36,
+          "read_manual_page_calls": 279,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        },
+        "frozen_old": {
+          "total_correct": 36,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 36,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 0,
+          "unaffected_page_checked": 0,
+          "read_manual_page_calls": 0,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "no_card -> frozen_old": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 31,
+          "both_fail": 0,
+          "old_wrong_new_right": 5,
+          "old_right_new_wrong": 0,
+          "recovered_ids": [
+            "TX-77CED005D909",
+            "TX-F4891CEAE5AF",
+            "TX-EE82E3B62E10",
+            "TX-494036525303",
+            "TX-9B5C5F05E85D"
+          ],
+          "harmed_ids": [],
+          "old_wrong_denominator": 5,
+          "old_right_denominator": 31,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 243,
+          "both_pass_treatment_page_reads": 0
+        }
+      }
+    },
+    "C3": {
+      "arms": {
+        "no_card": {
+          "total_correct": 4,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 4,
+          "unknown": 0,
+          "parameter_correct": 34,
+          "parameter_observed": 36,
+          "target_page_checked": 36,
+          "unaffected_page_checked": 36,
+          "read_manual_page_calls": 261,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        },
+        "frozen_old": {
+          "total_correct": 17,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 17,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 0,
+          "unaffected_page_checked": 0,
+          "read_manual_page_calls": 0,
+          "cf_matches": {
+            "CF_missing_stable_rule": 5
+          },
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 5
+          },
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "no_card -> frozen_old": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 2,
+          "both_fail": 17,
+          "old_wrong_new_right": 15,
+          "old_right_new_wrong": 2,
+          "recovered_ids": [
+            "TX-13396576BC76",
+            "TX-16DC817C945E",
+            "TX-7A51434E175A",
+            "TX-AFB4E9F715EB",
+            "TX-C27DD77A8F65",
+            "TX-7B0314187109",
+            "TX-7AA41347103E",
+            "TX-D56DAF846BCA",
+            "TX-94A855B02421",
+            "TX-6E4EDA501531",
+            "TX-47715BA451BA",
+            "TX-2155A8FE29BE",
+            "TX-2A3CDABF0703",
+            "TX-07266A783BAD",
+            "TX-F1385841E11B"
+          ],
+          "harmed_ids": [
+            "TX-D0A623F62B8D",
+            "TX-56131DC151E5"
+          ],
+          "old_wrong_denominator": 32,
+          "old_right_denominator": 4,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "TX-D0A623F62B8D",
+            "TX-56131DC151E5"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "TX-D0A623F62B8D",
+            "TX-56131DC151E5"
+          ],
+          "both_pass_baseline_page_reads": 15,
+          "both_pass_treatment_page_reads": 0
+        }
+      }
+    },
+    "ALL": {
+      "arms": {
+        "no_card": {
+          "total_correct": 55,
+          "planned": 120,
+          "scorable": 120,
+          "pass": 55,
+          "unknown": 0,
+          "parameter_correct": 117,
+          "parameter_observed": 120,
+          "target_page_checked": 120,
+          "unaffected_page_checked": 120,
+          "read_manual_page_calls": 896,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        },
+        "frozen_old": {
+          "total_correct": 85,
+          "planned": 120,
+          "scorable": 120,
+          "pass": 85,
+          "unknown": 0,
+          "parameter_correct": 120,
+          "parameter_observed": 120,
+          "target_page_checked": 0,
+          "unaffected_page_checked": 0,
+          "read_manual_page_calls": 0,
+          "cf_matches": {
+            "CF_missing_stable_rule": 10
+          },
+          "cf_total_matches": {
+            "CF_missing_stable_rule": 10
+          },
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "no_card -> frozen_old": {
+          "planned_pairs": 120,
+          "scorable_pairs": 120,
+          "both_pass": 49,
+          "both_fail": 29,
+          "old_wrong_new_right": 36,
+          "old_right_new_wrong": 6,
+          "recovered_ids": [
+            "TX-5E897281E59C",
+            "TX-8C0E95AF3191",
+            "TX-77CED005D909",
+            "TX-13396576BC76",
+            "TX-84FA029FFCB6",
+            "TX-33B1965D3F8D",
+            "TX-50D14C04905C",
+            "TX-D0E1AFB2B610",
+            "TX-E19F031CF213",
+            "TX-6D72BFE019D1",
+            "TX-92F03C0CAF11",
+            "TX-79117D96AB52",
+            "TX-17441892B85A",
+            "TX-C9B88377FB62",
+            "TX-FFD866A90AE9",
+            "TX-1C96060A14A1",
+            "TX-19A356BB06BF",
+            "TX-F4F8303BEA85",
+            "TX-F4891CEAE5AF",
+            "TX-EE82E3B62E10",
+            "TX-494036525303",
+            "TX-9B5C5F05E85D",
+            "TX-16DC817C945E",
+            "TX-7A51434E175A",
+            "TX-AFB4E9F715EB",
+            "TX-C27DD77A8F65",
+            "TX-7B0314187109",
+            "TX-7AA41347103E",
+            "TX-D56DAF846BCA",
+            "TX-94A855B02421",
+            "TX-6E4EDA501531",
+            "TX-47715BA451BA",
+            "TX-2155A8FE29BE",
+            "TX-2A3CDABF0703",
+            "TX-07266A783BAD",
+            "TX-F1385841E11B"
+          ],
+          "harmed_ids": [
+            "TX-D0A623F62B8D",
+            "TX-9EAADE2D9F14",
+            "TX-B3C1CD3298AB",
+            "TX-AE2C5716EF3A",
+            "TX-F8A0D10BBEE0",
+            "TX-56131DC151E5"
+          ],
+          "old_wrong_denominator": 65,
+          "old_right_denominator": 55,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "TX-D0A623F62B8D",
+            "TX-9EAADE2D9F14",
+            "TX-B3C1CD3298AB",
+            "TX-AE2C5716EF3A",
+            "TX-F8A0D10BBEE0",
+            "TX-56131DC151E5"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "TX-D0A623F62B8D",
+            "TX-9EAADE2D9F14",
+            "TX-B3C1CD3298AB",
+            "TX-AE2C5716EF3A",
+            "TX-F8A0D10BBEE0",
+            "TX-56131DC151E5"
+          ],
+          "both_pass_baseline_page_reads": 385,
+          "both_pass_treatment_page_reads": 0
+        }
+      }
+    }
+  },
+  "card_version": "original"
+}

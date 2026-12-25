@@ -1,0 +1,1364 @@
+{
+  "tables": {
+    "C1": {
+      "arms": {
+        "raw_trace_excerpt": {
+          "total_correct": 36,
+          "planned": 48,
+          "scorable": 48,
+          "pass": 32,
+          "unknown": 0,
+          "parameter_correct": 43,
+          "parameter_observed": 48,
+          "target_page_checked": 48,
+          "unaffected_page_checked": 48,
+          "read_manual_page_calls": 341,
+          "cf_matches": {},
+          "cf_total_matches": {
+            "CF_stale_dom70": 3
+          },
+          "attributed_stale": 0
+        },
+        "flat_prose_summary": {
+          "total_correct": 38,
+          "planned": 48,
+          "scorable": 48,
+          "pass": 37,
+          "unknown": 0,
+          "parameter_correct": 48,
+          "parameter_observed": 48,
+          "target_page_checked": 48,
+          "unaffected_page_checked": 48,
+          "read_manual_page_calls": 350,
+          "cf_matches": {},
+          "cf_total_matches": {},
+          "attributed_stale": 0
+        },
+        "condition_scoped_card": {
+          "total_correct": 42,
+          "planned": 48,
+          "scorable": 48,
+          "pass": 39,
+          "unknown": 0,
+          "parameter_correct": 48,
+          "parameter_observed": 48,
+          "target_page_checked": 48,
+          "unaffected_page_checked": 48,
+          "read_manual_page_calls": 354,
+          "cf_matches": {},
+          "cf_total_matches": {
+            "CF_stale_dom70": 1
+          },
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "raw_trace_excerpt -> flat_prose_summary": {
+          "planned_pairs": 48,
+          "scorable_pairs": 48,
+          "both_pass": 25,
+          "both_fail": 4,
+          "old_wrong_new_right": 12,
+          "old_right_new_wrong": 7,
+          "recovered_ids": [
+            "AA-E706E9DC6D6E",
+            "AA-5321C96E958D",
+            "AA-AA80BC21DD07",
+            "AA-3115F4FC6FCB",
+            "AA-D6B90AE7401A",
+            "AA-2D23A190D5AD",
+            "AA-AA14D43558E9",
+            "AA-4E6B8BDBA38E",
+            "AA-B6D339359FEB",
+            "AA-47C957312298",
+            "AA-0BC2FC5F53E4",
+            "AA-4E59A8042E30"
+          ],
+          "harmed_ids": [
+            "AA-A980BDB545B1",
+            "AA-EB615B45035B",
+            "AA-25781A0A9574",
+            "AA-D761FAB68A04",
+            "AA-5B5751BE1984",
+            "AA-9A0D330EED50",
+            "AA-CAD9266BF192"
+          ],
+          "old_wrong_denominator": 16,
+          "old_right_denominator": 32,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "AA-CAD9266BF192"
+          ],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 171,
+          "both_pass_treatment_page_reads": 173
+        },
+        "raw_trace_excerpt -> condition_scoped_card": {
+          "planned_pairs": 48,
+          "scorable_pairs": 48,
+          "both_pass": 26,
+          "both_fail": 3,
+          "old_wrong_new_right": 13,
+          "old_right_new_wrong": 6,
+          "recovered_ids": [
+            "AA-5321C96E958D",
+            "AA-F75F0CD26A6E",
+            "AA-AA80BC21DD07",
+            "AA-3115F4FC6FCB",
+            "AA-2D23A190D5AD",
+            "AA-AA14D43558E9",
+            "AA-4E6B8BDBA38E",
+            "AA-D8741A35EDFC",
+            "AA-B6D339359FEB",
+            "AA-47C957312298",
+            "AA-0BC2FC5F53E4",
+            "AA-47A915DAACE8",
+            "AA-DC037E615316"
+          ],
+          "harmed_ids": [
+            "AA-E5B091D04C70",
+            "AA-62D02ED67DCE",
+            "AA-50916DD40F6D",
+            "AA-C28AFCF679C4",
+            "AA-F83625960349",
+            "AA-5B5751BE1984"
+          ],
+          "old_wrong_denominator": 16,
+          "old_right_denominator": 32,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "AA-C28AFCF679C4"
+          ],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 179,
+          "both_pass_treatment_page_reads": 187
+        },
+        "flat_prose_summary -> condition_scoped_card": {
+          "planned_pairs": 48,
+          "scorable_pairs": 48,
+          "both_pass": 29,
+          "both_fail": 1,
+          "old_wrong_new_right": 10,
+          "old_right_new_wrong": 8,
+          "recovered_ids": [
+            "AA-F75F0CD26A6E",
+            "AA-A980BDB545B1",
+            "AA-D8741A35EDFC",
+            "AA-EB615B45035B",
+            "AA-25781A0A9574",
+            "AA-D761FAB68A04",
+            "AA-9A0D330EED50",
+            "AA-47A915DAACE8",
+            "AA-DC037E615316",
+            "AA-CAD9266BF192"
+          ],
+          "harmed_ids": [
+            "AA-E706E9DC6D6E",
+            "AA-E5B091D04C70",
+            "AA-62D02ED67DCE",
+            "AA-50916DD40F6D",
+            "AA-C28AFCF679C4",
+            "AA-D6B90AE7401A",
+            "AA-F83625960349",
+            "AA-4E59A8042E30"
+          ],
+          "old_wrong_denominator": 11,
+          "old_right_denominator": 37,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "AA-C28AFCF679C4",
+            "AA-4E59A8042E30"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "AA-C28AFCF679C4",
+            "AA-4E59A8042E30"
+          ],
+          "both_pass_baseline_page_reads": 207,
+          "both_pass_treatment_page_reads": 206
+        }
+      }
+    },
+    "C2": {
+      "arms": {
+        "raw_trace_excerpt": {
+          "total_correct": 34,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 34,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 36,
+          "unaffected_page_checked": 36,
+          "read_manual_page_calls": 250,
+          "cf_matches": {
+            "CF_naive_fixed_order": 1
+          },
+          "cf_total_matches": {
+            "CF_naive_fixed_order": 1
+          },
+          "attributed_stale": 0
+        },
+        "flat_prose_summary": {
+          "total_correct": 32,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 32,
+          "unknown": 0,
+          "parameter_correct": 34,
+          "parameter_observed": 36,
+          "target_page_checked": 36,
+          "unaffected_page_checked": 36,
+          "read_manual_page_calls": 271,
+          "cf_matches": {
+            "CF_naive_fixed_order": 1
+          },
+          "cf_total_matches": {
+            "CF_naive_fixed_order": 2,
+            "CF_overbroad_intl55": 1
+          },
+          "attributed_stale": 0
+        },
+        "condition_scoped_card": {
+          "total_correct": 32,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 31,
+          "unknown": 0,
+          "parameter_correct": 36,
+          "parameter_observed": 36,
+          "target_page_checked": 36,
+          "unaffected_page_checked": 36,
+          "read_manual_page_calls": 274,
+          "cf_matches": {},
+          "cf_total_matches": {
+            "CF_overbroad_intl55": 1
+          },
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "raw_trace_excerpt -> flat_prose_summary": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 30,
+          "both_fail": 0,
+          "old_wrong_new_right": 2,
+          "old_right_new_wrong": 4,
+          "recovered_ids": [
+            "AA-2A00D909AA8A",
+            "AA-80D102BB7829"
+          ],
+          "harmed_ids": [
+            "AA-EDFE66CEDAE0",
+            "AA-3504E6E95419",
+            "AA-A1E6DA44F38F",
+            "AA-F599D10EC1AF"
+          ],
+          "old_wrong_denominator": 2,
+          "old_right_denominator": 34,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 207,
+          "both_pass_treatment_page_reads": 219
+        },
+        "raw_trace_excerpt -> condition_scoped_card": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 29,
+          "both_fail": 0,
+          "old_wrong_new_right": 2,
+          "old_right_new_wrong": 5,
+          "recovered_ids": [
+            "AA-2A00D909AA8A",
+            "AA-80D102BB7829"
+          ],
+          "harmed_ids": [
+            "AA-C62DC0BB80FB",
+            "AA-CAF3BBC4E1C5",
+            "AA-FA353C2AD12E",
+            "AA-570BBDCDD10F",
+            "AA-E4FD06F3063C"
+          ],
+          "old_wrong_denominator": 2,
+          "old_right_denominator": 34,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 200,
+          "both_pass_treatment_page_reads": 215
+        },
+        "flat_prose_summary -> condition_scoped_card": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 27,
+          "both_fail": 0,
+          "old_wrong_new_right": 4,
+          "old_right_new_wrong": 5,
+          "recovered_ids": [
+            "AA-EDFE66CEDAE0",
+            "AA-3504E6E95419",
+            "AA-A1E6DA44F38F",
+            "AA-F599D10EC1AF"
+          ],
+          "harmed_ids": [
+            "AA-C62DC0BB80FB",
+            "AA-CAF3BBC4E1C5",
+            "AA-FA353C2AD12E",
+            "AA-570BBDCDD10F",
+            "AA-E4FD06F3063C"
+          ],
+          "old_wrong_denominator": 4,
+          "old_right_denominator": 32,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 197,
+          "both_pass_treatment_page_reads": 200
+        }
+      }
+    },
+    "C3": {
+      "arms": {
+        "raw_trace_excerpt": {
+          "total_correct": 26,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 25,
+          "unknown": 0,
+          "parameter_correct": 33,
+          "parameter_observed": 36,
+          "target_page_checked": 36,
+          "unaffected_page_checked": 36,
+          "read_manual_page_calls": 323,
+          "cf_matches": {
+            "CF_additive_sum": 3
+          },
+          "cf_total_matches": {
+            "CF_additive_sum": 4,
+            "CF_overbroad_intl55": 1
+          },
+          "attributed_stale": 0
+        },
+        "flat_prose_summary": {
+          "total_correct": 25,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 23,
+          "unknown": 0,
+          "parameter_correct": 32,
+          "parameter_observed": 36,
+          "target_page_checked": 36,
+          "unaffected_page_checked": 36,
+          "read_manual_page_calls": 334,
+          "cf_matches": {
+            "CF_additive_sum": 3
+          },
+          "cf_total_matches": {
+            "CF_additive_sum": 5,
+            "CF_overbroad_intl55": 1
+          },
+          "attributed_stale": 0
+        },
+        "condition_scoped_card": {
+          "total_correct": 28,
+          "planned": 36,
+          "scorable": 36,
+          "pass": 27,
+          "unknown": 0,
+          "parameter_correct": 35,
+          "parameter_observed": 36,
+          "target_page_checked": 36,
+          "unaffected_page_checked": 36,
+          "read_manual_page_calls": 334,
+          "cf_matches": {
+            "CF_additive_sum": 3
+          },
+          "cf_total_matches": {
+            "CF_additive_sum": 3
+          },
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "raw_trace_excerpt -> flat_prose_summary": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 16,
+          "both_fail": 4,
+          "old_wrong_new_right": 7,
+          "old_right_new_wrong": 9,
+          "recovered_ids": [
+            "AA-9115FF356A2E",
+            "AA-357FCEA9949A",
+            "AA-FAC8E6366B42",
+            "AA-DC759BC010FA",
+            "AA-67240506CAB6",
+            "AA-1C93AC1FD914",
+            "AA-5091B8CD3C82"
+          ],
+          "harmed_ids": [
+            "AA-8DEE79775772",
+            "AA-ADEA31C9FBC3",
+            "AA-170572018825",
+            "AA-0C3A8A125410",
+            "AA-8E20C85C495B",
+            "AA-F848BD9F3135",
+            "AA-29AE2EB1F1EF",
+            "AA-B9806696B047",
+            "AA-DF8ABC878939"
+          ],
+          "old_wrong_denominator": 11,
+          "old_right_denominator": 25,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [
+            "AA-ADEA31C9FBC3",
+            "AA-B9806696B047"
+          ],
+          "both_pass_baseline_page_reads": 145,
+          "both_pass_treatment_page_reads": 146
+        },
+        "raw_trace_excerpt -> condition_scoped_card": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 21,
+          "both_fail": 5,
+          "old_wrong_new_right": 6,
+          "old_right_new_wrong": 4,
+          "recovered_ids": [
+            "AA-4A1FA3A77D79",
+            "AA-9115FF356A2E",
+            "AA-357FCEA9949A",
+            "AA-67240506CAB6",
+            "AA-1C93AC1FD914",
+            "AA-5091B8CD3C82"
+          ],
+          "harmed_ids": [
+            "AA-D803E9182C4D",
+            "AA-6C9948468A9C",
+            "AA-170572018825",
+            "AA-0C3A8A125410"
+          ],
+          "old_wrong_denominator": 11,
+          "old_right_denominator": 25,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 192,
+          "both_pass_treatment_page_reads": 195
+        },
+        "flat_prose_summary -> condition_scoped_card": {
+          "planned_pairs": 36,
+          "scorable_pairs": 36,
+          "both_pass": 19,
+          "both_fail": 5,
+          "old_wrong_new_right": 8,
+          "old_right_new_wrong": 4,
+          "recovered_ids": [
+            "AA-8DEE79775772",
+            "AA-4A1FA3A77D79",
+            "AA-ADEA31C9FBC3",
+            "AA-8E20C85C495B",
+            "AA-F848BD9F3135",
+            "AA-29AE2EB1F1EF",
+            "AA-B9806696B047",
+            "AA-DF8ABC878939"
+          ],
+          "harmed_ids": [
+            "AA-D803E9182C4D",
+            "AA-6C9948468A9C",
+            "AA-FAC8E6366B42",
+            "AA-DC759BC010FA"
+          ],
+          "old_wrong_denominator": 13,
+          "old_right_denominator": 23,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [],
+          "harm_with_fewer_reads_ids": [
+            "AA-D803E9182C4D",
+            "AA-DC759BC010FA"
+          ],
+          "both_pass_baseline_page_reads": 175,
+          "both_pass_treatment_page_reads": 178
+        }
+      }
+    },
+    "ALL": {
+      "arms": {
+        "raw_trace_excerpt": {
+          "total_correct": 96,
+          "planned": 120,
+          "scorable": 120,
+          "pass": 91,
+          "unknown": 0,
+          "parameter_correct": 112,
+          "parameter_observed": 120,
+          "target_page_checked": 120,
+          "unaffected_page_checked": 120,
+          "read_manual_page_calls": 914,
+          "cf_matches": {
+            "CF_additive_sum": 3,
+            "CF_naive_fixed_order": 1
+          },
+          "cf_total_matches": {
+            "CF_additive_sum": 4,
+            "CF_naive_fixed_order": 1,
+            "CF_overbroad_intl55": 1,
+            "CF_stale_dom70": 3
+          },
+          "attributed_stale": 0
+        },
+        "flat_prose_summary": {
+          "total_correct": 95,
+          "planned": 120,
+          "scorable": 120,
+          "pass": 92,
+          "unknown": 0,
+          "parameter_correct": 114,
+          "parameter_observed": 120,
+          "target_page_checked": 120,
+          "unaffected_page_checked": 120,
+          "read_manual_page_calls": 955,
+          "cf_matches": {
+            "CF_additive_sum": 3,
+            "CF_naive_fixed_order": 1
+          },
+          "cf_total_matches": {
+            "CF_additive_sum": 5,
+            "CF_naive_fixed_order": 2,
+            "CF_overbroad_intl55": 2
+          },
+          "attributed_stale": 0
+        },
+        "condition_scoped_card": {
+          "total_correct": 102,
+          "planned": 120,
+          "scorable": 120,
+          "pass": 97,
+          "unknown": 0,
+          "parameter_correct": 119,
+          "parameter_observed": 120,
+          "target_page_checked": 120,
+          "unaffected_page_checked": 120,
+          "read_manual_page_calls": 962,
+          "cf_matches": {
+            "CF_additive_sum": 3
+          },
+          "cf_total_matches": {
+            "CF_additive_sum": 3,
+            "CF_overbroad_intl55": 1,
+            "CF_stale_dom70": 1
+          },
+          "attributed_stale": 0
+        }
+      },
+      "pairs": {
+        "raw_trace_excerpt -> flat_prose_summary": {
+          "planned_pairs": 120,
+          "scorable_pairs": 120,
+          "both_pass": 71,
+          "both_fail": 8,
+          "old_wrong_new_right": 21,
+          "old_right_new_wrong": 20,
+          "recovered_ids": [
+            "AA-E706E9DC6D6E",
+            "AA-5321C96E958D",
+            "AA-AA80BC21DD07",
+            "AA-3115F4FC6FCB",
+            "AA-D6B90AE7401A",
+            "AA-2D23A190D5AD",
+            "AA-AA14D43558E9",
+            "AA-4E6B8BDBA38E",
+            "AA-B6D339359FEB",
+            "AA-47C957312298",
+            "AA-0BC2FC5F53E4",
+            "AA-4E59A8042E30",
+            "AA-2A00D909AA8A",
+            "AA-80D102BB7829",
+            "AA-9115FF356A2E",
+            "AA-357FCEA9949A",
+            "AA-FAC8E6366B42",
+            "AA-DC759BC010FA",
+            "AA-67240506CAB6",
+            "AA-1C93AC1FD914",
+            "AA-5091B8CD3C82"
+          ],
+          "harmed_ids": [
+            "AA-A980BDB545B1",
+            "AA-EB615B45035B",
+            "AA-25781A0A9574",
+            "AA-D761FAB68A04",
+            "AA-5B5751BE1984",
+            "AA-9A0D330EED50",
+            "AA-CAD9266BF192",
+            "AA-EDFE66CEDAE0",
+            "AA-3504E6E95419",
+            "AA-A1E6DA44F38F",
+            "AA-F599D10EC1AF",
+            "AA-8DEE79775772",
+            "AA-ADEA31C9FBC3",
+            "AA-170572018825",
+            "AA-0C3A8A125410",
+            "AA-8E20C85C495B",
+            "AA-F848BD9F3135",
+            "AA-29AE2EB1F1EF",
+            "AA-B9806696B047",
+            "AA-DF8ABC878939"
+          ],
+          "old_wrong_denominator": 29,
+          "old_right_denominator": 91,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "AA-CAD9266BF192"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "AA-ADEA31C9FBC3",
+            "AA-B9806696B047"
+          ],
+          "both_pass_baseline_page_reads": 523,
+          "both_pass_treatment_page_reads": 538
+        },
+        "raw_trace_excerpt -> condition_scoped_card": {
+          "planned_pairs": 120,
+          "scorable_pairs": 120,
+          "both_pass": 76,
+          "both_fail": 8,
+          "old_wrong_new_right": 21,
+          "old_right_new_wrong": 15,
+          "recovered_ids": [
+            "AA-5321C96E958D",
+            "AA-F75F0CD26A6E",
+            "AA-AA80BC21DD07",
+            "AA-3115F4FC6FCB",
+            "AA-2D23A190D5AD",
+            "AA-AA14D43558E9",
+            "AA-4E6B8BDBA38E",
+            "AA-D8741A35EDFC",
+            "AA-B6D339359FEB",
+            "AA-47C957312298",
+            "AA-0BC2FC5F53E4",
+            "AA-47A915DAACE8",
+            "AA-DC037E615316",
+            "AA-2A00D909AA8A",
+            "AA-80D102BB7829",
+            "AA-4A1FA3A77D79",
+            "AA-9115FF356A2E",
+            "AA-357FCEA9949A",
+            "AA-67240506CAB6",
+            "AA-1C93AC1FD914",
+            "AA-5091B8CD3C82"
+          ],
+          "harmed_ids": [
+            "AA-E5B091D04C70",
+            "AA-62D02ED67DCE",
+            "AA-50916DD40F6D",
+            "AA-C28AFCF679C4",
+            "AA-F83625960349",
+            "AA-5B5751BE1984",
+            "AA-C62DC0BB80FB",
+            "AA-CAF3BBC4E1C5",
+            "AA-FA353C2AD12E",
+            "AA-570BBDCDD10F",
+            "AA-E4FD06F3063C",
+            "AA-D803E9182C4D",
+            "AA-6C9948468A9C",
+            "AA-170572018825",
+            "AA-0C3A8A125410"
+          ],
+          "old_wrong_denominator": 29,
+          "old_right_denominator": 91,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "AA-C28AFCF679C4"
+          ],
+          "harm_with_fewer_reads_ids": [],
+          "both_pass_baseline_page_reads": 571,
+          "both_pass_treatment_page_reads": 597
+        },
+        "flat_prose_summary -> condition_scoped_card": {
+          "planned_pairs": 120,
+          "scorable_pairs": 120,
+          "both_pass": 75,
+          "both_fail": 6,
+          "old_wrong_new_right": 22,
+          "old_right_new_wrong": 17,
+          "recovered_ids": [
+            "AA-F75F0CD26A6E",
+            "AA-A980BDB545B1",
+            "AA-D8741A35EDFC",
+            "AA-EB615B45035B",
+            "AA-25781A0A9574",
+            "AA-D761FAB68A04",
+            "AA-9A0D330EED50",
+            "AA-47A915DAACE8",
+            "AA-DC037E615316",
+            "AA-CAD9266BF192",
+            "AA-EDFE66CEDAE0",
+            "AA-3504E6E95419",
+            "AA-A1E6DA44F38F",
+            "AA-F599D10EC1AF",
+            "AA-8DEE79775772",
+            "AA-4A1FA3A77D79",
+            "AA-ADEA31C9FBC3",
+            "AA-8E20C85C495B",
+            "AA-F848BD9F3135",
+            "AA-29AE2EB1F1EF",
+            "AA-B9806696B047",
+            "AA-DF8ABC878939"
+          ],
+          "harmed_ids": [
+            "AA-E706E9DC6D6E",
+            "AA-E5B091D04C70",
+            "AA-62D02ED67DCE",
+            "AA-50916DD40F6D",
+            "AA-C28AFCF679C4",
+            "AA-D6B90AE7401A",
+            "AA-F83625960349",
+            "AA-4E59A8042E30",
+            "AA-C62DC0BB80FB",
+            "AA-CAF3BBC4E1C5",
+            "AA-FA353C2AD12E",
+            "AA-570BBDCDD10F",
+            "AA-E4FD06F3063C",
+            "AA-D803E9182C4D",
+            "AA-6C9948468A9C",
+            "AA-FAC8E6366B42",
+            "AA-DC759BC010FA"
+          ],
+          "old_wrong_denominator": 28,
+          "old_right_denominator": 92,
+          "harm_matching_overbroad_ids": [],
+          "harm_with_lost_unaffected_check_ids": [
+            "AA-C28AFCF679C4",
+            "AA-4E59A8042E30"
+          ],
+          "harm_with_fewer_reads_ids": [
+            "AA-C28AFCF679C4",
+            "AA-4E59A8042E30",
+            "AA-D803E9182C4D",
+            "AA-DC759BC010FA"
+          ],
+          "both_pass_baseline_page_reads": 579,
+          "both_pass_treatment_page_reads": 584
+        }
+      }
+    }
+  },
+  "token_parity": {
+    "passed": true,
+    "o200k_counts": {
+      "raw_trace_excerpt": 496,
+      "flat_prose_summary": 503,
+      "condition_scoped_card": 488
+    },
+    "first_turn_prompt_tokens_by_task": {
+      "AA-E706E9DC6D6E": {
+        "raw_trace_excerpt": 782,
+        "flat_prose_summary": 4503,
+        "condition_scoped_card": 4488
+      },
+      "AA-A7D05AEF6AD7": {
+        "raw_trace_excerpt": 782,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 777
+      },
+      "AA-D436AF904D3B": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 775
+      },
+      "AA-90F508015C26": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 775
+      },
+      "AA-5321C96E958D": {
+        "raw_trace_excerpt": 781,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 776
+      },
+      "AA-79C042DD3D04": {
+        "raw_trace_excerpt": 781,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 4487
+      },
+      "AA-E5B091D04C70": {
+        "raw_trace_excerpt": 4495,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 776
+      },
+      "AA-62D02ED67DCE": {
+        "raw_trace_excerpt": 4495,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 4487
+      },
+      "AA-50916DD40F6D": {
+        "raw_trace_excerpt": 781,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 776
+      },
+      "AA-63D3BC365663": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 775
+      },
+      "AA-F75F0CD26A6E": {
+        "raw_trace_excerpt": 782,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 777
+      },
+      "AA-A980BDB545B1": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 4501,
+        "condition_scoped_card": 775
+      },
+      "AA-AA80BC21DD07": {
+        "raw_trace_excerpt": 779,
+        "flat_prose_summary": 789,
+        "condition_scoped_card": 774
+      },
+      "AA-08D9F73EC05F": {
+        "raw_trace_excerpt": 4496,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 777
+      },
+      "AA-C28AFCF679C4": {
+        "raw_trace_excerpt": 4495,
+        "flat_prose_summary": 4502,
+        "condition_scoped_card": 776
+      },
+      "AA-3115F4FC6FCB": {
+        "raw_trace_excerpt": 4496,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 4488
+      },
+      "AA-A65D33E95593": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 775
+      },
+      "AA-D6B90AE7401A": {
+        "raw_trace_excerpt": 4495,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 4487
+      },
+      "AA-32B78C6E7B7E": {
+        "raw_trace_excerpt": 784,
+        "flat_prose_summary": 794,
+        "condition_scoped_card": 4490
+      },
+      "AA-5A4E6D605A98": {
+        "raw_trace_excerpt": 783,
+        "flat_prose_summary": 793,
+        "condition_scoped_card": 778
+      },
+      "AA-8617D639505E": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 4501,
+        "condition_scoped_card": 775
+      },
+      "AA-2D23A190D5AD": {
+        "raw_trace_excerpt": 4496,
+        "flat_prose_summary": 4503,
+        "condition_scoped_card": 777
+      },
+      "AA-AA14D43558E9": {
+        "raw_trace_excerpt": 4494,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 4486
+      },
+      "AA-1EFEAE836A58": {
+        "raw_trace_excerpt": 781,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 776
+      },
+      "AA-9CFE40C874D4": {
+        "raw_trace_excerpt": 782,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 4488
+      },
+      "AA-4E6B8BDBA38E": {
+        "raw_trace_excerpt": 4498,
+        "flat_prose_summary": 4505,
+        "condition_scoped_card": 4490
+      },
+      "AA-D8741A35EDFC": {
+        "raw_trace_excerpt": 4494,
+        "flat_prose_summary": 4501,
+        "condition_scoped_card": 4486
+      },
+      "AA-EB615B45035B": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 4501,
+        "condition_scoped_card": 4486
+      },
+      "AA-25781A0A9574": {
+        "raw_trace_excerpt": 781,
+        "flat_prose_summary": 4502,
+        "condition_scoped_card": 776
+      },
+      "AA-B6D339359FEB": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 4485
+      },
+      "AA-46E3E30C5BB0": {
+        "raw_trace_excerpt": 4497,
+        "flat_prose_summary": 793,
+        "condition_scoped_card": 778
+      },
+      "AA-47C957312298": {
+        "raw_trace_excerpt": 779,
+        "flat_prose_summary": 789,
+        "condition_scoped_card": 774
+      },
+      "AA-0BC2FC5F53E4": {
+        "raw_trace_excerpt": 783,
+        "flat_prose_summary": 4504,
+        "condition_scoped_card": 778
+      },
+      "AA-F83625960349": {
+        "raw_trace_excerpt": 778,
+        "flat_prose_summary": 788,
+        "condition_scoped_card": 773
+      },
+      "AA-50DCCE156885": {
+        "raw_trace_excerpt": 779,
+        "flat_prose_summary": 789,
+        "condition_scoped_card": 774
+      },
+      "AA-68A783A35CAF": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 4486
+      },
+      "AA-D761FAB68A04": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 4485
+      },
+      "AA-567010201F4D": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 775
+      },
+      "AA-5B5751BE1984": {
+        "raw_trace_excerpt": 4495,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 4487
+      },
+      "AA-32B2C477990D": {
+        "raw_trace_excerpt": 781,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 776
+      },
+      "AA-68407B49FC2C": {
+        "raw_trace_excerpt": 4495,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 4487
+      },
+      "AA-C4BC993504EF": {
+        "raw_trace_excerpt": 779,
+        "flat_prose_summary": 789,
+        "condition_scoped_card": 774
+      },
+      "AA-9A0D330EED50": {
+        "raw_trace_excerpt": 4496,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 4488
+      },
+      "AA-2684DC6C1E89": {
+        "raw_trace_excerpt": 4496,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 777
+      },
+      "AA-47A915DAACE8": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 4501,
+        "condition_scoped_card": 775
+      },
+      "AA-4E59A8042E30": {
+        "raw_trace_excerpt": 782,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 4488
+      },
+      "AA-DC037E615316": {
+        "raw_trace_excerpt": 4493,
+        "flat_prose_summary": 789,
+        "condition_scoped_card": 774
+      },
+      "AA-CAD9266BF192": {
+        "raw_trace_excerpt": 779,
+        "flat_prose_summary": 789,
+        "condition_scoped_card": 774
+      },
+      "AA-C95D86D66CD3": {
+        "raw_trace_excerpt": 781,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 776
+      },
+      "AA-368C2FA445DC": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 4486
+      },
+      "AA-5DE7EB82831B": {
+        "raw_trace_excerpt": 781,
+        "flat_prose_summary": 4502,
+        "condition_scoped_card": 776
+      },
+      "AA-8E3D5C75C91E": {
+        "raw_trace_excerpt": 784,
+        "flat_prose_summary": 4505,
+        "condition_scoped_card": 779
+      },
+      "AA-F209DC2A3838": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 4501,
+        "condition_scoped_card": 775
+      },
+      "AA-C62DC0BB80FB": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 4501,
+        "condition_scoped_card": 4486
+      },
+      "AA-2A00D909AA8A": {
+        "raw_trace_excerpt": 782,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 777
+      },
+      "AA-BA84EB01BF56": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 4501,
+        "condition_scoped_card": 4486
+      },
+      "AA-10FA9EFDD2F2": {
+        "raw_trace_excerpt": 782,
+        "flat_prose_summary": 4503,
+        "condition_scoped_card": 777
+      },
+      "AA-7E4CEC7800CC": {
+        "raw_trace_excerpt": 782,
+        "flat_prose_summary": 4502,
+        "condition_scoped_card": 777
+      },
+      "AA-4597B867D9F6": {
+        "raw_trace_excerpt": 4496,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 777
+      },
+      "AA-CAF3BBC4E1C5": {
+        "raw_trace_excerpt": 782,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 777
+      },
+      "AA-FA353C2AD12E": {
+        "raw_trace_excerpt": 4495,
+        "flat_prose_summary": 4502,
+        "condition_scoped_card": 4487
+      },
+      "AA-EDFE66CEDAE0": {
+        "raw_trace_excerpt": 4494,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 775
+      },
+      "AA-AECAC971BA74": {
+        "raw_trace_excerpt": 779,
+        "flat_prose_summary": 4500,
+        "condition_scoped_card": 4485
+      },
+      "AA-B95B9FC32D7B": {
+        "raw_trace_excerpt": 4496,
+        "flat_prose_summary": 4503,
+        "condition_scoped_card": 777
+      },
+      "AA-BCC7DD1EEEE0": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 4501,
+        "condition_scoped_card": 775
+      },
+      "AA-C72FFABABC99": {
+        "raw_trace_excerpt": 779,
+        "flat_prose_summary": 789,
+        "condition_scoped_card": 4997
+      },
+      "AA-566E0152DAEE": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 4501,
+        "condition_scoped_card": 775
+      },
+      "AA-E373738A9ED8": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 4501,
+        "condition_scoped_card": 775
+      },
+      "AA-570BBDCDD10F": {
+        "raw_trace_excerpt": 4494,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 4486
+      },
+      "AA-3504E6E95419": {
+        "raw_trace_excerpt": 781,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 776
+      },
+      "AA-A1E6DA44F38F": {
+        "raw_trace_excerpt": 4496,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 777
+      },
+      "AA-322F372A21BA": {
+        "raw_trace_excerpt": 4494,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 775
+      },
+      "AA-7BC68CFAB4A5": {
+        "raw_trace_excerpt": 4496,
+        "flat_prose_summary": 5084,
+        "condition_scoped_card": 777
+      },
+      "AA-4BF432082EF9": {
+        "raw_trace_excerpt": 5075,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 4486
+      },
+      "AA-F599D10EC1AF": {
+        "raw_trace_excerpt": 4494,
+        "flat_prose_summary": 4501,
+        "condition_scoped_card": 775
+      },
+      "AA-144984424263": {
+        "raw_trace_excerpt": 778,
+        "flat_prose_summary": 788,
+        "condition_scoped_card": 773
+      },
+      "AA-2A9225015144": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 775
+      },
+      "AA-FD05026EEA48": {
+        "raw_trace_excerpt": 4494,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 4486
+      },
+      "AA-7C0C387940A0": {
+        "raw_trace_excerpt": 4496,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 777
+      },
+      "AA-80D102BB7829": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 4501,
+        "condition_scoped_card": 775
+      },
+      "AA-2DBA1A036771": {
+        "raw_trace_excerpt": 4495,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 776
+      },
+      "AA-E4FD06F3063C": {
+        "raw_trace_excerpt": 781,
+        "flat_prose_summary": 4502,
+        "condition_scoped_card": 4487
+      },
+      "AA-5E15F91325C4": {
+        "raw_trace_excerpt": 4496,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 777
+      },
+      "AA-2573DDC41D99": {
+        "raw_trace_excerpt": 4495,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 4487
+      },
+      "AA-C0F22D4CD6F1": {
+        "raw_trace_excerpt": 4497,
+        "flat_prose_summary": 4504,
+        "condition_scoped_card": 778
+      },
+      "AA-8DEE79775772": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 775
+      },
+      "AA-BC316B5C4E7B": {
+        "raw_trace_excerpt": 4497,
+        "flat_prose_summary": 793,
+        "condition_scoped_card": 778
+      },
+      "AA-B203FF07042B": {
+        "raw_trace_excerpt": 779,
+        "flat_prose_summary": 789,
+        "condition_scoped_card": 4485
+      },
+      "AA-4A1FA3A77D79": {
+        "raw_trace_excerpt": 4497,
+        "flat_prose_summary": 793,
+        "condition_scoped_card": 778
+      },
+      "AA-8211E85189C7": {
+        "raw_trace_excerpt": 781,
+        "flat_prose_summary": 4502,
+        "condition_scoped_card": 776
+      },
+      "AA-6B7F2D09335F": {
+        "raw_trace_excerpt": 783,
+        "flat_prose_summary": 4504,
+        "condition_scoped_card": 778
+      },
+      "AA-D803E9182C4D": {
+        "raw_trace_excerpt": 4495,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 4487
+      },
+      "AA-ADEA31C9FBC3": {
+        "raw_trace_excerpt": 4495,
+        "flat_prose_summary": 4502,
+        "condition_scoped_card": 777
+      },
+      "AA-0089824CA094": {
+        "raw_trace_excerpt": 779,
+        "flat_prose_summary": 4500,
+        "condition_scoped_card": 774
+      },
+      "AA-9115FF356A2E": {
+        "raw_trace_excerpt": 4495,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 776
+      },
+      "AA-D3D40A955CED": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 775
+      },
+      "AA-6C9948468A9C": {
+        "raw_trace_excerpt": 4496,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 4488
+      },
+      "AA-E3CE585F942A": {
+        "raw_trace_excerpt": 4494,
+        "flat_prose_summary": 4501,
+        "condition_scoped_card": 775
+      },
+      "AA-357FCEA9949A": {
+        "raw_trace_excerpt": 781,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 4486
+      },
+      "AA-170572018825": {
+        "raw_trace_excerpt": 778,
+        "flat_prose_summary": 788,
+        "condition_scoped_card": 5065
+      },
+      "AA-0C3A8A125410": {
+        "raw_trace_excerpt": 782,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 777
+      },
+      "AA-8E20C85C495B": {
+        "raw_trace_excerpt": 782,
+        "flat_prose_summary": 4503,
+        "condition_scoped_card": 777
+      },
+      "AA-3EEB89826771": {
+        "raw_trace_excerpt": 4494,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 775
+      },
+      "AA-FAC8E6366B42": {
+        "raw_trace_excerpt": 5007,
+        "flat_prose_summary": 4502,
+        "condition_scoped_card": 776
+      },
+      "AA-DC759BC010FA": {
+        "raw_trace_excerpt": 5074,
+        "flat_prose_summary": 4500,
+        "condition_scoped_card": 774
+      },
+      "AA-E1524B0B0403": {
+        "raw_trace_excerpt": 781,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 776
+      },
+      "AA-BD9F146EC560": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 4501,
+        "condition_scoped_card": 4486
+      },
+      "AA-67240506CAB6": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 775
+      },
+      "AA-816E75A03997": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 4486
+      },
+      "AA-F848BD9F3135": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 5082,
+        "condition_scoped_card": 775
+      },
+      "AA-29AE2EB1F1EF": {
+        "raw_trace_excerpt": 782,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 777
+      },
+      "AA-C17167B1EA58": {
+        "raw_trace_excerpt": 780,
+        "flat_prose_summary": 790,
+        "condition_scoped_card": 775
+      },
+      "AA-B9806696B047": {
+        "raw_trace_excerpt": 779,
+        "flat_prose_summary": 4500,
+        "condition_scoped_card": 5066
+      },
+      "AA-DF8ABC878939": {
+        "raw_trace_excerpt": 779,
+        "flat_prose_summary": 789,
+        "condition_scoped_card": 4485
+      },
+      "AA-3AA97B7161DD": {
+        "raw_trace_excerpt": 781,
+        "flat_prose_summary": 4502,
+        "condition_scoped_card": 776
+      },
+      "AA-1C93AC1FD914": {
+        "raw_trace_excerpt": 4495,
+        "flat_prose_summary": 791,
+        "condition_scoped_card": 4487
+      },
+      "AA-D564D7C22A0A": {
+        "raw_trace_excerpt": 782,
+        "flat_prose_summary": 5084,
+        "condition_scoped_card": 777
+      },
+      "AA-26D9E0674F75": {
+        "raw_trace_excerpt": 782,
+        "flat_prose_summary": 792,
+        "condition_scoped_card": 777
+      },
+      "AA-39A43B0DAE8B": {
+        "raw_trace_excerpt": 4497,
+        "flat_prose_summary": 793,
+        "condition_scoped_card": 778
+      },
+      "AA-5091B8CD3C82": {
+        "raw_trace_excerpt": 782,
+        "flat_prose_summary": 4503,
+        "condition_scoped_card": 777
+      }
+    }
+  },
+  "source_roles": {
+    "origin": "AA-F62FF0BA7E0B",
+    "repair": "AA-41D9B60CCFDB",
+    "protection": "AA-E66D0691F9F2"
+  }
+}

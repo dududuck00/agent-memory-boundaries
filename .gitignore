@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & local config
+.env
+.env.*
+*.key
+
+# Experiment outputs
+runs/
+*.log
+*.aux
+*.jsonl
+
+# OS / Editor metadata
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/

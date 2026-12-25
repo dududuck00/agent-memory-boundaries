@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/SkyRiver-2000/RuleArena",
+  "commit": "59f60f6b4eb93a9b6d187ec781349d4f15618903",
+  "sha256": {
+    "airline/reference_rules.txt": "24d38221ec6d4eff4b8d81312e4e9e1542bc141891cab128d9d7b13c19311c71",
+    "airline/reference_rules_textual.txt": "155b310742726d3e1d580f77aeabd5347005b331d89f0f4b0e711bcce436869b",
+    "airline/compute_answer.py": "5d1703f35df56ef2cbcb38f4eeb43c418feef4200c247e7894cd6b4846f80a14",
+    "airline/fee_tables/bag_1/0.csv": "c45ebc4609403656e542ea7691500703921107571b01b2c1d1b79999f758677b",
+    "airline/fee_tables/bag_1/1.csv": "8a43e162de7497aa63e449cad31593fc9288c53888e21a90f4564baca132b7c8",
+    "airline/fee_tables/bag_2/0.csv": "df0f600a5549887cdbc10516aefb62d41f14008af4813242967467e302438371",
+    "airline/fee_tables/bag_2/1.csv": "9aca4bc0e03afc2c24099e18c2568a8ebf6944e03ec7282b31fecf5cc6faf8f4",
+    "airline/fee_tables/bag_3/0.csv": "8960377620304ed3c10fa82872a81d5061764ea0105ef0b31a4f3dfccd849b80",
+    "airline/fee_tables/bag_3/1.csv": "8960377620304ed3c10fa82872a81d5061764ea0105ef0b31a4f3dfccd849b80",
+    "airline/fee_tables/bag_4/0.csv": "59c2a38fd575d3741d4c58146dd6852cafc4f64ff273ab300a19065e66b949e3",
+    "airline/fee_tables/bag_4/1.csv": "59c2a38fd575d3741d4c58146dd6852cafc4f64ff273ab300a19065e66b949e3"
+  }
+}
